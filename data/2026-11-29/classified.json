@@ -1,0 +1,230 @@
+[
+  {
+    "source": "BBC",
+    "title": "В Гааге начинается суд над экс-президентом Филиппин Дутерте. Как он оказался на скамье подсудимых?",
+    "link": "https://www.bbc.com/russian/articles/cv0l3knkzg3eo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "フィリピンの元大統領がハーグの国際刑事裁判所で起訴された政治的事件であり、ロシアとの直接的な関連性がなく、事実ベースの報道である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Откуда мы знаем, что вакцины безопасны? Рассказываем, как их проверяют",
+    "link": "https://www.bbc.com/russian/articles/c85y1xx7xx05o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "ワクチン安全性の検査方法に関する説明記事で、WHO統計などの客観的データに基づき、事実中心の情報提供がなされており、ロシアとの関連性は低い"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Десятки погибших после авиаударов по свадьбе и школе в Мьянме",
+    "link": "https://www.bbc.com/russian/articles/cq8e0xxw6n42o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ミャンマー軍による空爆で民間人が犠牲になった事件の報道で、ロシアとの関係性がほぼなく、事実中心だが速報性の強い内容である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Морской трибунал отклонил иск Аргентины о запрете Британии бурить нефть у Фолклендов",
+    "link": "https://www.bbc.com/russian/articles/c83vgz5l0dlko?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "国際海洋法裁判所の判断に基づくアルゼンチン・イギリス間の領土紛争に関する事実報道であり、ロシアとの関わりはない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Потерпел ли глобальный джихадизм поражение или просто изменил тактику?",
+    "link": "https://www.bbc.com/russian/articles/cr1ewjlln51po?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "ソマリアのテロ組織アル・シャバブの活動戦術変化を分析した記事で、事実中心の報道だが、テロ組織の宣伝活動を詳述しており、ロシアとの関わりはない"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Зеленский запретил СМИ публиковать информацию о разрушениях критических объектов инфраструктуры",
+    "link": "https://meduza.io/news/2026/11/28/zelenskiy-zapretil-smi-publikovat-informatsiyu-o-razrusheniyah-kriticheskih-ob-ektov-infrastruktury",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナの重要インフラ保護に関する政策決定であり、戦争を背景とした軍事・国防関連の措置についての事実報道であるが、ロシアとの関係は文脈的なものである"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Их обманули и отправили туда умирать». В российскую армию массово вербуют граждан Бразилии. Им обещают большие выплаты, а затем отправляют на войну в Украину. The New York Times рассказала истории пропавших без вести на фронте — и тех, кому чудом удалось выжить",
+    "link": "https://meduza.io/feature/2026/11/28/ih-obmanuli-i-otpravili-tuda-umirat-v-rossiyskuyu-armiyu-massovo-verbuyut-grazhdan-brazilii-im-obeschayut-bolshie-vyplaty-a-zatem-otpravlyayut-na-voynu-v-ukrainu",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシアのウクライナ戦争への外国人兵士の募集と詐欺的慣行が主題であり、«обманули»«отправили туда умирать»などの感情的表現が見出しと冒頭に含まれているが、本文は統計数字や事実ベースの報道を提示している。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "На футбольном стадионе «Торпедо» в Москве подрались болельщики. Задержаны более 70 человек",
+    "link": "https://meduza.io/news/2026/11/28/na-futbolnom-stadione-torpedo-v-moskve-podralis-bolelschiki-zaderzhany-bolee-70-chelovek",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワのサッカースタジアムでの暴力事件を報道した記事で、事実報道が中心だが、ファン同士の対立構造や警察不在の指摘など、一定の解釈的要素が含まれている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Австрии повторно арестовали двух сотрудников украинской военной разведки. Их подозревают в шпионаже и попытке похищения",
+    "link": "https://meduza.io/news/2026/11/28/v-avstrii-povtorno-arestovali-dvuh-sotrudnikov-ukrainskoy-voennoy-razvedki-ih-podozrevayut-v-shpionazhe-i-popytke-pohischeniya",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "ウクライナ軍情報機関職員のオーストリアでの逮捕という国際的な司法事件であり、ロシアとの直接的な関係はなく、事実中心の報道である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Испании обнаружили огромную подземную плантацию марихуаны под детской площадкой",
+    "link": "https://meduza.io/news/2026/11/28/v-ispanii-obnaruzhili-ogromnuyu-podzemnuyu-plantatsiyu-marihuany-pod-detskoy-ploschadkoy",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "スペインでの麻薬栽培の摘発に関する事件報道であり、ロシアとほぼ無関係で、事実中心の短い速報的な内容です。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Минюст хочет знать о счетах «иноагентов» все. Включая имя, адрес и телефон тех, кто переводит им деньги",
+    "link": "https://meduza.io/news/2026/11/28/minyust-rf-reshil-obyazat-banki-peredavat-dannye-o-perevodah-na-scheta-inoagentov",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア司法省による外国代理人の口座監視制度の拡大という国内政治・行政の重要な動きを、事実ベースで報道しており、ロシア国内の法制度と関連組織が直接の対象である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Уиткофф проведет закрытый брифинг по Украине в комитете сената США",
+    "link": "https://www.rbc.ru/rbcfreenews/6af71862752e2ea44b1f334c",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "米国特使のウクライナに関する上院委員会での非公開ブリーフィング予定を報じた事実中心の記事で、ロシアは直接関わらないが、ウクライナ紛争解決への米国の関与が主要な話題である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В районе Лос-Анджелеса зафиксировали сильнейшее за 12 лет землетрясение",
+    "link": "https://www.rbc.ru/rbcfreenews/6af022879e543f790d79ca4b",
+    "meta": {
+      "category": "incident",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国ロサンゼルス地域の地震に関する事実報道であり、ロシアとの関わりがなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "CAS объяснил решение о допуске сборных России по хоккею к соревнованиям",
+    "link": "https://www.rbc.ru/sport/19/11/2026/6aff39bdc0fbd0525d1faa50",
+    "meta": {
+      "category": "sports",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "スポーツ仲裁裁判所による法的判断の報道で、ロシアのホッケー選手団の国際大会出場に関する決定を事実中心に伝えており、感情的表現は少ない"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Число пострадавших на протестах в Албании выросло до 35",
+    "link": "https://www.rbc.ru/politics/15/11/2026/6af9b3cf57f4f7d7736e1495",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "アルバニアの国内政治抗議活動についての事実報道であり、ロシアとの直接的な関係がなく、速報的な内容である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Politico оценило перспективы ультраправых в новом правительстве Испании",
+    "link": "https://www.rbc.ru/politics/25/11/2026/6b06f9bd3ab33d4bd640346c",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "スペインの選挙と政府形成に関する政治分析記事で、事実ベースの報道であり、ロシアとの関わりはない。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В Карелии нашли тело девочки с признаками насильственной смерти",
+    "link": "https://www.rbc.ru/rbcfreenews/6aec161c6452ccaafc385b27",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア・カレリア共和国での殺人事件に関する事実報道であり、官気な表現が少なく中立的だが、速報的で学習教材としての深さに欠ける"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Шереметьево обслуживает рейсы по согласованию",
+    "link": "https://www.interfax.ru/moscow/1132047",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワの空港における一時的な航空制限措置に関する事務的な報道で、ロシア航空局の公式発表を中心に事実を伝えており、評価的表現はほぼないが、短い速報的な内容である。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Прокатная десятка // Что посмотреть в кино на выходных 28–29 ноября",
+    "link": "https://www.kommersant.ru/doc/9144286",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 2,
+      "reason": "週末の映画上映作品ガイドで、ハリウッド映画とロシア歴史映画の紹介が中心だが、ロシア関連は一部であり、事務的な告知が主体"
+    }
+  }
+]

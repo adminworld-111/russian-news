@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Meduza",
+    "title": "Минюст хочет знать о счетах «иноагентов» все. Включая имя, адрес и телефон тех, кто переводит им деньги",
+    "link": "https://meduza.io/news/2026/11/28/minyust-rf-reshil-obyazat-banki-peredavat-dannye-o-perevodah-na-scheta-inoagentov",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア司法省による外国代理人の口座監視制度の拡大という国内政治・行政の重要な動きを、事実ベースで報道しており、ロシア国内の法制度と関連組織が直接の対象である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "CAS объяснил решение о допуске сборных России по хоккею к соревнованиям",
+    "link": "https://www.rbc.ru/sport/19/11/2026/6aff39bdc0fbd0525d1faa50",
+    "meta": {
+      "category": "sports",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "スポーツ仲裁裁判所による法的判断の報道で、ロシアのホッケー選手団の国際大会出場に関する決定を事実中心に伝えており、感情的表現は少ない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Откуда мы знаем, что вакцины безопасны? Рассказываем, как их проверяют",
+    "link": "https://www.bbc.com/russian/articles/c85y1xx7xx05o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "ワクチン安全性の検査方法に関する説明記事で、WHO統計などの客観的データに基づき、事実中心の情報提供がなされており、ロシアとの関連性は低い"
+    }
+  }
+]
