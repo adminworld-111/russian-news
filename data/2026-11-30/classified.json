@@ -1,0 +1,242 @@
+[
+  {
+    "source": "BBC",
+    "title": "На парламентских выборах в Испании лидируют правые",
+    "link": "https://www.bbc.com/russian/articles/cvx2xyk2k9kzo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "スペインの議会選挙結果を事実ベースで報道しており、ロシアとの関係性がない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Нетаньяху и Айзенкот провели переговоры, но не договорились о коалиции. Новых встреч между сторонами не планируется",
+    "link": "https://www.bbc.com/russian/articles/cm20qzdddz7yo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イスラエル国内の連立交渉について事実中心に報道しており、ロシアとの関わりはなく、政治カテゴリーの標準的なニュース報道である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Война в Украине: российские войска ударили по Харькову, среди пострадавших годовалый ребенок; в Одессе и Запорожье две женщины погибли при ночной атаке",
+    "link": "https://www.bbc.co.uk/russian/live/cmjrwvyj4jy8t?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナでのロシア軍による攻撃が見出しで強調されている一方、本文はスイスの武器輸出規制緩和という異なる話題が中心であり、タイトルと内容の乖離と複数の政治的立場の引用で中立性が若干損なわれている。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Швейцарцы разрешили на референдуме экспорт оружия в западные страны. Вопрос о поставках Украине не ставился",
+    "link": "https://www.bbc.com/russian/articles/cqr7g07pl2x9o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "スイスの国民投票による武器輸出ルール緩和を事実中心に報道しており、対立する意見も記載されているが、ロシアとの直接的な関わりはなく、ウクライナ関連の質問は投票対象外という事実を明確に示している"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Италия и Германия недовольны украинскими ударами по российским целям в Средиземном море и на Балтике. Что известно",
+    "link": "https://www.bbc.com/russian/articles/cjqlqz7k1k61o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "ウクライナによるロシア標的への攻撃とそれに対するイタリア・ドイツの反応が主題で、事実報道が中心だが「緊張した会話」など評価的表現が一部含まれ、ウクライナ側の攻撃詳細の記載が多い"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Почему аплодисменты при посадке самолета так раздражают некоторых пассажиров? Объясняют эксперты",
+    "link": "https://www.bbc.com/russian/articles/c5n4e3p42l8jo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "飛行機着陸時の拍手に対する心理学的分析についての文化・社会現象に関する記事であり、ロシアとの直接的な関連性がない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "На парламентских выборах в Испании (они проходят досрочно) к 18:00 зафиксировали рекордную явку",
+    "link": "https://meduza.io/news/2026/11/29/na-parlamentskih-vyborah-v-ispanii-oni-prohodyat-dosrochno-k-18-00-zafiksirovali-rekordnuyu-yavku",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "スペインの総選挙投票率に関する事実報道であり、ロシアとの関わりがなく、比較データを交えた標準的なニュース報道。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Жители Швейцарии одобрили смягчение правил экспорта оружия. Но Украины это не коснется",
+    "link": "https://meduza.io/news/2026/11/29/zhiteli-shveytsarii-odobrili-smyagchenie-pravil-eksporta-oruzhiya-no-ukrainy-eto-ne-kosnetsya",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "スイスの国民投票による武器輸出ルール緩和を事実中心に報道しており、ウクライナへの影響を説明する背景情報も含まれているが、ロシアとの関わりは間接的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Те, кто окажется в эпицентре, умрут сразу». Издательство «Эксмо» готовит книгу о том, как выжить во время ядерной катастрофы",
+    "link": "https://meduza.io/news/2026/11/29/te-kto-okazhetsya-v-epitsentre-umrut-srazu-izdatelstvo-eksmo-gotovit-knigu-o-tom-kak-vyzhit-vo-vremya-yadernoy-katastrofy",
+    "meta": {
+      "category": "society",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシアの出版社による核戦争サバイバル本の出版計画を報じており、事実報道だが見出しに引用された警告的な表現により若干の色付けがある"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Дуров заявил, что в Испании начато расследование против Telegram из-за нарушения регламента ЕС по защите персональных данных",
+    "link": "https://meduza.io/news/2026/11/29/durov-zayavil-chto-v-ispanii-nachato-rassledovanie-protiv-telegram-iz-za-narusheniya-reglamenta-es-po-zaschite-personalnyh-dannyh",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "スペイン当局によるTelegramへの調査という政治的規制の話題であり、Durovの発言は政府批判を含む感情的・一方的な主張が中心で、ロシアとの関わりは限定的である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Война. 1740-й день. Германия опасается переноса войны в Балтийское море. Министра обороны Украины предостерегли от этого «за закрытыми дверьми»",
+    "link": "https://meduza.io/feature/2026/11/29/voyna",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシア・ウクライナ戦争の日次報道であり戦争が中心だが、読者の感情的反応を求めるフレーミングと断片的な複数トピックの羅列により、事実報道としての完成度が低い"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "The Washington Post: Иран использовал Starlink Илона Маска для координации ударов по американским военным объектам на Ближнем Востоке",
+    "link": "https://meduza.io/news/2026/11/29/the-washington-post-iran-ispolzoval-starlink-ilona-maska-dlya-koordinatsii-udarov-po-amerikanskim-voennym-ob-ektam-na-blizhnem-vostoke",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "イランのStarlink使用疑惑に関する戦争関連記事だが、SpaceXの強い否定コメントが冒頭にあり、一方的な主張が目立つため中立性が低く、ロシアとの直接的な関係はない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Роспотребнадзор зарегистрировал новый тест для быстрого выявления бруцеллеза",
+    "link": "https://www.interfax.ru/russia/1132157",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの公衆衛生機関が開発した新しい医学診断テストについての事実報道で、ロシア国内の科学成果を扱った記事"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Испанская правая \"Народная партия\" заявила о победе на парламентских выборах",
+    "link": "https://www.interfax.ru/world/1132156",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "スペインの議会選挙結果を事実中心に報道した記事で、ロシアとの関係性がほぼなく、速報的な内容である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Лавров заявил о готовности РФ к переговорам для достижения устойчивого мира на Украине",
+    "link": "https://www.interfax.ru/russia/1132155",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ウクライナでの平和交渉に関するロシア外相の公式声明を報道する記事で、ロシアの立場を中心に伝えており、一部の表現（「学んだ苦い経験」など）に評価的なニュアンスがある"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Правая оппозиция лидирует на выборах в Испании",
+    "link": "https://www.interfax.ru/world/1132153",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "スペインの総選挙結果を報じた速報記事で、事実中心の報道だが、ロシアとの関わりがなく、教材価値も限定的である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Велосипедист погиб в Шебекино Белгородской области при ударе дрона",
+    "link": "https://www.interfax.ru/russia/1132152",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア領内での無人機による攻撃による死傷者の報道であり、戦争関連の事実報道だが、事務的な被害報告が中心で背景の詳細が限定的です"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "«От серьезности заводится пыль» // В культурном центре «Дом» проиндексировали музыку",
+    "link": "https://www.kommersant.ru/doc/9145361",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワの文化センターで開催された現代音楽フェスティバルの報道で、ロシア国内の音楽イベントを事実に基づいて紹介しているが、短い速報的で出演者の列挙が中心である。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Полный мэтр // Московский музей современного искусства отмечает 150-летие Петра Кончаловского",
+    "link": "https://www.kommersant.ru/doc/9145317",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの著名画家ペトル・コンチャロフスキーの150周年を記念したモスクワの現代美術館の展覧会についての文化報道で、事実中心の記事である"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Путин поздравил худрука Театра наций Миронова с 60-летием",
+    "link": "https://www.kommersant.ru/doc/9145220",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの著名な演劇人エフゲニー・ミロノフの60歳の誕生日祝いに関する記事で、プーチン大統領の祝辞と本人の経歴・成功についての事実報道であり、感情的表現は引用以外にはほぼない。"
+    }
+  }
+]

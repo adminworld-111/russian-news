@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Kommersant_Culture",
+    "title": "Полный мэтр // Московский музей современного искусства отмечает 150-летие Петра Кончаловского",
+    "link": "https://www.kommersant.ru/doc/9145317",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの著名画家ペトル・コンチャロフスキーの150周年を記念したモスクワの現代美術館の展覧会についての文化報道で、事実中心の記事である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Роспотребнадзор зарегистрировал новый тест для быстрого выявления бруцеллеза",
+    "link": "https://www.interfax.ru/russia/1132157",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの公衆衛生機関が開発した新しい医学診断テストについての事実報道で、ロシア国内の科学成果を扱った記事"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Жители Швейцарии одобрили смягчение правил экспорта оружия. Но Украины это не коснется",
+    "link": "https://meduza.io/news/2026/11/29/zhiteli-shveytsarii-odobrili-smyagchenie-pravil-eksporta-oruzhiya-no-ukrainy-eto-ne-kosnetsya",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "スイスの国民投票による武器輸出ルール緩和を事実中心に報道しており、ウクライナへの影響を説明する背景情報も含まれているが、ロシアとの関わりは間接的である"
+    }
+  }
+]
