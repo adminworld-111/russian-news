@@ -1,0 +1,290 @@
+[
+  {
+    "source": "BBC",
+    "title": "День рождения ИИ. Как изменился мир за четыре года с момента выхода ChatGPT",
+    "link": "https://www.bbc.com/russian/articles/c8vg241gx2ewo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "ChatGPT発表4周年を記念した人工知能の進化と世界への影響に関する科学的分析記事で、ロシアとの関わりはほぼない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Айзенкот, ты сошел с ума?» Шанс на правительство национального единства в Израиле упущен",
+    "link": "https://www.bbc.com/russian/articles/ck20v55gyqvdo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "イスラエルの連立政権交渉の失敗についての報道であり、見出しに感情的な表現を含むが、本文は事実中心で背景説明も充実しており、ロシアとの関係はない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Война в Украине: один погибший и более 10 пострадавших в результате ударов по Харькову и области",
+    "link": "https://www.bbc.co.uk/russian/live/cmjrwvyj4jy8t?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 3,
+      "reason": "見出しはウクライナの戦争被害を伝える速報だが、本文はカナダとスポーツ国際連盟のロシア選手団受け入れ問題が中心で、見出しと本文の内容が不一致であり、事務的な報告が主体"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "При кибератаке на Министерство труда и пенсий Британии использовался ИИ, заявил премьер-министр Бернем",
+    "link": "https://www.bbc.com/russian/articles/c63egp0k1xyjo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イギリスの政府機関へのサイバー攻撃に関する速報で、ロシアとの直接的な関わりがなく、首相の発言を中心に事実を報道している。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Бесят высказывания, что все нормальные люди из России уехали» | Интервью Владимира и Евгении Кара-Мурза",
+    "link": "https://www.bbc.com/russian/watch/cm2d9rz7k96yo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア政治の亡命者と国内反対派の分断、政治囚の解放問題について、当事者へのインタビューを通じた多角的な考察を含む記事であり、ロシアの政治状況に直結した内容だが、インタビュー形式で複数の視点を提示しながらも見出しに感情的表現を含む"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Ким Чен Ын впервые едет в Китай с государственным визитом",
+    "link": "https://www.bbc.com/russian/articles/cm1j689zxz90o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "北朝鮮指導者の中国国賓訪問という外交事象を、事実ベースで報道しており、タイミングの背景説明も含まれているが、ロシアとの関係性は本文では明確でない"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Путин подписал закон о бюджете — снова с рекордными тратами на войну",
+    "link": "https://meduza.io/news/2026/12/01/putin-podpisal-zakon-o-trehletnem-byudzhete-snova-s-rekordnymi-tratami-na-voynu",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア連邦予算法への大統領署名と軍事支出の増加を事実中心に報道しており、見出しの「снова」という表現は一部評価的だが本文は客観的データに基づいている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В России выявили почти вдвое больше случаев ВИЧ, чем во всех странах Евросоюза вместе взятых",
+    "link": "https://meduza.io/news/2026/12/01/v-rossii-vyyavili-pochti-vdvoe-bolshe-sluchaev-vich-chem-vo-vseh-stranah-evrosoyuza-vmeste-vzyatyh",
+    "meta": {
+      "category": "society",
+      "neutrality": 5,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシアのHIV感染者数が欧州他国と比べて多いという統計的事実を、WHOとECDCの報告書データに基づいて客観的に報道している"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Cаундтрек к GTA VI стал первой в истории музыкой из видеоигры, возглавившей чарт Billboard 200",
+    "link": "https://meduza.io/news/2026/11/30/caundtrek-k-gta-vi-stal-pervoy-v-istorii-muzykoy-iz-videoigry-vozglavivshey-chart-billboard-200",
+    "meta": {
+      "category": "culture",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 1,
+      "reason": "ビデオゲーム『GTA VI』のサウンドトラックがビルボード200チャートで1位を獲得したという事実報告であり、ロシアとの関わりがない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Сын главы ВТБ Андрея Костина получил паспорт Сербии «за заслуги» перед страной",
+    "link": "https://meduza.io/news/2026/11/30/syn-glavy-vtb-andreya-kostina-poluchil-pasport-serbii-za-zaslugi-pered-stranoy",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシア銀行指導者の子息がセルビアで市民権を取得した政治的な事実報道であり、手続きの不透明性を指摘しているが、直接的な評価や感情表現は少ない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Anthropic отложила обучение своей новейшей модели до 2027 года — по соображениям безопасности",
+    "link": "https://meduza.io/news/2026/11/30/anthropic-otlozhila-obuchenie-svoey-noveyshey-modeli-do-2027-goda-po-soobrazheniyam-bezopasnosti",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "AI企業Anthropicの安全対策強化に関する事実報道であり、ロシアとの関わりはなく、科学技術分野の重要なニュースである。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Рэперу Scally Milano аннулировали шенгенскую визу перед туром по Европе",
+    "link": "https://meduza.io/news/2026/11/30/reperu-scally-milano-annulirovali-shengenskuyu-vizu-pered-turom-po-evrope",
+    "meta": {
+      "category": "incident",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシア人ラッパーのビザ取り消しという事件報道だが、記事の書き方が一方的で、被害者的な文脈を強調している点が中立性を損なっている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В России стартовали продажи кроссовера Lada Azimut",
+    "link": "https://www.rbc.ru/rbcfreenews/6ab655c216fe32ac20c5c8cb",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の自動車メーカーLadaの新型車発売に関する事実ベースの経済ニュースで、企業幹部の発言を引用しながら仕様と価格戦略を報道している"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Reuters узнал о резком ответе ЕС из-за мер Италии по сделкам с банками",
+    "link": "https://www.rbc.ru/finances/01/12/2026/6b0d9b70fdf5290888465826",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "イタリアのEU内での銀行取引規制をめぐる政治的対立を報道した記事で、事実中心だが冒頭部分にのみロシア関連の未完成文があり、本体はロシアとほぼ無関係である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В России начал действовать техсбор на электронику",
+    "link": "https://www.rbc.ru/business/18/08/2026/6a8388149a794773cd254c52",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内で開始された電子機器の技術手数料制度についての事実報道で、数字や規制内容が客観的に説明されている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В РЖД ввели новые правила возврата билетов на поезда",
+    "link": "https://www.rbc.ru/business/27/09/2021/614c6a9e9a7947514c1a0fad",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国鉄が導入した新しい切符払戻制度に関する事実中心の報道であり、ロシア国内の日常生活に関わるニュース"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Почему Армения оказалась не заинтересована в российской военной базе",
+    "link": "https://www.rbc.ru/politics/24/11/2026/6b04625d041ba324514bd54f",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "アルメニアの首相がロシア軍事基地の不要性を明言した外交的な政治声明を、両首脳の発言を併記しながら報道しており、事実中心だが一方の立場がやや強調されている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Консолидированная выручка «Росатома» в 2026 году составит 3,3 трлн руб.",
+    "link": "https://www.rbc.ru/business/01/12/2026/6b0dde603a3559fe065c756d",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国営原子力企業ロサトムの2026年の収益見通しに関する経営幹部の発言を、背景説明（通貨変動の影響）を含めて事実ベースで報道している"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Перевозки грузов по Севморпути в 2026 г. могут приблизиться к 44 млн т",
+    "link": "https://www.interfax.ru/russia/1132413",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの北極海航路の貨物輸送量に関する公式発表を事実中心に報道した記事で、ロシアの経済成長と国際協力を示す内容"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "\"Росатом\" ожидает \"первый бетон\" на Приморской АЭС к концу 2027 года",
+    "link": "https://www.interfax.ru/russia/1132412",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国営企業ロサトムの幹部による、極東地域のエネルギー需要対応を目的とした原子力発電所建設計画に関する事実報道であり、ロシア国内の経済・エネルギー政策が話題の中心である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Минобороны РФ публикует архивные материалы к 130-летию маршала Жукова",
+    "link": "https://www.interfax.ru/russia/1132411",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国防省がソビエト連邦の著名な軍事指導者ジューコフ元帥の130周年を記念して公開した資料に関する事実報道であり、感情的表現は引用の中に限定されている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "\"Росатом\" рассчитывает достичь выработки в 2026 г. на уровне более 220 млрд кВт.ч",
+    "link": "https://www.interfax.ru/russia/1132410",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの原子力発電公社Rosatomのトップによる2026年の発電量見通しについての事実報道で、ロシア国内のエネルギー経済が中心的な話題である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Режим тишины для ремонта питающей ЗАЭС линии \"Ферросплавная-1\"",
+    "link": "https://www.interfax.ru/russia/1132409",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ザポロジエ原発への電力供給線修復のための停戦提案についての報道で、ロシア側の立場と進捗状況を事実ベースで伝えており、やや中立的な記事である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "\"Росатом\" ожидает консолидированную выручку в 2026 г. на уровне 3,3 трлн руб.",
+    "link": "https://www.interfax.ru/russia/1132408",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの国営企業Rosatomの2026年度の財務見通しに関する事実ベースの報道であり、経営陣の発言を引用する形で客観的に伝えられている"
+    }
+  }
+]

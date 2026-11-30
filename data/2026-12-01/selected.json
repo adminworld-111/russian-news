@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Interfax",
+    "title": "Минобороны РФ публикует архивные материалы к 130-летию маршала Жукова",
+    "link": "https://www.interfax.ru/russia/1132411",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国防省がソビエト連邦の著名な軍事指導者ジューコフ元帥の130周年を記念して公開した資料に関する事実報道であり、感情的表現は引用の中に限定されている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В России стартовали продажи кроссовера Lada Azimut",
+    "link": "https://www.rbc.ru/rbcfreenews/6ab655c216fe32ac20c5c8cb",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の自動車メーカーLadaの新型車発売に関する事実ベースの経済ニュースで、企業幹部の発言を引用しながら仕様と価格戦略を報道している"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В России выявили почти вдвое больше случаев ВИЧ, чем во всех странах Евросоюза вместе взятых",
+    "link": "https://meduza.io/news/2026/12/01/v-rossii-vyyavili-pochti-vdvoe-bolshe-sluchaev-vich-chem-vo-vseh-stranah-evrosoyuza-vmeste-vzyatyh",
+    "meta": {
+      "category": "society",
+      "neutrality": 5,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシアのHIV感染者数が欧州他国と比べて多いという統計的事実を、WHOとECDCの報告書データに基づいて客観的に報道している"
+    }
+  }
+]
