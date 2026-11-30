@@ -109,7 +109,9 @@ section { display: flex; flex-direction: column; gap: 12px; }
 .gloss .g-word { font-family: var(--f-ru); font-size: 18px; font-weight: 700; }
 .gloss .g-mean { font-size: 14px; }
 .gloss .g-gram { font-size: 12.5px; color: var(--muted); }
-.gloss .g-saved { font-size: 11.5px; color: var(--ok); }
+.g-add { justify-self: start; align-self: flex-start; margin-top: 6px; padding: 5px 14px; border: 1px solid var(--ok); border-radius: 999px;
+  background: var(--ok-soft); color: var(--ok); font-size: 13px; font-weight: 700; }
+.g-add:disabled { background: none; border-color: var(--rule); color: var(--muted); font-weight: 400; cursor: default; }
 .legend { align-items: center; }
 .legend .ghost { margin-left: auto; }
 
@@ -125,6 +127,10 @@ section { display: flex; flex-direction: column; gap: 12px; }
   position: sticky; bottom: 0; background: var(--paper); padding-bottom: max(8px, env(safe-area-inset-bottom, 0px)); }
 .c-chip { padding: 6px 12px; border: 1px solid var(--rule); border-radius: 999px; background: var(--surface); font-family: var(--f-ru); font-size: 15px; }
 .c-chip:hover { border-color: var(--accent); }
+.c-missed { display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 10px; background: var(--ng-soft); }
+.c-missed-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.c-missed-row .g-add { margin-top: 0; margin-left: auto; }
+.words .g-add { margin-top: 4px; padding: 3px 12px; font-size: 12px; }
 .c-chip.ng { background: var(--ng-soft); border-color: var(--ng); color: var(--ng); }
 
 .words { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
@@ -237,7 +243,7 @@ const MAX_LESSONS = 3;            // 1日の教材の最大数（main.py の DAI
 const LOOKBACK_DAYS = 14;         // 今日の分がないとき、何日前までさかのぼって探すか
 const STORE_KEY = "rnews-pages-v1";   // ※変えると過去の記録が読めなくなるので、変更しない
 const REVIEW_DAYS = [1, 3, 7, 14, 30];   // 単語帳：「覚えた」を押した回数ごとの、次の復習までの日数（5回で習得）
-const SOURCE_LABEL = { tap: "要約で確認", cloze: "穴埋めで誤答", reveal: "意味を表示" };   // 単語帳に入ったきっかけ
+const SOURCE_LABEL = { tap: "要約から登録", list: "単語欄から登録", cloze: "穴埋めで誤答", reveal: "意味を表示" };   // 単語帳に入ったきっかけ   // 単語帳に入ったきっかけ
 
 // 文法問題の分野（main.py の GRAMMAR_TOPICS と同じキー）。弱点の集計にも使う
 const TOPIC_LABEL = { case_government: "格支配", prepositions: "前置詞と格", aspect: "動詞の体", motion_verbs: "運動の動詞",
@@ -408,6 +414,7 @@ function clozeSummary(L) {
   const { parts, marks } = findMarks(L);
   const box = el("div", { class: "cloze" });
   const filled = new Set();                                 // 埋め終わった空欄
+  const missed = new Set();                                 // 一度でも間違えた空欄（単語帳には自動で入れない）
   const order = [...marks].sort((a, b) => a.from - b.from); // 要約に出てくる順
   let sel = order[0] || null;                               // 今選んでいる空欄（最初の空欄から始める）
   const bank = [...marks].sort((a, b) =>                    // 語群はアルファベット順（出てくる順を明かさない）
@@ -434,12 +441,19 @@ function clozeSummary(L) {
           ? el("button", { type: "button", class: "ghost", onclick: () => { marks.forEach((m) => filled.add(m)); sel = null; draw(); } }, "答えを全部見る")
           : el("span", { class: "c-clear" }, "全問完了")),
       el("p", { class: "summary", lang: "ru" }, para),
+      filled.size === marks.length && missed.size              // 全部埋まったら、間違えた語を「登録」ボタン付きで並べる
+        ? el("div", { class: "c-missed" }, el("span", { class: "w-gram" }, "間違えた語（登録するかは自分で選べます）"),
+            [...missed].map((m) => el("div", { class: "c-missed-row" },
+              el("span", { class: "w-word", lang: "ru" }, m.item.word || m.item.phrase),
+              el("span", { class: "w-mean" }, m.item.meaning || ""),
+              addButton(m.item, "cloze"))))
+        : null,
       left.length ? el("div", { class: "c-bank" }, left.map((m) =>
         el("button", { type: "button", class: "c-chip", lang: "ru", onclick: (e) => {
           if (!sel) return;
           if (m === sel) { filled.add(m); sel = nextOpen(); draw(); }          // 正解：埋めて次の空欄へ
           else {
-            addWord(sel.item, "cloze");                                       // 不正解：この空欄の語を単語帳へ
+            missed.add(sel);                                                  // 不正解：間違えた空欄として覚えておく
             const b = e.currentTarget; b.classList.add("ng"); setTimeout(() => b.classList.remove("ng"), 600);  // 赤く光らせる
           }
         } }, m.item.word || m.item.phrase))) : null
@@ -508,10 +522,9 @@ function markSummary(L) {
         el("span", { class: "g-word", lang: "ru" }, m.item.word || m.item.phrase || ""),
         el("span", { class: "g-mean" }, m.item.meaning || "")),
       ...(m.item.grammar ? [el("div", { class: "g-gram" }, m.item.grammar)] : []),   // 文法欄がある単語だけ表示する
-      el("div", { class: "g-saved" }, "＋ 単語帳に入れました")
+      addButton(m.item)                                     // 登録するかどうかは、ユーザーがボタンで決める
     );
     gloss.hidden = false;
-    addWord(m.item, "tap");                                 // 意味を確認した語は、知らなかった語として単語帳へ
   };
 
   // 印の位置にボタンを置き、それ以外は文字のまま並べる
@@ -559,6 +572,18 @@ function addWord(item, src) {
   updateBookBtn();
 }
 
+// 意味の欄に出す「単語帳に登録」ボタン。既に単語帳にある語は「登録済み」と表示して押せなくする
+function addButton(item, src = "tap") {
+  const inBook = !!state.words[normRu(item.word || item.phrase || "")];
+  const btn = el("button", { type: "button", class: "g-add", disabled: inBook,
+    onclick: () => {
+      addWord(item, src);                                   // ボタンを押したときだけ登録する
+      btn.disabled = true;
+      btn.textContent = "✓ 単語帳に登録しました";
+    } }, inBook ? "✓ 単語帳に登録済み" : "＋ 単語帳に登録");
+  return btn;
+}
+
 // 今日復習する語（習得済みを除き、予定日が今日以前の語）
 function dueKeys() {
   const today = todayJST();
@@ -590,7 +615,7 @@ function renderBook() {
 
   if (!keys.length) {
     root.append(el("p", { class: "b-empty" },
-      "まだ語がありません。要約の下線の語を押す・穴埋めで間違える・隠した意味をタップすると、その語がここに集まります。"));
+      "まだ語がありません。要約の下線・波線の語や単語・熟語欄、穴埋めの結果にある「＋ 単語帳に登録」を押すと、ここに集まります。"));
     return root;
   }
 
@@ -743,14 +768,12 @@ function renderLesson(l) {
       ),
       el("ul", { class: "words" }, items.map((v) => {
         const mean = el("span", { class: "w-mean" + (state.hideMeaning ? " hidden-meaning" : ""), title: state.hideMeaning ? "タップで表示" : null,
-          onclick: (e) => {
-            if (e.currentTarget.classList.contains("hidden-meaning")) addWord(v, "reveal");   // 隠した意味を見た語は単語帳へ
-            e.currentTarget.classList.remove("hidden-meaning");
-          } }, v.meaning || "");
+          onclick: (e) => e.currentTarget.classList.remove("hidden-meaning") }, v.meaning || "");   // 見るだけ。登録はボタンで
         return el("li", null,
           el("div", { class: "w-row" }, el("span", { class: "w-word", lang: "ru" }, v[field] || ""), mean),
           v.grammar ? el("div", { class: "w-gram" }, v.grammar) : null,
-          v.example ? el("div", { class: "w-ex", lang: "ru" }, v.example) : null
+          v.example ? el("div", { class: "w-ex", lang: "ru" }, v.example) : null,
+          addButton(v, "list")                              // 単語帳に入れたい語だけ、自分で登録する
         );
       }))
     );
