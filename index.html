@@ -109,7 +109,10 @@ section { display: flex; flex-direction: column; gap: 12px; }
 .gloss .g-word { font-family: var(--f-ru); font-size: 18px; font-weight: 700; }
 .gloss .g-mean { font-size: 14px; }
 .gloss .g-gram { font-size: 12.5px; color: var(--muted); }
-.g-add { justify-self: start; align-self: flex-start; margin-top: 6px; padding: 5px 14px; border: 1px solid var(--ok); border-radius: 999px;
+.g-addbox { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; justify-self: start; align-self: flex-start; margin-top: 6px; }
+.g-in { font-size: 12.5px; color: var(--ok); }
+.g-del { padding: 3px 10px; border: 1px solid var(--rule); border-radius: 999px; background: none; font-size: 12px; color: var(--muted); }
+.g-add { padding: 5px 14px; border: 1px solid var(--ok); border-radius: 999px;
   background: var(--ok-soft); color: var(--ok); font-size: 13px; font-weight: 700; }
 .g-add:disabled { background: none; border-color: var(--rule); color: var(--muted); font-weight: 400; cursor: default; }
 .legend { align-items: center; }
@@ -129,8 +132,9 @@ section { display: flex; flex-direction: column; gap: 12px; }
 .c-chip:hover { border-color: var(--accent); }
 .c-missed { display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 10px; background: var(--ng-soft); }
 .c-missed-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
-.c-missed-row .g-add { margin-top: 0; margin-left: auto; }
-.words .g-add { margin-top: 4px; padding: 3px 12px; font-size: 12px; }
+.c-missed-row .g-addbox { margin-top: 0; margin-left: auto; }
+.words .g-addbox { margin-top: 4px; }
+.words .g-add { padding: 3px 12px; font-size: 12px; }
 .c-chip.ng { background: var(--ng-soft); border-color: var(--ng); color: var(--ng); }
 
 .words { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
@@ -572,16 +576,25 @@ function addWord(item, src) {
   updateBookBtn();
 }
 
-// 意味の欄に出す「単語帳に登録」ボタン。既に単語帳にある語は「登録済み」と表示して押せなくする
+// 「単語帳に登録」と「単語帳から削除」を切り替えるボタン（要約の意味の欄・単語欄・穴埋めの結果で使う）
+// 未登録なら「＋ 単語帳に登録」、登録済みなら「✓ 登録済み」と「削除」を出す
 function addButton(item, src = "tap") {
-  const inBook = !!state.words[normRu(item.word || item.phrase || "")];
-  const btn = el("button", { type: "button", class: "g-add", disabled: inBook,
-    onclick: () => {
-      addWord(item, src);                                   // ボタンを押したときだけ登録する
-      btn.disabled = true;
-      btn.textContent = "✓ 単語帳に登録しました";
-    } }, inBook ? "✓ 単語帳に登録済み" : "＋ 単語帳に登録");
-  return btn;
+  const key = normRu(item.word || item.phrase || "");      // 単語帳のキー（addWord と同じ作り方）
+  const box = el("span", { class: "g-addbox" });
+  const draw = () => {                                      // 登録・削除のたびに、このボタンだけを描き直す
+    if (!state.words[key]) {
+      box.replaceChildren(el("button", { type: "button", class: "g-add",
+        onclick: () => { addWord(item, src); draw(); } }, "＋ 単語帳に登録"));
+      return;
+    }
+    const del = el("button", { type: "button", class: "g-del", onclick: () => {
+      delete state.words[key];                              // 押したらすぐ単語帳から消す（復習の記録も消える）
+      persist(); updateBookBtn(); draw();                   // 消したあとは「＋ 単語帳に登録」に戻るので、登録し直せる
+    } }, "削除");
+    box.replaceChildren(el("span", { class: "g-in" }, "✓ 単語帳に登録済み"), del);
+  };
+  draw();
+  return box;
 }
 
 // 今日復習する語（習得済みを除き、予定日が今日以前の語）
