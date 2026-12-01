@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Meduza",
+    "title": "В России запустили официальную торговлю криптовалютами. За день с USDT на бирже заключили 0 сделок",
+    "link": "https://meduza.io/news/2026/12/01/v-rossii-zapustili-ofitsialnuyu-torgovlyu-kriptovalyutami-za-den-s-usdt-na-birzhe-zaklyuchili-0-sdelok",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の暗号資産取引所の開設と初日の取引状況を事実ベースで報道しており、税制上の問題を客観的に説明している"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Минцифры позволит Роскомнадзору отключать российские домены. В этом случае сайты станут недоступны даже за рубежом",
+    "link": "https://meduza.io/news/2026/12/01/mintsifry-pozvolit-roskomnadzoru-otklyuchat-rossiyskie-domeny-v-etom-sluchae-sayty-stanut-nedostupny-dazhe-za-rubezhom",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシアのデジタル省がドメイン管理を強化し、ロスコムナゾルに国内ドメイン停止権を付与する政策変更を報道しており、ロシア国内の情報統制政策が話題の中心である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Кокни с интеллектом». Кем был Майкл Кейн для британского и мирового кино",
+    "link": "https://www.bbc.com/russian/articles/cd173n2lzmzo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "イギリスの俳優マイケル・ケインの人生と映画史における役割について、事実に基づいた評伝的記事であり、ロシアとの関わりはない"
+    }
+  }
+]

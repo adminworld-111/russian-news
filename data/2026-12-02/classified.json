@@ -1,0 +1,254 @@
+[
+  {
+    "source": "BBC",
+    "title": "«Кокни с интеллектом». Кем был Майкл Кейн для британского и мирового кино",
+    "link": "https://www.bbc.com/russian/articles/cd173n2lzmzo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "イギリスの俳優マイケル・ケインの人生と映画史における役割について、事実に基づいた評伝的記事であり、ロシアとの関わりはない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Война в Украине: при ударах по Киеву погибли пять человек; обломки дрона попали в резиденцию британского посла",
+    "link": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ウクライナへのロシア軍の攻撃と被害状況を事実的に報道しており、一部引用された現地当局者の発言を除いて評価的表現は少なく、戦争が明確な主題である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Британский телеканал отменил показ интервью экс-ведущего Би-би-си Хью Эдвардса, осужденного за детскую порнографию",
+    "link": "https://www.bbc.com/russian/articles/cq99e7pxynrdo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "英国の放送局による番組中止という事件報道で、事実を客観的に伝えているが、ロシアとの関わりがない単発ニュース"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Чак Шумер переизбран лидером демократов в Сенате. Оппоненты называли его представителем уходящего поколения",
+    "link": "https://www.bbc.com/russian/articles/ck8685w81e60o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国民主党の上院指導部人事に関する記事で、ロシアとは無関係だが、対立候補の主張が引用されており、やや一方的な構成になっている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Умеренный консерватор и неуступчивый ультраправый. Кто такие Фейхоо и Абаскаль, от которых теперь зависит будущее Испании",
+    "link": "https://www.bbc.com/russian/articles/cqx2e5ymrlplo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "スペイン総選挙後の政治状況を背景説明とともに報道しているが、両政党指導者の人物像を「穏健な保守派」と「譲らないウルトラ右翼」という対比的な表現で描いており、やや評価的な書きぶりが見られる。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Глава Nvidia Дженсен Хуанг заявил, что не считал любовницу китайской шпионкой и не раскрывал ей секреты",
+    "link": "https://www.bbc.com/russian/articles/cw8r73lmyljno?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国の企業幹部の疑惑に関する事実報道であり、ロシアとの関わりはほぼない"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "США опасаются, что война России и Украины выйдет за пределы двух стран, заявил Рубио",
+    "link": "https://meduza.io/news/2026/12/02/ssha-obespokoeny-vozmozhnym-rasprostraneniem-rossiysko-ukrainskoy-voyny-na-drugie-strany-zayavil-rubio",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "米国務長官の発言を中心とした戦争拡大への懸念についての報道で、米国の見解が主軸となっているため、やや一方的な構成となっている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Prada Group сменит название на 1913 Group",
+    "link": "https://meduza.io/news/2026/12/02/prada-group-smenit-nazvanie-na-1913-group",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "イタリアの高級ブランド持株会社の企業名変更に関する事務的な報道で、ロシアとの関わりがなく、ニュース価値は限定的である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В России запустили официальную торговлю криптовалютами. За день с USDT на бирже заключили 0 сделок",
+    "link": "https://meduza.io/news/2026/12/01/v-rossii-zapustili-ofitsialnuyu-torgovlyu-kriptovalyutami-za-den-s-usdt-na-birzhe-zaklyuchili-0-sdelok",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の暗号資産取引所の開設と初日の取引状況を事実ベースで報道しており、税制上の問題を客観的に説明している"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Норвегия разрешила университетам вводить гендерные квоты. Резервировать места хотят для мужчин",
+    "link": "https://meduza.io/news/2026/12/01/norvegiya-razreshila-universitetam-vvodit-gendernye-kvoty-bolshinstvo-vuzov-hotyat-rezervirovat-mesta-dlya-muzhchin",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "ノルウェーの大学のジェンダークォータ導入に関する政策ニュースで、事実中心の報道だがロシアとは関係がない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Минцифры позволит Роскомнадзору отключать российские домены. В этом случае сайты станут недоступны даже за рубежом",
+    "link": "https://meduza.io/news/2026/12/01/mintsifry-pozvolit-roskomnadzoru-otklyuchat-rossiyskie-domeny-v-etom-sluchae-sayty-stanut-nedostupny-dazhe-za-rubezhom",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシアのデジタル省がドメイン管理を強化し、ロスコムナゾルに国内ドメイン停止権を付与する政策変更を報道しており、ロシア国内の情報統制政策が話題の中心である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Сергей Тихановский заявил о разводе со Светланой Тихановской",
+    "link": "https://meduza.io/news/2026/12/01/sergey-tihanovskiy-zayavil-o-razvode-so-svetlanoy-tihanovskoy",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 1,
+      "reason": "ベラルーシの野党指導者の離婚報告で、ロシアとは関係がなく、個人的な事柄の報道が中心だが、政治活動への影響言及により政治カテゴリに分類"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Рубио пообещал вскоре представить итоги пересмотра присутствия в Европе",
+    "link": "https://www.rbc.ru/politics/17/04/2025/6801116e9a794770c8f10991",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "米国のヨーロッパにおける軍配置見直しについての政治的発表で、ロシアとの関係は間接的だが、欧州での軍事プレゼンスという地政学的背景でロシアが関係する"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Вэнс допустил превращение американцев в «наемных рабов» из-за развития ИИ",
+    "link": "https://www.rbc.ru/technology_and_media/01/12/2026/6b0e6176e0d2e19733393319",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国副大統領の発言を中心とした政治記事だが、AIが人々を«наемных рабов»に変える可能性というショッキングな表現が見出しと冒頭に強調されており、評価的・扇動的な表現が含まれている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Кушнер анонсировал передачу России совместных с Европой идей по Украине",
+    "link": "https://www.rbc.ru/politics/02/12/2026/6b0f43422310c791cd5683e5",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナ紛争の解決に向けた米国とヨーロッパの共同提案をロシアに伝える予定についての報道であり、戦争に関連する外交・停戦交渉が話題の中心だが、クシュナーの発言を引用する形式で構成されており若干の一方的な見解が含まれている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Маск допустил, что люди слишком примитивны для визита инопланетян",
+    "link": "https://www.rbc.ru/rbcfreenews/6b06e9ff7e4dabf966a716ea",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "スペースXのマスク氏による宇宙人の存在に関する推測的な発言を報道した記事で、事実報道が中心だが、見出しは彼の発言を簡潔に伝えており、ロシアとの関わりはほぼない"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Президент Литвы объявил о переброске войск к границе с Россией",
+    "link": "https://www.rbc.ru/rbcfreenews/6b094a38c7c952f0aaa46e86",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 4,
+      "reason": "リトアニアのロシア国境への軍の増派について報じており、戦争・軍事が中心だが、リトアニア大統領の引用で«провокации»といった評価的表現が含まれ、やや一方的な見解が強調されている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Каллас заявила о первой высадке военных ЕС на танкер теневого флота",
+    "link": "https://www.rbc.ru/rbcfreenews/6acfebaab22c23cfea458177",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 4,
+      "reason": "EUの軍事作戦とロシアの「影の艦隊」という対立軸が中心で、ロシア側の反論も記載されているが、EU側の発表を主に報道している"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Президент Азербайджана назвал неприемлемыми попытки смены режима в Иране",
+    "link": "https://www.interfax.ru/world/1132726",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "アゼルバイジャン大統領のイランへの外部干渉に対する立場を報道した記事で、発言内容は事実ベースだが、見出しで「非受け入れ可能」という評価的表現を強調しており、やや一方的な構成"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Россия и Пакистан договорились расширять сотрудничество в торговле и энергетике",
+    "link": "https://www.interfax.ru/business/1132723",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアとパキスタンの二国間関係強化に関する政治的合意を報道した記事で、事実中心の表現が主で、ロシアが主要な当事者として関わる国際政治の話題である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Литва перебросит войска к границе с Калининградской областью",
+    "link": "https://www.interfax.ru/world/1132722",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "リトアニアの大統領発言を中心に、カリーニングラード州との国境での軍事的な緊張と防衛強化の意図を報道している記事であり、戦争関連の話題が中心だが、事実報道と引用の混在により中立性がやや減少している。"
+    }
+  }
+]
