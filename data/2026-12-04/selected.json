@@ -1,0 +1,38 @@
+[
+  {
+    "source": "RBK",
+    "title": "Собянин показал, как идет строительство станции метро «Достоевская». Фото",
+    "link": "https://www.rbc.ru/society/29/06/2024/667ffb049a794725b2f9c49e",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "モスクワ地下鉄駅建設の進捗状況を報告する記事で、事実中心の報道であり、ロシア国内のインフラプロジェクトが主題です。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Сестры Хачатурян встретились на свободе. Восемь лет они не могли общаться — пока их дело не прекратили",
+    "link": "https://meduza.io/news/2026/12/03/sestry-hachaturyan-vstretilis-na-svobode-vosem-let-oni-ne-mogli-obschatsya-poka-ih-delo-ne-prekratili",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の刑事事件に関する報道で、8年間の分離後に姉妹が再会したという人間的な側面を事実ベースで伝えている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Послов Франции и Великобритании вызвали в МИД РФ — из-за фейкового разговора Макрона и Бернэма",
+    "link": "https://meduza.io/news/2026/12/03/poslov-frantsii-i-velikobritanii-vyzvali-v-mid-rf-iz-za-feykovogo-razgovora-makrona-i-bernema",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア外務省によるフランス・イギリス大使の召喚という外交的対応が事実ベースで報道されており、偽造会話という明確な事実を背景に説明しているが、ロシア政府の主張と批判を並列で記述する中立的なスタイルである"
+    }
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "source": "BBC",
+    "title": "Российская пропаганда тиражирует «расшифровку переговоров» Макрона и Бернема о блокаде Калининграда. Откуда она взялась?",
+    "link": "https://www.bbc.com/russian/articles/cmwy817d3pgzo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシアの偽情報キャンペーンを批判的に報道しながらも、事実ベースで西側各国の公式否定を引用し、事象の背景と真相を追及する記事である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Нелегальный мигрант с криминальным прошлым». Власти США объяснили задержание корреспондента Первого канала Михаила Акинченко",
+    "link": "https://www.bbc.com/russian/articles/cwy80pyvpzreo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "米国当局による露国営放送の記者拘束という国際的な政治問題で、米国の公式説明（見出しで強調）が一方的に報じられており、ロシア側の見解が限定的であるため"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Война в Украине: удары по Киеву и области, есть жертвы; в ЕС договорились ограничить выдачу виз россиянам",
+    "link": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナへの軍事支援決定と戦闘状況を報道しているが、ドイツ閣僚による«テロ»という評価的表現を引用しており、やや一方的な観点を含む"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Главная загадка Агаты Кристи. Ровно 100 лет назад писательница ушла из дома — никто до сих пор точно не знает, почему",
+    "link": "https://www.bbc.com/russian/articles/ck4gn0ry39emo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "イギリスの著名作家アガサ・クリスティの100年前の失踪事件を歴史的背景とともに報道した文化記事であり、ロシアとの関連性がない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Три дня ударов по Киеву. Главное",
+    "link": "https://www.bbc.com/russian/articles/c9gkl8gexllpo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシアによるキーウへの3日間連続の攻撃を事実ベースで報道しており、被害状況や軍事的変化を具体的に述べているが、ウクライナ側の情報が中心で中立性は比較的高い。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Хуанга допросили в Сенате о контрабанде чипов Nvidia в Китай и романе с предполагаемой китайской шпионкой. Главные заявления",
+    "link": "https://www.bbc.com/russian/articles/cmkg5lrxxx41o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国の企業幹部のセネート公聴会での証言を報道したもので、事実中心の記事だが、ロシアとの関わりがない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Глава Госдепа США сомневается в готовности России закончить войну. Он призвал Европу усилить поддержку Украины",
+    "link": "https://meduza.io/news/2026/12/03/glava-gosdepa-ssha-somnevaetsya-v-gotovnosti-rossii-zakonchit-voynu-on-prizval-evropu-usilit-podderzhku-ukrainy",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 3,
+      "reason": "米国国務長官の発言を中心に戦争交渉に関する記事だが、ロシアの意図を「疑わしい」と評価的に記述し、戦略的誤りと断定するなど一方的な見方が強い。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«С этими двумя „персонажами“ разговора не получится». Лавров — о переговорах с Европой после публикаций фейковой беседы Макрона и Бернэма",
+    "link": "https://meduza.io/news/2026/12/03/s-etimi-dvumya-personazhami-razgovora-ne-poluchitsya-lavrov-o-peregovorah-s-evropoy-posle-publikatsiy-feykovoy-besedy-makrona-i-bernema",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシア外相の強い非難的発言が記事の中心であり、フェイク情報の流布と外交関係の悪化という政治的対立を報道しているが、一定の事実報道の形式は保たれている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Сестры Хачатурян встретились на свободе. Восемь лет они не могли общаться — пока их дело не прекратили",
+    "link": "https://meduza.io/news/2026/12/03/sestry-hachaturyan-vstretilis-na-svobode-vosem-let-oni-ne-mogli-obschatsya-poka-ih-delo-ne-prekratili",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の刑事事件に関する報道で、8年間の分離後に姉妹が再会したという人間的な側面を事実ベースで伝えている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Российская пропаганда не заслуживает комментариев». Париж вслед за Лондоном назвал фейком «разговор Макрона и Бернэма»",
+    "link": "https://meduza.io/news/2026/12/03/rossiyskaya-propaganda-ne-zasluzhivaet-kommentariev-parizh-vsled-za-londonom-nazval-feykom-razgovor-makrona-i-bernema",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアのプロパガンダ戦術と情報操作を報道する記事で、フランスとイギリスの公式否定を中心に、ロシアの虚偽情報キャンペーンの実態を扱っている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Германии потребовали ускорить высылки граждан России, подлежащих депортации. С 2022 года из-за отсутствия авиасообщения они почти прекратились",
+    "link": "https://meduza.io/news/2026/12/03/v-germanii-potrebovali-uskorit-vysylki-grazhdan-rossii-podlezhaschih-deportatsii-s-2022-goda-iz-za-otsutstviya-aviasoobscheniya-oni-pochti-prekratilis",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "ドイツの当局がロシア国民の強制送還を加速させるよう要求した政治的な事案で、2022年以降の航空路の途絶による実務的な課題を事実ベースで報道している"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Послов Франции и Великобритании вызвали в МИД РФ — из-за фейкового разговора Макрона и Бернэма",
+    "link": "https://meduza.io/news/2026/12/03/poslov-frantsii-i-velikobritanii-vyzvali-v-mid-rf-iz-za-feykovogo-razgovora-makrona-i-bernema",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア外務省によるフランス・イギリス大使の召喚という外交的対応が事実ベースで報道されており、偽造会話という明確な事実を背景に説明しているが、ロシア政府の主張と批判を並列で記述する中立的なスタイルである"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Bloomberg рассказал о золотой лихорадке на рынке доменов из-за Трампа",
+    "link": "https://www.rbc.ru/technology_and_media/03/12/2026/6b11d19b61293029c1d52d30",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "トランプ大統領のAI用語変更がスロベニアのドメイン投機ブームを引き起こした経済ニュースで、ロシアとの関わりはなく、ドメイン登録業者の事実報告が中心"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Названы дата и место похорон заслуженного артиста Федора Казакова",
+    "link": "https://www.rbc.ru/society/01/12/2026/6b0efcc9f62b105c7cd6e254",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワ州の著名な俳優の葬儀に関する事務的な報道で、事実情報が中心だが感情的な引用が含まれており、ロシア国内の文化人の訃報として国内ニュースの特徴を持つ"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Собянин показал, как идет строительство станции метро «Достоевская». Фото",
+    "link": "https://www.rbc.ru/society/29/06/2024/667ffb049a794725b2f9c49e",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "モスクワ地下鉄駅建設の進捗状況を報告する記事で、事実中心の報道であり、ロシア国内のインフラプロジェクトが主題です。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Глава генштаба Польши заявил о серьезной нехватке средств ПВО НАТО",
+    "link": "https://www.rbc.ru/politics/03/12/2026/6b11d034285c74fa763e53ca",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "ポーランド参謀本部長のNATO防空能力不足に関する公式声明が事実ベースで報道されており、ロシアは潜在的脅威として言及されているが記事の中心ではない"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Россиянин по прозвищу Пельмень нокаутировал южноафриканца на Power Slap",
+    "link": "https://www.rbc.ru/sport/28/06/2025/685f96799a7947692e7c7959",
+    "meta": {
+      "category": "sports",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシア人格闘家の試合結果を事実中心に報道した記事で、評価的表現はほぼなく、ロシア人選手が主役だが、スポーツ速報としての情報量は限定的である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Эксперты рассказали о давней школе криптографии России против угроз ИИ",
+    "link": "https://www.rbc.ru/rbcfreenews/6affb9a8e8791267474bdbe1",
+    "meta": {
+      "category": "science",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの暗号化技術の歴史的優位性について専門家の肯定的な評価が中心となっており、やや一方的な主張が含まれている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "В МИД РФ заявили, что оправдания Лондона и Парижа не выдерживают критики",
+    "link": "https://www.interfax.ru/russia/1133260",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシア外務省が英仏指導部の声明を「批判に耐えない」と一方的に否定する主張を中心に報じており、ロシア側の見解を強調する評価的な表現が顕著である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Киргизия рассчитывает на взаимодействие с ОБСЕ при проведении президентских выборов",
+    "link": "https://www.interfax.ru/world/1133257",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "キルギスの大統領選挙におけるOBSE（欧州安全保障協力機構）との協力に関する政府声明の報道であり、事実中心で評価的表現が少なく、ただし短い速報的な内容でありロシアとの直接的な関わりもない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Норвегия и Великобритания расширяют оборонное сотрудничество",
+    "link": "https://www.interfax.ru/world/1133256",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "ノルウェーと英国の防衛協力拡大についての報道だが、冒頭で«серьезная ситуация в политике безопасности»と安全保障上の懸念に言及しており、やや評価的な文脈が含まれている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Два жителя Энергодара пострадали вследствие украинских атак",
+    "link": "https://www.interfax.ru/russia/1133255",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 4,
+      "reason": "ウクライナによる攻撃で負傷者が出たというエネルゴダル市当局者の発言を中心に報道した記事で、一方的な観点からの報道であり、被害を強調する表現が見られる"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Игра альковов // Пушкинский музей представил выставку о маркизе де Помпадур",
+    "link": "https://www.kommersant.ru/doc/9149257",
+    "meta": {
+      "category": "culture",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 2,
+      "reason": "プーシキン美術館でのロココ美術展の紹介記事で、マルキーズの知的貢献を評価的に描きながらも、展示内容や歴史的背景を説明する文化報道である。"
+    }
+  }
+]
