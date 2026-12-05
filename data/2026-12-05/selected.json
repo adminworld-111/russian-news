@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Meduza",
+    "title": "Власти США обвинили в мошенничестве казахстанского бизнесмена Тимура Турлова и его Freedom Holding",
+    "link": "https://meduza.io/news/2026/12/04/vlasti-ssha-obvinili-v-moshennichestve-kazahstanskogo-biznesmena-timura-turlova-i-ego-freedom-holding",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "米国SECによるカザフスタンの実業家と企業への詐欺疑惑の提訴という国際的な経済事件で、事実中心の報道だが、ロシアとの関わりは限定的である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В Австралии создали шрифт, который не могут прочитать нейросети",
+    "link": "https://www.rbc.ru/rbcfreenews/69f211dd9a7947e40131835a",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "オーストラリアの大学による人工知能対策技術の開発ニュースで、ロシアとの関わりはなく、事実報道中心だが評価的表現が若干含まれている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Суд в США приговорил бывшего советника Трампа по нацбезопасности Болтона к полугоду тюрьмы",
+    "link": "https://www.bbc.com/russian/articles/cmn4k2e5v24zo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の司法判決に関する事実報道であり、ロシアとの関わりはなく、記事はボルトンの立場と裁判所の判決を中立的に伝えているが、評価的表現はほぼない。"
+    }
+  }
+]

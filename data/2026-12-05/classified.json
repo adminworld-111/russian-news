@@ -1,0 +1,290 @@
+[
+  {
+    "source": "BBC",
+    "title": "Война в Украине: Россия снова атаковала Киев ракетами и дронами, известно о двух погибших",
+    "link": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ウクライナへのロシアの軍事攻撃を事実ベースで報道した記事で、死傷者数や攻撃パターンなどの具体的情報が含まれており、ロシアの主張と現地報告の矛盾にも言及している。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Суд в США приговорил бывшего советника Трампа по нацбезопасности Болтона к полугоду тюрьмы",
+    "link": "https://www.bbc.com/russian/articles/cmn4k2e5v24zo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の司法判決に関する事実報道であり、ロシアとの関わりはなく、記事はボルトンの立場と裁判所の判決を中立的に伝えているが、評価的表現はほぼない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Пять сотрудников погибли при «нештатной ситуации» в ядерном центре в Сарове. Что известно",
+    "link": "https://www.bbc.com/russian/articles/cmwy5r2g1lv7o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシアの核兵器開発施設での死亡事故を報じており、当局の「脅威なし」という主張が引用されている一方で、事実報道中心だが当局発表の検証不足の側面がある。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Британский студент получил 25 лет тюрьмы за жестокое убийство в стиле сериала «Декстер»",
+    "link": "https://www.bbc.com/russian/articles/c3kgdzwqpg7go?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 1,
+      "reason": "イギリスの殺人事件についての報道で、ロシアとは関係がなく、劇的な表現が含まれているが事実ベースの記事である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Кому выгодна «утечка разговора» Макрона и Бернема?",
+    "link": "https://www.bbc.com/russian/watch/cm4gnrnn3224o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシア当局の主張と西側諸国の反論を両方紹介しているが、«утечка»の信憑性について「大多数の独立系専門家が不信頼と名指し」との記述があり、やや一方的な評価が含まれている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Подготовка преемницы в Ташкенте? Что может означать визит дочери президента Узбекистана Мирзиёева в Москву к Путину",
+    "link": "https://www.bbc.com/russian/articles/cmdx147vre32o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "ウズベキスタン大統領の後継者準備という推測的な見出しと分析が中心だが、事実に基づいた背景情報が充実しており、ロシア・ウズベキスタン関係の文脈で報道されている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Умер композитор Ральф Зигель. Он создал группу Dschinghis Khan и написал их хит «Moskau»",
+    "link": "https://meduza.io/news/2026/12/05/umer-kompozitor-ralf-zigel-on-sozdal-gruppu-dschinghis-khan-i-napisal-ih-hit-moskau",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 2,
+      "reason": "ドイツの作曲家ラルフ・ジーゲルの訃報を事実中心に報道した記事で、ロシアとの関連は「モスクワ」という曲とジンギスハン楽団がソビエト風というテーマのみ"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Китай во время испытаний нового космического оружия пытался сбить со спутника ракету, запущенную с Земли",
+    "link": "https://meduza.io/news/2026/12/04/kitay-vo-vremya-ispytaniy-novogo-kosmicheskogo-oruzhiya-pytalsya-sbit-so-sputnika-raketu-zapuschennuyu-s-zemli",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "中国の宇宙兵器試験に関する国際的なニュースで、ロシアとの直接的な関わりはなく、米国の識別情報を中国の公式説明と対比させる構成が見られるため"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Бывший советник Трампа Джон Болтон получил полгода тюрьмы за незаконное хранение секретной информации. Он использовал ее в работе над мемуарами",
+    "link": "https://meduza.io/news/2026/12/04/byvshiy-sovetnik-trampa-dzhon-bolton-poluchil-polgoda-tyurmy-za-nezakonnoe-hranenie-sekretnoy-informatsii-on-ispolzoval-ee-v-rabote-nad-memuarami",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の政治人物に関する司法判決の報道であり、事実中心で評価的表現が少なく、ロシアとの関わりはほぼない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Биткоин упал ниже 50 тысяч долларов",
+    "link": "https://meduza.io/news/2026/12/04/bitkoin-upal-nizhe-50-tysyach-dollarov",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "ビットコイン価格下落を事実ベースで報道し、原因も客観的に説明しているが、ロシアとの関連性がほぼなく、国際的な暗号資産市場の標準的なニュースである。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Власти США обвинили в мошенничестве казахстанского бизнесмена Тимура Турлова и его Freedom Holding",
+    "link": "https://meduza.io/news/2026/12/04/vlasti-ssha-obvinili-v-moshennichestve-kazahstanskogo-biznesmena-timura-turlova-i-ego-freedom-holding",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "米国SECによるカザフスタンの実業家と企業への詐欺疑惑の提訴という国際的な経済事件で、事実中心の報道だが、ロシアとの関わりは限定的である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Делегацию России на саммите G20 в Майами возглавит Лавров. США приглашали Путина",
+    "link": "https://meduza.io/news/2026/12/04/delegatsiyu-rossii-na-sammite-g20-v-mayami-vozglavit-lavrov-ssha-priglashali-putina",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシアの国際外交における重要な決定（G20サミットへの代表団長）を報じ、背景として米国の招待やウクライナ問題との関連を述べており、事実中心だが米国議員の反対や«большой войны»という評価的表現が含まれている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В США задержали пилота самолета, сбрасывавшего листовки над Гаваной",
+    "link": "https://www.rbc.ru/politics/05/12/2026/6b13782417aba827a26bb08e",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国とキューバ間の政治的緊張に関わる事件報道だが、ロシアとは無関係で、事実中心の短い速報である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Трамп посмертно помиловал джазовую певицу Билли Холидей",
+    "link": "https://www.rbc.ru/rbcfreenews/6a49c37c9a794760b026a19b",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国大統領による歴史的な恩赦決定に関する事実報道であり、ロシアとは無関係な米国内政のニュースである。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В Австралии создали шрифт, который не могут прочитать нейросети",
+    "link": "https://www.rbc.ru/rbcfreenews/69f211dd9a7947e40131835a",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "オーストラリアの大学による人工知能対策技術の開発ニュースで、ロシアとの関わりはなく、事実報道中心だが評価的表現が若干含まれている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Стубб назвал прямые переговоры Европы с Путиным условием мира на Украине",
+    "link": "https://www.rbc.ru/politics/05/12/2026/6b136106f23ccc4579a03964",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナ紛争の停戦交渉に関する記事で、フィンランド大統領がプーチンとの直接対話の必要性を主張しており、戦争関連の政治的発言が中心だが、一方の見解が強調されている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "США уничтожили второй за неделю минный катер Ирана в Ормузском проливе",
+    "link": "https://www.rbc.ru/politics/25/08/2026/6a8d67239a7947dba85a2eed",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国による無人艇の撃破という軍事行動の事実報道だが、米軍の正当性強調や国際航路の安全確保というナレーティブが一方的であり、イランの立場や背景説明が欠けている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В Санкт-Петербурге вырастут штрафы за неоплату парковки",
+    "link": "https://www.rbc.ru/rbcfreenews/68e913a29a7947b24162d07a",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "サンクトペテルブルク市の駐車違反罰金引き上げに関する事務的な告知記事で、ロシア国内の地方政治が主題であり、事実説明が中心である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "В мэрии Москвы сообщили, что очистка от снега ведется в круглосуточном режиме",
+    "link": "https://www.interfax.ru/moscow/1133513",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワ市の除雪作業に関する公式発表で、事実中心の報道だが短い速報性の強い内容であり、ロシア国内の都市行政の話題である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Трамп заявил, что причина крушения F-16 в райфоне Ормуза пока не установлена",
+    "link": "https://www.interfax.ru/world/1133514",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国大統領による軍用機墜落事故についての発言報道であり、ロシアとの関わりがなく、速報的な事実報道が中心である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Пентагон не исключает, что американский истребитель сбит Ираном",
+    "link": "https://www.interfax.ru/world/1133512",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国とイランの軍事的対立を事実ベースで報道していますが、ロシアとの関わりがなく、速報的な内容です"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "В CENTCOM сообщили об уничтожении иранского морского дрона в Ормузе",
+    "link": "https://www.interfax.ru/world/1133511",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国とイランの軍事紛争を速報的に報じた記事で、米国CENTCOMの公式発表を中心に構成されており、一方の見解が中心となっている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Истребитель ВВС США F-16 потерпел крушение недалеко от Ирана",
+    "link": "https://www.interfax.ru/world/1133510",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国とイランの軍事紛争に関する事実報道であり、ロシアとの直接的な関わりはなく、記事自体も中立的だが、政治的背景の説明が限定的である。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Прокатная десятка // Что посмотреть в кино на выходных 5–6 декабря",
+    "link": "https://www.kommersant.ru/doc/9163766",
+    "meta": {
+      "category": "culture",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 4,
+      "reason": "週末の映画鑑賞ガイドであり、ロシアの映画批評家による評価的な表現が含まれているが、複数の批評家の異なる見解を提示しているため中程度の中立性を持つ"
+    }
+  }
+]
