@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Interfax",
+    "title": "Овечкин прервал антирекордную серию матчей без голов",
+    "link": "https://www.sport-interfax.ru/1133617",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 3,
+      "reason": "ロシア人ホッケー選手オフチキンのゴール記録に関する事実報道であり、背景情報も含まれているが、速報的な内容である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Франция вдвое сократит выдачу виз россиянам в 2027 году",
+    "link": "https://meduza.io/news/2026/12/05/frantsiya-vdvoe-sokratit-vydachu-viz-rossiyanam-v-2027-godu",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "フランスのロシア国民へのビザ発給制限措置に関する政策発表で、事実中心の報道であり、ロシアが主要な当事者として関わる国際政治の記事である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "При нападении на рудник иностранной компании в Пакистане убиты трое иностранцев и пятеро пакистанцев",
+    "link": "https://www.bbc.com/russian/articles/cmkg539y7n6po?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "パキスタンの鉱山施設への武装勢力による襲撃事件を事実ベースで報道しており、ロシアとの関わりはない"
+    }
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "source": "BBC",
+    "title": "В США расстрелян Нидал Хасан, казнь которого Пит Хегсет хотел транслировать в прямом эфире",
+    "link": "https://www.bbc.com/russian/articles/cv4gn2r44g38o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国での死刑執行という事実を報道しているが、「放送したかった」という政治的背景の描写が含まれており、やや事実報道を超えた選別的な情報提示が見られる"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Война в Украине: российские войска весь день атаковали Запорожье и область, есть погибшие",
+    "link": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ウクライナ側の当局者の発言に基づいた攻撃被害の事実報道であり、ロシア側のコメントがないため中立性は高いが、被害の詳細記述が主体となっている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Глава британской разведки MI6 обвиняет Россию в диверсиях, убийствах и кибератаках",
+    "link": "https://www.bbc.com/russian/articles/cqdj1m8z97yjo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "英国情報機関トップのロシア非難を報道する記事であり、ロシアが主要な当事者として関わる国際政治ニュースだが、一方の発言が中心で中立性に課題がある"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "При нападении на рудник иностранной компании в Пакистане убиты трое иностранцев и пятеро пакистанцев",
+    "link": "https://www.bbc.com/russian/articles/cmkg539y7n6po?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "パキスタンの鉱山施設への武装勢力による襲撃事件を事実ベースで報道しており、ロシアとの関わりはない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Болельщики «Манчестер Юнайтед» заблокировали команду на базе перед игрой Премьер-лиги",
+    "link": "https://www.bbc.com/russian/articles/cq0l3j7p0d5go?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "sports",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "イングランドのフットボールクラブのサポーター抗議活動に関する速報的な事実報道であり、ロシアとの関わりがない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Трамп выбрал нового пресс-секретаря — экс-советника по нацбезопасности Уолтца. Он был уволен после того, как добавил журналиста в секретный чат в Signal",
+    "link": "https://www.bbc.com/russian/articles/c5dj1mydyvj1o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の政権人事に関する事実報道であり、ロシアとの直接的な関係はなく、事務的な報道内容である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В США казнили Нидала Хасана. Его расстрел изначально планировали показывать в прямом эфире",
+    "link": "https://meduza.io/news/2026/12/05/v-ssha-kaznili-nidalf-hasana-ego-rasstrel-iznachalno-planirovali-pokazyvat-v-pryamom-efire",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国内の死刑執行という犯罪事件の報道であり、事実情報が中心だがロシアとの関わりがない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Мы не признаем эту статистику». Лавров — о 700 тысячах погибших на войне российских военных",
+    "link": "https://meduza.io/news/2026/12/05/my-ne-priznaem-etu-statistiku-lavrov-o-700-tysyachah-pogibshih-na-voyne-rossiyskih-voennyh",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア外相がウクライナ戦争におけるロシア軍の死傷者数の公式統計を否定する発言を報道した記事で、政府見解と独立メディアの推計が対比されており、一定の背景情報がある"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Франция вдвое сократит выдачу виз россиянам в 2027 году",
+    "link": "https://meduza.io/news/2026/12/05/frantsiya-vdvoe-sokratit-vydachu-viz-rossiyanam-v-2027-godu",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "フランスのロシア国民へのビザ発給制限措置に関する政策発表で、事実中心の報道であり、ロシアが主要な当事者として関わる国際政治の記事である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Выход нового романа Мишеля Уэльбека отложен. Писателя подозревают в сексуализированном насилии на съемках фильма",
+    "link": "https://meduza.io/news/2026/12/05/vyhod-novogo-romana-mishelya-uelbeka-otlozhen-pisatelya-podozrevayut-v-seksualizirovannom-nasilii-na-s-emkah-filma",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "フランスの著名作家の出版延期と性暴力疑疑に関する速報であり、ロシアとの関連性がなく、事実報道中心だが情報量は限定的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Глава MI6 заявила, что у Великобритании нет планов нанести РФ «стратегическое поражение»",
+    "link": "https://meduza.io/news/2026/12/05/glava-mi6-zayavila-chto-u-velikobritanii-net-planov-nanesti-rf-strategicheskoe-porazhenie",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 4,
+      "reason": "ウクライナ戦争におけるロシアの軍事損失と情報工作をイギリス情報機関幹部の発言を中心に報道しており、ロシア側の主張や文脈が欠けた一方的な評価が含まれている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Война. 1746-й день. Войска РФ ударили ракетами по второй дамбе на Днепре в Черкасской области. В Запорожье российский дрон атаковал площадь с новогодней елкой",
+    "link": "https://meduza.io/feature/2026/12/05/voyna",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナ戦争の日次報道であり、ロシアの攻撃を事実ベースで報じているが、読者の感情的な反応を引き出そうとする呼びかけが含まれており、完全に中立的ではない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Глава ЦРУ считает, что к концу года Иран лишится доходов от продажи нефти",
+    "link": "https://www.interfax.ru/world/1133620",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "イランの経済制裁についてのアメリカCIA長官の発言を報道した記事で、ロシアとの直接的な関係は薄く、アメリカ側の政策主張が中心となっており、一定の評価的表現が含まれている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Ракета SpaceX отправила на орбиту спутники оптико-электронной разведки США",
+    "link": "https://www.interfax.ru/world/1133619",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国の偵察衛星打ち上げに関する事実報道であり、ロシアとの直接的な関係がなく、技術的な速報が中心である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Президент Бразилии Лула да Силва перенес операцию по удалению новообразования",
+    "link": "https://www.interfax.ru/world/1133618",
+    "meta": {
+      "category": "incident",
+      "neutrality": 5,
+      "value": 1,
+      "russia": 1,
+      "reason": "ブラジル大統領の医療手術に関する事実報道であり、ロシアとの関わりがなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Овечкин прервал антирекордную серию матчей без голов",
+    "link": "https://www.sport-interfax.ru/1133617",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 3,
+      "reason": "ロシア人ホッケー選手オフチキンのゴール記録に関する事実報道であり、背景情報も含まれているが、速報的な内容である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Землетрясение магнитудой 4,3 произошло у побережья Сахалина",
+    "link": "https://www.interfax.ru/russia/1133616",
+    "meta": {
+      "category": "incident",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア領サハリン州での地震報道で、事実的で客観的な内容だが、速報的で学習教材としては限定的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "КСИР захватил беспилотный катер, который спас летчика истребителя ВВС США",
+    "link": "https://www.interfax.ru/world/1133615",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イランによる米国無人艇の捕獲という事実報道が中心で、事件の客観的な説明だが、ロシアとの関わりは全くない"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Трамп посмертно помиловал джазовую певицу Билли Холидей",
+    "link": "https://www.kommersant.ru/doc/9164302",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国の著名ジャズ歌手ビリー・ホリデイへのトランプ前大統領による恩赦という文化的話題で、ロシアとの関わりがなく、事実中心の報道であるが速報的で記事の価値は限定的である。"
+    }
+  }
+]
