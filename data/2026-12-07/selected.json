@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Meduza",
+    "title": "«Татнефть» ограничила продажу бензина на заправках по всей России — и запретила набирать его в канистры",
+    "link": "https://meduza.io/news/2026/12/06/tatneft-ogranichila-prodazhu-benzina-na-zapravkah-po-vsey-rossii-i-zapretila-nabirat-ego-v-kanistry",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の石油企業による燃料販売制限という経済ニュースで、事実中心の報道であるが、制限の理由や背景の説明が限定的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Самолет, принадлежащий правительству США, прилетел в Москву. Кто был на борту — неясно",
+    "link": "https://meduza.io/news/2026/12/06/samolet-prinadlezhaschiy-pravitelstvu-ssha-priletel-v-moskvu-kto-byl-na-bortu-neyasno",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "米政府機関所属の航空機のモスクワ着陸という事実を報道しており、評価的表現は少なく、背景情報として過去の訪問例を参考情報として記載しているが、具体的な交渉内容や政治的意図については不明とされている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "ИИ помог разгадать величайшую загадку математики. Кому достанется премия в 1 млн долларов?",
+    "link": "https://www.bbc.com/russian/articles/cx24e6gd2znyo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "AIと数学の新展開についての国際的なニュースで、ロシアとの関係性は低いが、科学的な重要性と倫理的な問題提起を含む教材価値がある"
+    }
+  }
+]

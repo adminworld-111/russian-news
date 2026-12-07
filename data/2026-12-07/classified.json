@@ -1,0 +1,194 @@
+[
+  {
+    "source": "BBC",
+    "title": "Гади Айзенкот заявил, что станет премьер-министром Израиля вместо Нетаньяху. Пока он сформировал лишь правительство меньшинства",
+    "link": "https://www.bbc.com/russian/articles/cxj05vrdgj0lo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イスラエルの政治指導者交代の可能性について事実ベースで報道しており、引用された発言も中立的であるが、ロシアとの関連性がない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Война в Украине: главком ВСУ Драпатый заявил, что фронт удалось стабилизировать, а боевые потери снизить",
+    "link": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナ軍司令官の発言を中心に戦況報告をしているが、引用の曖昧性や不完全な情報について記事側から指摘があり、やや批判的な論調を含んでいる。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "В Сиднее тысячи людей почтили память жертв нападения на пляже Бонди",
+    "link": "https://www.bbc.com/russian/articles/cw62p6p05mj2o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "オーストラリアのシドニーでの追悼式典を報道した記事で、ロシアとの関わりがなく、事実報道が中心だが速報的な内容である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Израиль заявил об убийстве главы военного крыла ХАМАС в Газе",
+    "link": "https://www.bbc.com/russian/articles/cmn50gvp3nr2o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "ガザ戦争におけるイスラエルの軍事作戦とハマス幹部殺害が主題で、イスラエル政府の公式声明を中心に報道されており、ロシアとは関係がない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "ИИ помог разгадать величайшую загадку математики. Кому достанется премия в 1 млн долларов?",
+    "link": "https://www.bbc.com/russian/articles/cx24e6gd2znyo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "AIと数学の新展開についての国際的なニュースで、ロシアとの関係性は低いが、科学的な重要性と倫理的な問題提起を含む教材価値がある"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "В США расстрелян Нидал Хасан, казнь которого Пит Хегсет хотел транслировать в прямом эфире",
+    "link": "https://www.bbc.com/russian/articles/cv4gn2r44g38o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国での死刑執行という事件報道だが、ロシアとの関係性がほぼなく、事実の報道に加えて政治的な背景（放映計画）が含まれている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Самолет, принадлежащий правительству США, прилетел в Москву. Кто был на борту — неясно",
+    "link": "https://meduza.io/news/2026/12/06/samolet-prinadlezhaschiy-pravitelstvu-ssha-priletel-v-moskvu-kto-byl-na-bortu-neyasno",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "米政府機関所属の航空機のモスクワ着陸という事実を報道しており、評価的表現は少なく、背景情報として過去の訪問例を参考情報として記載しているが、具体的な交渉内容や政治的意図については不明とされている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Литва планирует ограничить маршруты для россиян, которые едут транзитом в Калининградскую область",
+    "link": "https://meduza.io/news/2026/12/06/litva-planiruet-ogranichit-marshruty-dlya-rossiyan-kotorye-edut-tranzitom-v-kaliningradskuyu-oblast",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "リトアニアがロシア国民のカリーニングラード州への通過ルートを制限する政策決定に関する事実報道であり、ロシアが主要な当事者である国際的な政治問題だが、感情的表現は少ない"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Татнефть» ограничила продажу бензина на заправках по всей России — и запретила набирать его в канистры",
+    "link": "https://meduza.io/news/2026/12/06/tatneft-ogranichila-prodazhu-benzina-na-zapravkah-po-vsey-rossii-i-zapretila-nabirat-ego-v-kanistry",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の石油企業による燃料販売制限という経済ニュースで、事実中心の報道であるが、制限の理由や背景の説明が限定的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Правительство России отказалось называть сроки восстановления Крымского моста. Но утверждает, что «строители работают полным ходом»",
+    "link": "https://meduza.io/news/2026/12/06/pravitelstvo-rossii-otkazalos-nazyvat-sroki-vosstanovleniya-krymskogo-mosta-no-utverzhdaet-chto-stroiteli-rabotayut-polnym-hodom",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ウクライナによるクリミア大橋への攻撃と復旧状況について、ロシア政府高官の発言を中心に報道した記事で、ロシア当局の主張と独立系専門家の見解の対比により一定程度のバランスがあるが、復旧作業の実態に関する詳細な検証が不足している。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Война. 1747-й день. В Украине снимут бронь с сотрудников десятков тысяч предприятий. «Иначе завтра вообще некого будет призывать в армию», объяснил премьер-министр",
+    "link": "https://meduza.io/feature/2026/12/06/voyna",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナの徴兵政策変更を報じた記事で、事実報道が中心だが、一部読者の感情的投稿の掲載と政策正当化の発言が含まれており、やや一方的な構成"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Дмитрия Медведева переизбрали председателем «Единой России»",
+    "link": "https://meduza.io/news/2026/12/06/dmitriya-medvedeva-pereizbrali-predsedatelem-edinoy-rossii",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア与党『統一ロシア』の党首再選と党指導部の人事を報じた記事で、プーチン大統領の発言に評価的な表現が含まれているため中立性が若干低い"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "В зоне СВО за сутки уничтожены более 130 пунктов управления БПЛА украинской армии",
+    "link": "https://www.interfax.ru/russia/1133733",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア軍による戦果報告を一方的に記述した速報で、ウクライナ側の反論や検証がなく、ロシア国防省発表の数字をそのまま伝える形式"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Доходы крупнейших оборонных компаний мира в 2025 году достигли рекордных $766 млрд",
+    "link": "https://www.interfax.ru/world/1133731",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 2,
+      "reason": "世界の防衛産業の収益動向を客観的なデータで報道しており、ロシアは直接的な記事の主人公ではなく、国際的な軍事産業の成長全体を取り扱う経済記事である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "\"Ростех\" занял третье место по доходам от продажи вооружений в мире по версии SIPRI",
+    "link": "https://www.interfax.ru/world/1133730",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの防衛企業ロステックの国際的な武器売上ランキングと収益成長に関する事実報道であり、ロシア経済の重要な指標を提供している"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Не менее 36 человек пострадали из-за торнадо в Арканзасе, повреждены более 200 домов",
+    "link": "https://www.interfax.ru/world/1133729",
+    "meta": {
+      "category": "incident",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国アーカンソー州の竜巻による被害報道で、事実中心の客観的な記述だがロシアとの関連性がなく、短い速報的な内容である。"
+    }
+  }
+]
