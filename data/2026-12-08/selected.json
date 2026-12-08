@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Meduza",
+    "title": "Путин разрешил продажу российской «дочки» ING — крупнейшего банка Нидерландов. В самом банке, пытавшемся уйти из России с начала войны, уже не надеялись на сделку",
+    "link": "https://meduza.io/news/2026/12/08/putin-razreshil-prodazhu-rossiyskoy-dochki-ing-krupneyshego-banka-niderlandov-v-samom-banke-pytavshemsya-uyti-s-rossiyskogo-rynka-s-nachala-voyny-uzhe-ne-nadeyalis-na-sdelku",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア政府がオランダ大手銀行の子会社の株式売却を認可した経済ニュースで、事実を中心に報道しながらも銀行側の願いの表現により若干の評価性を含む"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Вещественный договор // «ГЭС-2» показывает «Вещи, идолы, бананы»",
+    "link": "https://www.kommersant.ru/doc/9165466",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "モスクワの文化施設「ГЭС-2」の5周年を記念した彫刻展覧会の紹介記事で、事実中心の報道であり、ロシア国内の文化イベントが主題である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Как сделать 3D-печать серийной технологией",
+    "link": "https://www.rbc.ru/opinions/economics/08/12/2026/6b166c32730f80f62273d29e",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 4,
+      "reason": "3Dプリンティング技術の仕組みと利点を説明し、ロシア政府が2030年までの発展戦略を承認した事実を伝える、比較的中立的で教育的価値のある記事。"
+    }
+  }
+]

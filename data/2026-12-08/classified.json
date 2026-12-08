@@ -1,0 +1,290 @@
+[
+  {
+    "source": "BBC",
+    "title": "В Великобритании детям младше 16 лет запретят пользоваться соцсетями с конца мая",
+    "link": "https://www.bbc.com/russian/articles/cw4gnvrxz0nko?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イギリスの16歳未満のSNS利用禁止政策に関する事実報道であり、ロシアとほぼ関係がない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "НАСА показало первые снимки Вселенной, сделанные новым мощным космическим телескопом",
+    "link": "https://www.bbc.com/russian/articles/crpdw52vl1qeo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 5,
+      "value": 4,
+      "russia": 1,
+      "reason": "NASAの新型宇宙望遠鏡の観測開始に関する事実報道であり、ロシアとの関わりがなく、科学分野の標準的なニュースです。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Осужденная на 30 лет за убийство сбежала из бельгийской тюрьмы, переодевшись в одежду дочери",
+    "link": "https://www.bbc.com/russian/articles/ck987m238523o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ベルギーの刑務所からの脱獄事件を事実的に報道した短い速報記事であり、ロシアとほぼ関係がない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Объявлены номинанты на «Золотой глобус»-2027. Больше всего номинаций у «Одиссеи»; «Минотавр» претендует на награду за лучший неанглоязычный фильм",
+    "link": "https://www.bbc.com/russian/articles/c6d91vevznkno?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 2,
+      "reason": "映画賞のノミネーション発表という事実報道中心で評価的表現がなく中立的だが、速報的な内容で教材としての深さに欠け、ロシアとの関わりは受賞候補作品にロシア人の監督・俳優が含まれる程度"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Подорожание билетов неизбежно». Бюджетные авиакомпании закрываются из-за высоких цен на топливо",
+    "link": "https://www.bbc.com/russian/articles/cw8dvl5dvnmvo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "ヨーロッパの格安航空会社の経営危機を事実ベースで報道した記事であり、ロシアとの関わりがほぼない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Москву второй раз за три дня прилетел правительственный самолет США. Зачем — неизвестно",
+    "link": "https://meduza.io/news/2026/12/08/v-moskvu-vtoroy-raz-za-tri-dnya-priletel-pravitelstvennyy-samolet-ssha",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "米国政府機のモスクワ着陸という事実を客観的なフライトデータで報道しており、公式発表がないことを指摘する速報的な記事"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Путин разрешил продажу российской «дочки» ING — крупнейшего банка Нидерландов. В самом банке, пытавшемся уйти из России с начала войны, уже не надеялись на сделку",
+    "link": "https://meduza.io/news/2026/12/08/putin-razreshil-prodazhu-rossiyskoy-dochki-ing-krupneyshego-banka-niderlandov-v-samom-banke-pytavshemsya-uyti-s-rossiyskogo-rynka-s-nachala-voyny-uzhe-ne-nadeyalis-na-sdelku",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア政府がオランダ大手銀行の子会社の株式売却を認可した経済ニュースで、事実を中心に報道しながらも銀行側の願いの表現により若干の評価性を含む"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "WSJ: США остановят передачу разведданных Украине в случае шатдауна",
+    "link": "https://meduza.io/news/2026/12/08/wsj-ssha-ostanovyat-peredachu-razveddannyh-ukraine-v-sluchae-shatdauna",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "米国の政府資金不足時にウクライナ支援を停止する可能性についての報道であり、戦争関連の軍事支援が話題の中心だが、一部の表現が推測的で中立性がやや低い"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Если он закончит войну, он станет первым, кого пригласят». Трамп — о приглашении Зеленского на саммит G20",
+    "link": "https://meduza.io/news/2026/12/08/esli-on-zakonchit-voynu-on-stanet-pervym-kogo-priglasyat-tramp-o-priglashenii-zelenskogo-na-sammit-g20",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "米国とウクライナの外交関係およびG20サミットに関する政治的対立を扱っており、トランプとゼレンスキーの相互批判を報道していることから、一方的な評価を含むが、背景や論点の複雑性は示されている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Александра Кержакова выдвинули на должность министра спорта Ленинградской области. В 2023 году он выступал против войны",
+    "link": "https://meduza.io/news/2026/12/08/aleksandra-kerzhakova-vydvinuli-na-dolzhnost-ministra-sporta-leningradskoy-oblasti-v-2023-godu-on-vystupal-protiv-voyny",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "レニングラード州のスポーツ委員会委員長職へのキルザコフ氏の任命は州知事による人事案件であり、事実ベースの報道だが、見出しの「2023年に戦争に反対」という情報と本文の関連性が不明確で、速報的な内容である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Трамп пригрозил прекратить помощь Украине в случае шатдауна в США. Он может начаться через пять дней",
+    "link": "https://meduza.io/news/2026/12/07/tramp-prigrozil-prekratit-pomosch-ukraine-v-sluchae-shatdauna-v-ssha-on-mozhet-nachatsya-cherez-pyat-dney",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 3,
+      "reason": "米国大統領の政治的脅迫声明を報道した記事であり、ウクライナ支援という国際政治の重要なテーマを扱っているが、記事は脅迫内容を直接引用して強調し、民主党への批判的な文脈を含んでいるため中立性がやや低い。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Овечкин не смог набрать очков в матче НХЛ",
+    "link": "https://www.rbc.ru/sport/06/12/2026/6b15303670ba36ef46e04aef",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 4,
+      "reason": "NHLの試合結果とロシア人選手オベチキンの個人成績についての事実的な速報であり、ロシア選手の活動に関わるスポーツ記事"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Как сделать 3D-печать серийной технологией",
+    "link": "https://www.rbc.ru/opinions/economics/08/12/2026/6b166c32730f80f62273d29e",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 4,
+      "reason": "3Dプリンティング技術の仕組みと利点を説明し、ロシア政府が2030年までの発展戦略を承認した事実を伝える、比較的中立的で教育的価値のある記事。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "На совет директоров Nvidia подали иск из-за возвращения Хуанга",
+    "link": "https://www.rbc.ru/politics/07/12/2026/6b1607b3e0af7bfd445a4c5e",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "Nvidiaの経営陣交代に関する米国での訴訟報道であり、事実中心だが「疑問を引き起こす」など評価的表現が含まれ、ロシアとの関わりはほぼない。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Умерла актриса Театра армии Людмила Татарова",
+    "link": "https://www.rbc.ru/rbcfreenews/6b17a9fa3c508cba9ceb40e6",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの劇場女優の訃報を事実的に報じた記事で、ロシア文化人物に関する情報提供が中心"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Уроженцу Берлина дали 22 года за подготовку диверсии в Петербурге",
+    "link": "https://www.rbc.ru/rbcfreenews/6ac35dbbb0939ae95f8d9f27",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア内での爆発物準備事件の判決報道であり、事実中心の記述ながら短い速報的な内容"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Курс юаня впервые почти за два месяца поднялся выше ₽12,5",
+    "link": "https://www.rbc.ru/quote/08/12/2026/6b17a480064988f8923ade02",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア通貨ルーブルと中国人民元の為替変動が主要な報道内容で、ロシア経済に直結した事実報道だが、専門家の見方が地政学的リスクなど解釈的な表現を含んでいる"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Китайские ученые представили в Таджикистане технологии мониторинга водных ресурсов",
+    "link": "https://www.interfax.ru/business/1134021",
+    "meta": {
+      "category": "science",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 1,
+      "reason": "中国がタジキスタンで水資源監視技術を発表した科学交流イベントの事実報道であり、ロシアとの関わりは掲載元がモスクワ発のインターファクス通信であることのみ。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Узбекистан и Катар обсуждают 38 проектов на $6,8 млрд в энергетике, транспорте, недвижимости",
+    "link": "https://www.interfax.ru/business/1134020",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "ウズベキスタンとカタール間の投資プロジェクトについての事実報道であり、ロシアとの関わりはほぼなく、単なる経済ニュースである。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Шойгу заявил, что РФ считает долгом противодействие колониальным практикам Запада",
+    "link": "https://www.interfax.ru/russia/1134016",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア高官の発言を報じたもので、西側を批判する表現が中心であり、事実報道というより一方的な主張の紹介となっている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Почти 3 тыс. грузовиков ждут со стороны РФ открытия Военно-Грузинской дороги",
+    "link": "https://www.interfax.ru/russia/1134018",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシア側から見た道路閉鎖による物流停滞の事実報道であり、地域経済への影響を簡潔に伝えている"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Гомер — всем ребятам пример // Кто будет бороться за «Золотой глобус»",
+    "link": "https://www.kommersant.ru/doc/9165590",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "ゴールデングローブ賞の候補作品紹介記事で、ロシア人俳優ユーリ・ボリソフと国際映画作品の受賞可能性を紹介する報道的な内容である"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Вещественный договор // «ГЭС-2» показывает «Вещи, идолы, бананы»",
+    "link": "https://www.kommersant.ru/doc/9165466",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "モスクワの文化施設「ГЭС-2」の5周年を記念した彫刻展覧会の紹介記事で、事実中心の報道であり、ロシア国内の文化イベントが主題である。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "С кем повесить Боттичелли // Выставка «Портреты!» в берлинской Картинной галерее разделила эпохи и стили на пары",
+    "link": "https://www.kommersant.ru/doc/9165426",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "ベルリン美術館での肖像画展の紹介記事で、異なる時代と様式の作品を対比する展示手法について、事実的かつ知的な内容を扱っており、ロシアとの関わりはほぼない。"
+    }
+  }
+]
