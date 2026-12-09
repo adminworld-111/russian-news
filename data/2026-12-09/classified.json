@@ -1,0 +1,302 @@
+[
+  {
+    "source": "BBC",
+    "title": "Нефти в мире все больше, несмотря на блокаду Ормуза. Энергокризис закончился?",
+    "link": "https://www.bbc.com/russian/articles/c6ly5pnzken9o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "世界的なエネルギー危機と石油供給を主要な報道対象としており、イラン情勢や地政学的リスクについて比較的バランスの取れた分析を提供しているが、「世界が危機に対応した」という一部の見方に対して「そう簡単ではない」と対比させる構成が若干の評価的表現を含んでいる。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Давид Лиснар — правый либерал в левой стране и неожиданный претендент на пост президента Франции",
+    "link": "https://www.bbc.com/russian/articles/cke89pqj1rz6o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "フランス大統領選挙に関する政治記事で、新興候補者の登場とその戦略を事実中心に報道しており、ロシアとの関わりはない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Microsoft бьет тревогу: способность ИИ к самосовершенствованию может привести к катастрофе",
+    "link": "https://www.bbc.com/russian/articles/cw0k62x8yn4lo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "Microsoft幹部の警告を中心に報じているが、見出しで «катастрофе» という感情的な表現を使い、記事全体が懸念や危機感を強調する書きぶりになっており、ロシアとの関わりはない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Насилие с применением одурманивающих средств: британская полиция выявила сотни преступных онлайн-сообществ",
+    "link": "https://www.bbc.com/russian/articles/cmx271qy5le7o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イギリス警察による国際的な犯罪ネットワーク摘発についての事実報道であり、ロシアとの関わりはない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Одиозные» займы. Сколько Сирия должна Ирану и России?",
+    "link": "https://www.bbc.com/russian/articles/c6d91p275n7jo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "シリアの新政権がイランとロシアへの債務を «一悪質な融資» と見なし返済を拒否する意向を示したという政治的な国家間対立の報道で、ロシアが当事者として関わっているため"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "После дела Жизель Пелико полиция Британии обнаружила сотни онлайн-сообществ, в которых мужчины обсуждают насилие над женщинами без сознания",
+    "link": "https://meduza.io/news/2026/12/08/britanskaya-politsiya-vyyavila-sotni-onlayn-soobschestv-v-kotoryh-muzhchiny-obsuzhdayut-kak-s-pomoschyu-narkotikov-odurmanivat-i-nasilovat-zhenschin-na-problemu-obratili-vnimanie-posle-dela-zhizel-peliko",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "英国の警察がオンライン犯罪コミュニティを摘発した事件報道で、ロシアとの関わりがなく、事実中心だが速報的な性質が強い。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Украинские беспилотники атаковали нефтебазу «Роснефти» в станице Динская Краснодарского края. Пять человек пострадали",
+    "link": "https://meduza.io/news/2026/12/08/ukrainskie-bespilotniki-atakovali-neftebazu-rosnefti-v-stanitse-dinskaya-krasnodarskogo-kraya-pyat-chelovek-postradali",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ウクライナのドローン攻撃によるロシア国内の石油施設への被害を報道した記事であり、戦争が話題の中心であり、事実中心で記述されている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Осужденный в России топ-менеджер Disney попросил Путина о помиловании",
+    "link": "https://meduza.io/news/2026/12/08/osuzhdennyy-v-rossii-top-menedzher-disney-poprosil-putina-o-pomilovanii",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシアでの薬物密輸容疑による有罪判決と恩赦請願という具体的な事件報道であり、事実中心で評価的表現は少ないが、速報的で詳細な背景情報が限定的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Кушнер и Уиткофф обсудили с Ушаковым подготовку масштабного обмена пленными. Его хотят провести до Рождества",
+    "link": "https://meduza.io/news/2026/12/08/kushner-i-uitkoff-obsudili-s-ushakovym-podgotovku-mashtabnogo-obmena-plennymi-ego-hotyat-provesti-do-rozhdestva",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 4,
+      "reason": "米国特使とロシア大統領補佐官の間での捕虜交換交渉に関する事実報道であり、戦争終結に向けた外交活動を客観的に伝えており、ロシアが主要な当事者として関わる国際紛争の話題である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Роман Маргариты Симоньян получил премию «Большая книга». Весной его задним числом внесли в лонг-лист, а теперь наградили в специально учрежденной номинации",
+    "link": "https://meduza.io/news/2026/12/08/roman-margarity-simonyan-poluchil-premiyu-bolshaya-kniga-vesnoy-ego-zadnim-chislom-vnesli-v-long-list-a-teper-nagradili-v-spetsialno-uchrezhdennoy-nominatsii",
+    "meta": {
+      "category": "culture",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の文学賞受賞を報じた記事だが、受賞者を「プロパガンディスト」と評価的に記述し、特別に新設された部門での受賞という文脈から批判的なニュアンスが明らかである。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Британскую частную школу оштрафовали за обход антироссийских санкций. Она принимала плату за обучение детей бывшего губернатора аннексированного Севастополя",
+    "link": "https://meduza.io/news/2026/12/08/britanskuyu-chastnuyu-shkolu-oshtrafovali-za-obhod-antirossiyskih-sanktsiy-ona-prinimala-platu-za-obuchenie-detey-byvshego-gubernatora-anneksirovannogo-sevastopolya",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "英国の制裁当局によるロシア関連の制裁違反摘発についての事実報道であり、ロシア当局者に関わる国際的な制裁執行の記事である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Что известно об атаках БПЛА на регионы России. Главное к 9 декабря",
+    "link": "https://www.rbc.ru/rbcfreenews/6ad14fda02be5980809f474b",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア領土へのドローン攻撃と防空対応を事実中心に報道した記事で、ロシア国防省の発表を基軸としており、感情的表現は最小限"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Мошенники придумали схему с билетами на поезда из «закрытого резерва»",
+    "link": "https://www.rbc.ru/rbcfreenews/6b0fb363f7b09ff31821fbbe",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の詐欺事件について、事実中心に報道した記事で、専門家の発言を引用しながら詐欺スキームの手口を説明している。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Альбом Pink Floyd первым в истории провел 1000 недель в Billboard 200",
+    "link": "https://www.rbc.ru/rbcfreenews/69b4247f9a794755ae5e549e",
+    "meta": {
+      "category": "culture",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 1,
+      "reason": "Pink FloydのアルバムがBillboard 200で1000週到達した音楽記録に関する事実報道であり、ロシアとの関わりがない"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Индекс Мосбиржи, ставка ФРС и дивидендный гэп ЛУКОЙЛа: дайджест",
+    "link": "https://www.rbc.ru/quote/09/12/2026/6b184a39761ee9237c277c5f",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア株式市場の動向を報道する経済記事であるが、地政学的緊張やウクライナ紛争への言及により一定の文脈評価が含まれており、完全な中立とは言えない"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В Норвегии признали раскол Европы по диалогу с Россией",
+    "link": "https://www.rbc.ru/politics/09/12/2026/6b18e43e85cb43a29c2f3eac",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "ノルウェー外相がロシアとの対話についての欧州内の相違を事実ベースで報告しており、異なる見解を客観的に紹介しているが、歴史的文脈を加えた分析により教材価値が高い"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В МВД предупредили, что мошенники тщательно изучают жертв перед атакой",
+    "link": "https://www.rbc.ru/rbcfreenews/6b14fde50d2d921555b65698",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア内務省が警告する詐欺手口に関する事実報道であり、ロシア国内の犯罪・社会問題が中心で、評価的表現は引用部分を除きほぼない。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Минобороны сообщило о поражении целей в Киевской области и Запорожье",
+    "link": "https://www.interfax.ru/russia/1134304",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国防省による軍事作戦の公式発表であり、ウクライナへの攻撃が話題の中心で、事実報道的だが情報量が限定的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Депутат Сидякин назвал неуместным использование ИИ для подготовки и принятия законов",
+    "link": "https://www.interfax.ru/russia/1134303",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの下院議員がAIの法律制定への利用について見解を述べた記事で、事実報道が中心だが引用された発言の中に「大胆な決定」という評価的表現がある"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Песков заявил о временном характере ограничений связи в российских регионах",
+    "link": "https://www.interfax.ru/russia/1134302",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の通信制限措置についての政府発表を報道した記事で、当局の正当化論が中心であり、批判的視点や制限の影響についての詳細な検証が欠けている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "ФСБ сообщила о предотвращении угона за рубеж вертолета Ми-8",
+    "link": "https://www.interfax.ru/russia/1134301",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の軍事施設に関連した事件報道であり、ウクライナ特務機関によるスパイ活動と称する内容で、一方的かつ確認困難な主張が中心"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Кремль готов помочь иностранным журналистам с визами для освещения \"Итогов года\"",
+    "link": "https://www.interfax.ru/russia/1134300",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "クレムリンのビザ支援政策に関する政府発表で、米国メディアのボイコットという背景があり、一方的な立場から述べられているため中立性がやや低い"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Песков заявил, что ситуация на топливном рынке России улучшилась по сравнению с летом",
+    "link": "https://www.interfax.ru/russia/1134299",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の燃料市場の状況改善を政府報道官が述べた記事で、当局の公式見解の報道であり、背景説明が限定的である"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Мэрайя Кэри вернется на сцену Супербоула спустя 25 лет",
+    "link": "https://www.kommersant.ru/doc/9166547",
+    "meta": {
+      "category": "culture",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 1,
+      "reason": "マライア・キャリーのスーパーボウル出演に関する事実報道であり、ロシアとの関わりがなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Победителями премии «Большая книга» стали Шаргунов и Данилкин",
+    "link": "https://www.kommersant.ru/doc/9166286",
+    "meta": {
+      "category": "culture",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの文学賞「ビッグ・ブック」の受賞者を報道する事実中心の記事であり、感情的表現がなく客観的に受賞者と関係者の写真とともに伝えている。"
+    }
+  }
+]

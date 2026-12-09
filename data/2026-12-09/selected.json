@@ -1,0 +1,38 @@
+[
+  {
+    "source": "RBK",
+    "title": "В МВД предупредили, что мошенники тщательно изучают жертв перед атакой",
+    "link": "https://www.rbc.ru/rbcfreenews/6b14fde50d2d921555b65698",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア内務省が警告する詐欺手口に関する事実報道であり、ロシア国内の犯罪・社会問題が中心で、評価的表現は引用部分を除きほぼない。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Мошенники придумали схему с билетами на поезда из «закрытого резерва»",
+    "link": "https://www.rbc.ru/rbcfreenews/6b0fb363f7b09ff31821fbbe",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の詐欺事件について、事実中心に報道した記事で、専門家の発言を引用しながら詐欺スキームの手口を説明している。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Депутат Сидякин назвал неуместным использование ИИ для подготовки и принятия законов",
+    "link": "https://www.interfax.ru/russia/1134303",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの下院議員がAIの法律制定への利用について見解を述べた記事で、事実報道が中心だが引用された発言の中に「大胆な決定」という評価的表現がある"
+    }
+  }
+]
