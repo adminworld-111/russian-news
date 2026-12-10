@@ -1,0 +1,230 @@
+[
+  {
+    "source": "BBC",
+    "title": "Медсестры, спасатели, библиотекарь. Кем были погибшие при российском ударе по Камышевахе?",
+    "link": "https://www.bbc.com/russian/articles/crwy82xpyxdzo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシアの軍事攻撃によるウクライナの被害者の具体的な人物像を報道した記事であり、戦争が中心的な話題で、事実ベースの報道だが被害者の背景説明を通じて人道的側面を浮き彫りにしている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Война в Украине: удар по торговому центру в Чернигове и девять погибших при атаке на Таганрог",
+    "link": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ウクライナによるロシア領タガンログへの空襲攻撃と被害状況を、ロシア州知事の発表に基づいて事実的に報道しており、感情的表現は最小限であるが、被害者数や負傷状況の詳細な記述により一定の報道価値がある。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Глобальное потепление побило рекорд всех времен. Пока что временно, но от этого не легче",
+    "link": "https://www.bbc.com/russian/articles/cmj4rp7djy59o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "気候変動に関する国際的な科学ニュースで、ロシアとの直接的な関わりはなく、欧州機関の客観的なデータ報告が中心だが、見出しの「от этого не легче」という若干の感情的表現がある"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Рубио упрекнул Зеленского в неблагодарности из-за того, что он поставил под сомнение поддержку Украины Трампом",
+    "link": "https://www.bbc.com/russian/articles/c60ev2v1q8l5o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "米国務長官がウクライナ大統領を批判する政治的な外交上の対立について報じており、ロシア関連の紛争を背景としつつも直接的には米ウクライナ関係の政治的立場の相違が焦点となっている。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Зарплата Дженсена Хуанга в Nvidia урезана до 1 доллара в год",
+    "link": "https://www.bbc.com/russian/articles/ckg5r3681n51o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国大手半導体企業の経営トップの給与削減に関する事実報道であり、ロシアとの関わりがほぼない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Рубио раскритиковал Зеленского после слов о том, что США не хотят победы Киева в войне. Он призвал президента Украины быть «признательным и благодарным»",
+    "link": "https://meduza.io/news/2026/12/10/rubio-raskritikoval-zelenskogo-posle-slov-o-tom-chto-ssha-ne-hotyat-pobedy-kieva-v-voyne-on-prizval-prezidenta-ukrainy-byt-priznatelnym-i-blagodarnym",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 3,
+      "reason": "米国務長官がウクライナ大統領の発言を「恩知らず」と非難する対立的な展開を報じており、評価的・批判的な表現が顕著である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Прямая линия» Путина началась. Онлайн-трансляция. Президент снова (не) отвечает на вопросы. Следим в прямом эфире за вас",
+    "link": "https://meduza.io/live/2026/12/10/press-konferentsiya-putina-onlayn-translyatsiya",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "プーチン大統領の記者会見カバー記事だが、見出しの皮肉的表現«(не) отвечает»や本文のトーン«бесконечную сладкую жвачку»から、事実報道というより編集者の主観的・批判的視点が強い。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Politico составило рейтинг самых влиятельных людей Европы. На первом месте — Зеленский. Путин тоже есть в списке, но как «агрессор»",
+    "link": "https://meduza.io/feature/2026/12/10/politico-sostavilo-reyting-samyh-vliyatelnyh-lyudey-evropy-na-pervom-meste-zelenskiy-putin-tozhe-est-v-spiske-no-kak-agressor",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 3,
+      "reason": "Politicoの影響力ランキング紹介という枠組みながら、ゼレンスキーを「欧州の最有力者」と持ち上げ、ロシアを「侵略者」と明示的に否定的に描写しており、評価的表現が顕著である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Пусть дальше живут, но воспитывать детей не должны». Помощник Путина предложил «гнать в три шеи» непатриотичных педагогов",
+    "link": "https://meduza.io/news/2026/12/10/pust-dalshe-zhivut-no-vospityvat-detey-ne-dolzhny-pomoschnik-putina-predlozhil-gnat-v-tri-shei-nepatriotichnyh-pedagogov",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア高官の教育政策についての発言を報道した記事だが、見出しと本文に「гнать в три шеи」などの強い表現を引用することで、官僚の主張を皮肉的に描いている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Сенат США не поддержал законопроект о финансировании правительства. Шатдаун может начаться с 12 декабря",
+    "link": "https://meduza.io/news/2026/12/10/senat-ssha-ne-podderzhal-zakonoproekt-o-finansirovanii-pravitelstva-shatdaun-mozhet-nachatsya-s-12-dekabrya",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の政府予算案に関する事実報道であり、ロシアとの関わりはほぼなく、政治カテゴリーに分類される。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Зарплату Дженсена Хуанга в Nvidia снизили до 1 доллара в год",
+    "link": "https://meduza.io/news/2026/12/10/zarplatu-dzhensena-huanga-v-nvidia-snizili-do-1-dollara-v-god",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国のNvidia CEOの給与削減に関する事実報道であり、ロシアとの関係性がほぼなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Ленобласть попросит у МЧС рекомендации по тушению террикона в Сланцах",
+    "link": "https://www.interfax.ru/russia/1134638",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア・レニングラード州の廃鉱山での火災消火対応に関する事実報道であり、事実中心で評価的表現は少なく、ロシア国内の事象だが情報量は限定的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "\"Узбекгидроэнерго\" привлекает кредиты China Exim Bank для модернизации пяти ГЭС",
+    "link": "https://www.interfax.ru/business/1134637",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "ウズベキスタンの水力発電会社と中国輸出入銀行による融資契約に関する事実報道であり、ロシアとの関わりがなく、背景説明は限定的である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Токио осудил продление ареста в РФ японского журналиста",
+    "link": "https://www.interfax.ru/world/1134635",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 4,
+      "reason": "日本とロシア間の外交紛争を報じており、日本側の非難声明を中心に構成されているため、中立性がやや低い"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "\"Петербургская биржа\" ввела механизм поставки ДТ только конечным потребителям",
+    "link": "https://www.interfax.ru/business/1134636",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の石油製品取引所における新しい規制措置の導入について、事実中心で報道された記事である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "ФАС выдала предупреждение сайту-двойнику \"Кремлевской елки\"",
+    "link": "https://www.interfax.ru/moscow/1134633",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワの公正取引委員会がクレムリンクリスマスツリーの偽装サイトに警告を発した事案を事実ベースで報道しており、ロシア国内の消費者保護に関する事件である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Минобороны РФ отметило важность контроля над Зелёной Долиной",
+    "link": "https://www.interfax.ru/russia/1134634",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国防省の公式発表を基とした戦闘状況報告であり、ロシア側の軍事成果を強調する表現が見られるが、事実的な情報も含まれている"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Дом Мадамы и Поповича // Как вручали XXI «Большую книгу»",
+    "link": "https://www.kommersant.ru/doc/9167303",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの主要な文学賞『大きな本』の授賞式の様子を、受賞者と関係者の写真とともに事実的に報道した記事"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Мэрайя Кэри вернется на сцену Супербоула спустя 25 лет",
+    "link": "https://www.kommersant.ru/doc/9166547",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国の著名歌手マライア・キャリーのスーパーボウル出演に関する娯楽ニュースで、ロシアとの関連性がほぼなく、事実報道中心だが速報的な内容"
+    }
+  }
+]

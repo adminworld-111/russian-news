@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Interfax",
+    "title": "\"Петербургская биржа\" ввела механизм поставки ДТ только конечным потребителям",
+    "link": "https://www.interfax.ru/business/1134636",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の石油製品取引所における新しい規制措置の導入について、事実中心で報道された記事である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Глобальное потепление побило рекорд всех времен. Пока что временно, но от этого не легче",
+    "link": "https://www.bbc.com/russian/articles/cmj4rp7djy59o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "気候変動に関する国際的な科学ニュースで、ロシアとの直接的な関わりはなく、欧州機関の客観的なデータ報告が中心だが、見出しの「от этого не легче」という若干の感情的表現がある"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Сенат США не поддержал законопроект о финансировании правительства. Шатдаун может начаться с 12 декабря",
+    "link": "https://meduza.io/news/2026/12/10/senat-ssha-ne-podderzhal-zakonoproekt-o-finansirovanii-pravitelstva-shatdaun-mozhet-nachatsya-s-12-dekabrya",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の政府予算案に関する事実報道であり、ロシアとの関わりはほぼなく、政治カテゴリーに分類される。"
+    }
+  }
+]
