@@ -1,0 +1,278 @@
+[
+  {
+    "source": "BBC",
+    "title": "В центре Киева взорвался автомобиль, погибли по меньшей мере четыре человека",
+    "link": "https://www.bbc.com/russian/articles/cwd01mx91kv0o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "キーウ中心部での自動車爆発による死傷事件の報道だが、ロシアの砲撃との関連性を否定する市長の発言が含まれており、やや一方的な文脈がある"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Чужая война: мигранты из каких стран Центральной Азии чаще погибают в Украине",
+    "link": "https://www.bbc.com/russian/articles/ckpdw34zn110o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナ戦争におけるロシア軍の中央アジア出身兵士の死傷者数に関する調査報道で、事実中心の分析であり、ロシア国内の人口動態と国際紛争の両方に関わる重要な報道である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Война в Украине расползается по Европе. У НАТО нет единой позиции, как на это реагировать",
+    "link": "https://www.bbc.com/russian/articles/cqp83l6vz547o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "ウクライナ戦争の拡大とNATOの対応を報道していますが、見出しで「戦争が拡散している」という評価的表現を含み、また米国務長官の発言を通じた一方的な視点が強調されています。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "GTA VI стала игрой года и собрала рекордное число побед в престижной Game Awards",
+    "link": "https://www.bbc.com/russian/articles/c8kgk5vx975eo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ゲーム大賞の受賞結果を事実ベースで報じた記事で、ロシアとの関係はほぼなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Умер музыкант Дон Маклин, автор песни American Pie",
+    "link": "https://www.bbc.com/russian/articles/ck9d722ez1q6o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国の著名な音楽家ドン・マクレーン氏の訃報を事実中心に報じた記事で、ロシアとの関係はなく、速報的な内容である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Лос-Анджелесе прошла церемония The Game Awards. Угадайте, кто забрал награду за лучшую игру года? А еще нам показали новый трейлер «Ведьмака»: с Геральтом и — внезапно — Леди Гагой",
+    "link": "https://meduza.io/feature/2026/12/11/v-los-andzhelese-proshla-tseremoniya-the-game-awards-ugadayte-kto-zabral-nagradu-za-luchshuyu-igru-goda-a-esche-nam-pokazali-novyy-treyler-vedmaka-s-geraltom-i-vnezapno-ledi-gagoy",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ゲーム業界の国際的なイベント報道で、ロシアとの関わりがなく、事実中心の速報的な内容である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Гергиев попросил Путина сделать Колонный зал Дома союзов постоянной площадкой Большого театра. Ему уже отдали историческое здание РГГУ",
+    "link": "https://meduza.io/news/2026/12/11/gergiev-poprosil-putina-sdelat-kolonnyy-zal-doma-soyuzov-postoyannoy-ploschadkoy-bolshogo-teatra-emu-uzhe-otdali-istoricheskoe-zdanie-rggu",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ボリショイ劇場の施設利用に関するロシア国内の文化機関の要望報道であり、事実中心で評価的表現は少ないが、速報的で情報量が限定的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "При взрыве в центре Киева погибли четыре человека",
+    "link": "https://meduza.io/news/2026/12/11/pri-vzryve-v-tsentre-kieva-pogibli-chetyre-cheloveka-po-nepodtverzhdennoy-informatsii-sredi-pogibshih-polkovnik-vitaliy-demedyuk",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "キーウ中心部での自動車爆発による死傷事件の報道で、事実中心だが、被害者の身元推測と軍当局の否定という一方的な情報展開が見られ、ロシアとの直接的関連性は低い。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В центре Киева произошел взрыв. Есть погибшие",
+    "link": "https://meduza.io/news/2026/12/11/v-tsentre-kieva-vzorvalsya-avtomobil-est-pogibshie",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 2,
+      "reason": "キエフ中心部での爆発事件を事実ベースで報道しており、市長の発言引用（ロシア攻撃との無関連という主張）を中立的に記載しているが、短い速報で情報が断定的でなく、記事価値は限定的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Германия хочет разместить на восточном фланге НАТО радары, способные обнаруживать баллистические ракеты",
+    "link": "https://meduza.io/news/2026/12/11/germaniya-hochet-razmestit-na-vostochnom-flange-nato-radary-sposobnye-obnaruzhivat-ballisticheskie-rakety",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "ドイツがポーランド・ルーマニアとレーダー配備について交渉する防衛政策を事実ベースで報道しており、ロシアのウクライナ侵攻を背景として言及されている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Русская служба Би-би-си»: погибли более 2,5 тысячи граждан стран Центральной Азии, воевавших с Украиной на стороне России",
+    "link": "https://meduza.io/news/2026/12/11/russkaya-sluzhba-bi-bi-si-pogibli-bolee-2-5-tysyachi-grazhdan-stran-tsentralnoy-azii-voevavshih-s-ukrainoy-na-storone-rossii",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシア軍に従軍する中央アジア市民の戦死者数に関する事実報道であり、ハッキングされたロシア統計庁データに基づいた具体的な数字を提示しているため、客観性が高く学習価値も高いが、死者数という感情的になりやすい話題の報道である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "«Манчестер Сити» — «Челси»: где смотреть, когда пройдет, кто фаворит",
+    "link": "https://www.rbc.ru/sport/17/10/2026/6ad3a9050181bcdfac902042",
+    "meta": {
+      "category": "sports",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "イングランドのサッカー試合に関する速報で、試合情報と両チームの近況を事実に基づいて報告しており、ロシアとの関係性がない。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В Брянске число поврежденных при атаке ВСУ квартир выросло до 100",
+    "link": "https://www.rbc.ru/rbcfreenews/6b1b0ceb2128becbb0cd16ba",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ウクライナ軍によるブリャンスク攻撃の被害報告であり、戦争が話題の中心だが、事実的な被害状況報告が主で評価的表現は少ない"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Акции ЛУКОЙЛа выросли на новостях про зарубежные активы",
+    "link": "https://www.rbc.ru/quote/11/12/2026/6b1bcb3facf87734375da24c",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアの大手石油企業LUKOILの株価動向と海外資産売却に関する事実中心の経済ニュースで、評価的表現がほぼなく、ロシア企業の国際的な経済活動が主要な内容である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Боксер Бивол оказался легче соперника перед боем в Екатеринбурге",
+    "link": "https://www.rbc.ru/sport/07/10/2026/6ac62f9d9a79474bd4a62cae",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア人ボクサー・ビボルの試合前の計量結果を事実中心に報道した速報的な記事で、感情的表現がなく、ロシア国内のスポーツ関連イベントが話題の中心"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Алекперов допустил изменения в сделке по зарубежным активам ЛУКОЙЛа",
+    "link": "https://www.rbc.ru/politics/06/12/2026/6b155a610a2388cc639708fc",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアの大手石油企業LUKOILの海外資産売却交渉について、企業トップの発言を事実ベースで報道しており、評価的表現が少なく中立的だが、やや短めの速報形式である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В японском зоопарке умер известный в соцсетях детеныш макаки Панч",
+    "link": "https://www.rbc.ru/rbcfreenews/6b16ff3cc814c15a5e5e75d7",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "日本の動物園での動物の死亡についての事実報道であり、ロシアとの関わりがなく、速報的な内容である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Sinopec ждет сокращения потребления нефти в Китае в 2026 году на 8%",
+    "link": "https://www.interfax.ru/business/1134993",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "中国の石油需要削減予測に関する経済ニュースで、ロシアとの直接的な関連性は低いが、地政学的背景として中東紛争が言及されている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Изменение тарифа на транспортировку нефти по КТК пока не обсуждается",
+    "link": "https://www.interfax.ru/business/1134991",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "カスピ海パイプラインコンソーシアムの石油輸送関税に関する事実報道であり、ロシアを含む複数国による国際的なインフラ管理の経済問題を扱っている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "В Петербурге прогнозируют три дня снегопада",
+    "link": "https://www.interfax.ru/russia/1134988",
+    "meta": {
+      "category": "society",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 5,
+      "reason": "サンクトペテルブルクの天気予報に関する事実報道であり、気象当局の発表を中立的に報じた速報的な記事である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Губернатор Запорожской области заявил о трудностях со снабжением по трассе \"Новороссия\"",
+    "link": "https://www.interfax.ru/russia/1134987",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ザポロージャ州知事による戦闘被害の報告であり、戦争が話題の中心だが、一方の見解のみが提示されており、やや事務的な報道である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "КТК изучает варианты доставки нового ВПУ-1 из Дубая в Россию",
+    "link": "https://www.interfax.ru/business/1134984",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアのカスピ海石油パイプラインコンソーシアムによる海上輸送設備の更新計画に関する事実報道であり、一部政治的な背景（ホルムズ海峡の問題）に触れているが、主体的には経済インフラの運営事項が中心。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Четыре человека задержаны в Колумбии по делу о попытке покушения на президента",
+    "link": "https://www.interfax.ru/world/1134986",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "コロンビアの大統領暗殺未遂事件に関する速報であり、事実を客観的に伝えているが、ロシアとの関係性がほぼなく、背景情報が限定的である"
+    }
+  }
+]

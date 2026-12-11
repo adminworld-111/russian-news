@@ -1,0 +1,38 @@
+[
+  {
+    "source": "RBK",
+    "title": "Боксер Бивол оказался легче соперника перед боем в Екатеринбурге",
+    "link": "https://www.rbc.ru/sport/07/10/2026/6ac62f9d9a79474bd4a62cae",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア人ボクサー・ビボルの試合前の計量結果を事実中心に報道した速報的な記事で、感情的表現がなく、ロシア国内のスポーツ関連イベントが話題の中心"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Акции ЛУКОЙЛа выросли на новостях про зарубежные активы",
+    "link": "https://www.rbc.ru/quote/11/12/2026/6b1bcb3facf87734375da24c",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアの大手石油企業LUKOILの株価動向と海外資産売却に関する事実中心の経済ニュースで、評価的表現がほぼなく、ロシア企業の国際的な経済活動が主要な内容である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Германия хочет разместить на восточном фланге НАТО радары, способные обнаруживать баллистические ракеты",
+    "link": "https://meduza.io/news/2026/12/11/germaniya-hochet-razmestit-na-vostochnom-flange-nato-radary-sposobnye-obnaruzhivat-ballisticheskie-rakety",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "ドイツがポーランド・ルーマニアとレーダー配備について交渉する防衛政策を事実ベースで報道しており、ロシアのウクライナ侵攻を背景として言及されている"
+    }
+  }
+]
