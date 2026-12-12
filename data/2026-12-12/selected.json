@@ -1,0 +1,38 @@
+[
+  {
+    "source": "RBK",
+    "title": "Россиянам посоветовали иметь два загранпаспорта",
+    "link": "https://www.rbc.ru/politics/25/11/2026/6b069f18c08951d6b0e01e35",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシア人観光客向けの実務的なアドバイスについて、業界関係者の意見を事実ベースで伝えており、評価的表現が最小限である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Экс-фигурист сборной России третий раз выиграл финал Гран-при ISU в парах",
+    "link": "https://www.rbc.ru/sport/11/12/2026/6b1c02f2799f49d47170fa70",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 2,
+      "reason": "フィギュアスケートの国際大会の結果報道であり、ロシア出身の選手が登場するが、ドイツ代表として出場しているため、ロシアとの関わりは限定的である"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "«Чтобы поддерживать большой успех, нужно иметь много друзей» // Каким был Фрэнк Синатра",
+    "link": "https://www.kommersant.ru/doc/2366301",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "フランク・シナトラの伝記的記事で、事実中心の説明が主体だが、ロシアとの関連性がない"
+    }
+  }
+]

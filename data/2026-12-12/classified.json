@@ -1,0 +1,266 @@
+[
+  {
+    "source": "BBC",
+    "title": "Мощный взрыв на заводе по производству взрывчатых веществ в Сербии. Сообщается о 700 пострадавших",
+    "link": "https://www.bbc.com/russian/articles/cq1md1zr1v2no?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "セルビアの爆発事故の事実報道で、被害状況と公式発表を中心に述べており、ロシアとの関連性はほぼない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Выборы» без неизвестных. Приднестровье получит нового президента и останется форпостом русского мира в регионе",
+    "link": "https://www.bbc.com/russian/articles/cq8e026r0n98o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 4,
+      "reason": "トランスニストリアの大統領選挙についての報道だが、見出しで「ロシア世界の砦」と評価的表現を使用し、本文でも「ほぼ100％の確率で」「陰謀がない」といった評価的・一方的な記述が見られる。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Война в Украине: 27 погибших в Запорожской области; удар по заводу в Великом Новгороде",
+    "link": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ウクライナでのロシアによる軍事攻撃に関する事実報道であり、被害状況の具体的な数値と官僚発言を中心に構成されているが、評価的表現はほぼなく、ロシアとの武力紛争が話題の中心"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "ИИ рассказал Би-би-си, как сделать и взорвать бомбу. Что показала проверка его инструкций?",
+    "link": "https://www.bbc.com/russian/articles/c63rg2qr2d9yo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "AI安全性に関する国際的な調査報道であり、ロシアとの直接的な関連性は低いが、技術的な重要性と社会的影響について事実に基づいて報告されている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Трамп и Кремль объявили о согласовании перемирия в Украине на Новый год. Зеленский заявил, что Киев поддерживает перемирие",
+    "link": "https://www.bbc.com/russian/articles/ckpqr8jpwl0zo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナでの停戦交渉が話題の中心であり、トランプ大統領の「非常に生産的な会談」という肯定的表現が含まれているため中立性は3、ロシア・ウクライナ・米国の主要当事者による停戦協議で複数の視点があり学習価値がある"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Тайна 20 скелетов. В лондонском Тауэре в течение 600 лет хоронили людей, ученые пытаются узнать, почему",
+    "link": "https://www.bbc.com/russian/articles/c8y5xvdgrldzo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "ロンドン塔での考古学的発見に関する科学記事であり、ロシアとほぼ関係がなく、事実報道中心で中立的な内容である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В пригороде Белграда — взрывы на оборонном заводе. Власти эвакуировали целый поселок. Счет пострадавших идет на сотни. Фотографии",
+    "link": "https://meduza.io/feature/2026/12/12/v-prigorode-belgrada-vzryvy-na-oboronnom-zavode-vlasti-evakuirovali-tselyy-poselok-schet-postradavshih-idet-na-sotni",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "セルビアの防衛工場爆発事故を事実ベースで報道しており、ロシアとの直接的な関係は認められない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Зеленский заявил, что взрыв автомобиля в Киеве организовал «военный пенсионер», имеющий связи с Россией. Он успел уехать из Украины",
+    "link": "https://meduza.io/news/2026/12/12/zelenskiy-zayavil-chto-vzryv-avtomobilya-v-kieve-organizoval-voennyy-pensioner-imeyuschiy-svyazi-s-rossiey-on-uspel-uehat-iz-ukrainy",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナの爆弾テロ事件に関する記事で、ロシアの関与を示唆する政治家の発表が中心だが、疑惑レベルの主張が前面に出ている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Conflict Intelligence Team узнала об одной из самых масштабных атак ВСУ по российским военным. В 2023 году при ударе под Житловкой в Луганской области погибли 86 человек",
+    "link": "https://meduza.io/feature/2026/12/12/conflict-intelligence-team-uznala-ob-odnoy-iz-samyh-masshtabnyh-atak-vsu-po-rossiyskim-voennym-v-2023-godu-pri-udare-pod-zhitlovkoy-v-luganskoy-oblasti-pogibli-86-chelovek",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナ軍による攻撃とロシア軍の被害を報じた記事で、事実ベースながら複数の調査機関や親ウクライナ筋の情報を組み合わせた構成になっており、やや一方的な視点が見られる"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Корреспондента Первого канала Михаила Акинченко, задержанного в Вашингтоне, освободили. Его депортируют из США",
+    "link": "https://meduza.io/news/2026/12/12/korrespondenta-pervogo-kanala-mihaila-akinchenko-zaderzhannogo-v-vashingtone-osvobodili-ego-deportiruyut-iz-ssha",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシア国営メディアの記者拘束という国際的な政治事件であり、米国当局の公式発表と家族の説明という異なる見解が併記されており、評価的表現が一部含まれている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Украинские беспилотники атаковали радиоэлектронный завод в Великом Новгороде",
+    "link": "https://meduza.io/news/2026/12/12/ukrainskie-bespilotniki-atakovali-radioelektronnyy-zavod-v-velikom-novgorode",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ウクライナ軍のドローン攻撃によるロシア国内の軍事関連施設への攻撃を報道した記事で、事実中心の説明と複数の情報源の引用が含まれている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Запорожье уже 27 погибших в результате российских ударов по маршрутному такси и автобусу",
+    "link": "https://meduza.io/news/2026/12/12/v-zaporozhie-uzhe-27-pogibshih-v-rezultate-rossiyskih-udarov-po-marshrutnomu-taksi-i-avtobusu",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナの公式発表に基づいた事実報道だが、ゼレンスキー大統領の「目的的な攻撃」という非難や「ロシア軍は知らなかったはずがない」という評価的発言が引用されており、事実中心の記述にはやや一方的な色彩がある。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Власти допустили, что причиной взрыва на заводе в Сербии была диверсия",
+    "link": "https://www.rbc.ru/society/12/12/2026/6b1d237e80595b5180102d34",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "セルビアの防衛企業での爆発事故を報じた速報で、当局者の発言を引用した事実報道だが、ロシアとの関係性がほぼなく、背景情報が限定的である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Экс-фигурист сборной России третий раз выиграл финал Гран-при ISU в парах",
+    "link": "https://www.rbc.ru/sport/11/12/2026/6b1c02f2799f49d47170fa70",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 2,
+      "reason": "フィギュアスケートの国際大会の結果報道であり、ロシア出身の選手が登場するが、ドイツ代表として出場しているため、ロシアとの関わりは限定的である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Психолог назвала основные причины секс-рецессии",
+    "link": "https://www.rbc.ru/society/12/12/2026/6b1c5f0579a9b3a7096d6782",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 3,
+      "reason": "性的不活発の原因についての心理学者の見解を事実ベースで報じており、ロシアのラジオ番組での発言をまとめた社会問題の記事。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Пожар произошел на втором за день оборонном заводе в Сербии",
+    "link": "https://www.rbc.ru/society/12/12/2026/6b1cfe2a80595b5180102ccd",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "セルビアの防衛工場での火災事故を事実的に報道した短い速報記事であり、ロシアとの直接的な関わりがない。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В МИДе заявили, что мир не будет «глобусом ЕС или НАТО»",
+    "link": "https://www.rbc.ru/politics/10/12/2026/6b1a72156eee4adcb7da1865",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア外交官の発言を中心に、EU・NATO への批判的見解とロシア・ヨーロッパ関係の正常化条件を述べた政治的声明であり、ロシア側の一方的な主張が強調されている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Россиянам посоветовали иметь два загранпаспорта",
+    "link": "https://www.rbc.ru/politics/25/11/2026/6b069f18c08951d6b0e01e35",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシア人観光客向けの実務的なアドバイスについて、業界関係者の意見を事実ベースで伝えており、評価的表現が最小限である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Политолог Владислав Белов считает, что приход АдГ к власти в Саксонии-Анхальт может помочь восстановлению контактов",
+    "link": "https://www.interfax.ru/world/1135192",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ドイツの地方選挙結果とロシアとの関係について、ロシア側の政治分析者の見方を中心に報道しており、一方の視点が強調されている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Два десятка жилых домов остались без отопления в Свердловской области из-за аварии",
+    "link": "https://www.interfax.ru/russia/1135189",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "スヴェルドロフスク州の暖房設備故障事故についての事実報道で、被害状況と対応が客観的に記述されており、ロシア国内の社会的事象を扱っている。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "«Чтобы поддерживать большой успех, нужно иметь много друзей» // Каким был Фрэнк Синатра",
+    "link": "https://www.kommersant.ru/doc/2366301",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "フランク・シナトラの伝記的記事で、事実中心の説明が主体だが、ロシアとの関連性がない"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Прокатная десятка // Что посмотреть в кино на выходных 12–13 декабря",
+    "link": "https://www.kommersant.ru/doc/9179884",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "映画批評家による映画紹介記事で、事実的な評価コメントが中心だが、ロシアとの関係は薄く、週末の映画情報という標準的なエンターテイメント報道である。"
+    }
+  }
+]
