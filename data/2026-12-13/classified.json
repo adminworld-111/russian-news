@@ -1,0 +1,194 @@
+[
+  {
+    "source": "BBC",
+    "title": "«Невероятно унизительно». Датский комик, которого четыре месяца тайно снимали для телешоу, рассказал о своих переживаниях",
+    "link": "https://www.bbc.com/russian/articles/cw1mdyznleejo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "デンマークの喜劇俳優がテレビ番組の企画に騙された事件で、ロシアとの関係性がほぼなく、短い速報的な事実報道である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Коварный интеллект. Как ИИ втирается в доверие и влияет на умы людей",
+    "link": "https://www.bbc.com/russian/articles/cm5y1zw441p4o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 1,
+      "reason": "人工知能の影響力に関する科学的研究報告だが、見出しの«коварный»（狡猾な）など評価的表現が強く、記事全体が懸念や警告のトーンで書かれているため中立性が低い。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Двери, окна, крыша — ничего нет». Очевидцы — о взрыве завода взрывчатки в сербском Бариче",
+    "link": "https://www.bbc.com/russian/articles/c6894n37ypx9o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "セルビアの爆発事故についての現地住民の証言を中心とした事実報道であり、ロシアとの関わりがないため"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Мощный взрыв на заводе по производству взрывчатых веществ в Сербии. 11 человек погибли, почти 1,8 тыс. ранены",
+    "link": "https://www.bbc.com/russian/articles/cq1md1zr1v2no?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "セルビアの爆発事故を報道する記事で、事実中心の説明だが、ロシアとの関係性がほぼなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Утечка данных из платежной системы затронула сотни тысяч пасажиров нескольких авиакомпаний",
+    "link": "https://www.bbc.com/russian/articles/c6kgd4nkqdq1o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "複数のヨーロッパの航空会社が被害を受けたデータ流出事件に関する速報であり、ロシアとの関わりはなく、事実中心だが情報量が限定的である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Тбилиси после реконструкции главной улицы пропал средневековый каменный баран. Мэру пришлось объясняться. Он сказал, что скульптура на складе, — и показал фото, но совсем другого барана!",
+    "link": "https://meduza.io/feature/2026/12/13/v-tbilisi-posle-rekonstruktsii-glavnoy-ulitsy-propal-srednevekovyy-kamennyy-baran-meru-prishlos-ob-yasnyatsya",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "グルジア（ジョージア）の首都トビリシでの道路改修に関連する文化遺産の紛失事件で、市長の説明に矛盾があるという批判的な事実報道だが、ロシアとは無関係である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Путин примет участие в саммите G20 по видеосвязи. Зеленского на саммит не пригласили",
+    "link": "https://meduza.io/news/2026/12/13/putin-primet-uchastie-v-sammite-g20-po-videosvyazi-zelenskogo-na-sammit-ne-priglasili",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "G20サミットへのプーチン大統領のビデオ参加決定とゼレンスキー大統領の招待状をめぐる事実中心の報道であり、事実に基づいた情報提供が中心。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Тель-Авиве прошла акция против правительства Айзенкота. Ее участники перекрыли главное городское шоссе. «Мы только начали», — заявил Нетаниягу",
+    "link": "https://meduza.io/news/2026/12/13/v-tel-avive-proshla-aktsiya-protiv-pravitelstva-ayzenkota-ee-uchastniki-perekryli-glavnoe-gorodskoe-shosse-my-tolko-nachali-zayavil-netaniyagu",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "イスラエルの政治デモについての報道であり、反政府デモの描写に「反アラブスローガン」「アラブ人運転手を攻撃」など評価的な詳細が含まれているため中立性が低く、ロシアとの関係性がない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Сербии объявлен трехдневный траур. В результате взрывов на заводе под Белградом погибли 11 человек",
+    "link": "https://meduza.io/news/2026/12/12/v-serbii-ob-yavlen-trehdnevnyy-traur-v-rezultate-vzryvov-na-zavode-pod-belgradom-pogibli-15-chelovek",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "セルビアの防衛工場での爆発事故を報じた速報で、事実の報告が中心だが、ロシアとの関わりがない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Премьер-министр Бельгии ушел в отставку. Правительство страны уже несколько месяцев не может принять бюджет",
+    "link": "https://meduza.io/news/2026/12/12/premier-ministr-belgii-ushel-v-otstavku-pravitelstvo-strany-uzhe-neskolko-mesyatsev-ne-mozhet-prinyat-byudzhet",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "ベルギーの首相辞任と予算交渉の失敗についての事実報道であり、ロシアとは関係がない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Летняя школа при Мюнхенском университете отказалась принять россиянку из-за «скорой войны Европы с Россией». После огласки ее зачислили",
+    "link": "https://meduza.io/news/2026/12/12/letnyaya-shkola-pri-myunhenskom-universitete-otkazalas-prinyat-rossiyanku-iz-za-skoroy-voyny-evropy-s-rossiey-posle-oglaski-ee-zachislili",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "ドイツの大学による露系学生の入学拒否という具体的な事件報道であり、事実中心だが、大学側の奇異な見解の紹介を通じて暗にその判断を批判している"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Ракетный комплекс \"Сармат\" заступил на боевое дежурство",
+    "link": "https://www.interfax.ru/russia/1135282",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの新型大陸間弾道ミサイル「サルマト」の実戦配備についてのプーチン大統領の発言を報道しており、ロシアの軍事力強化という文脈で事実を伝えているが、戦略的成功として肯定的に記述されている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин отметил, что боевые возможности ВС РФ увеличиваются по всем направлениям",
+    "link": "https://www.interfax.ru/russia/1135281",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア大統領の軍事力強化に関する発言を報じた記事で、ロシア側の主張が中心であり、評価的な表現は少ないが、欧州への対抗姿勢が強調されている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Три человека обратились к медикам после атак БПЛА в Белгородской области",
+    "link": "https://www.interfax.ru/russia/1135280",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ウクライナのドローン攻撃によるロシア（ベルゴロド州）の被害報告で、事実中心だが速報性が強く、教材価値は限定的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "ВСУ около 60 раз за сутки атаковали Белгородскую область",
+    "link": "https://www.interfax.ru/russia/1135279",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア側の一方的な被害報告が中心で、ウクライナ側の視点がなく、対抗措置についての文脈がないため中立性に欠ける"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Прокатная десятка // Что посмотреть в кино на выходных 12–13 декабря",
+    "link": "https://www.kommersant.ru/doc/9179884",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "週末の映画上映作品に関する映画批評家の評価を集めた記事で、ロシアのメディア出版物だが国際的な映画作品が主な対象であり、事実的で批評的表現が含まれている。"
+    }
+  }
+]

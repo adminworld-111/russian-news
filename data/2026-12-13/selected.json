@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Meduza",
+    "title": "Летняя школа при Мюнхенском университете отказалась принять россиянку из-за «скорой войны Европы с Россией». После огласки ее зачислили",
+    "link": "https://meduza.io/news/2026/12/12/letnyaya-shkola-pri-myunhenskom-universitete-otkazalas-prinyat-rossiyanku-iz-za-skoroy-voyny-evropy-s-rossiey-posle-oglaski-ee-zachislili",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "ドイツの大学による露系学生の入学拒否という具体的な事件報道であり、事実中心だが、大学側の奇異な見解の紹介を通じて暗にその判断を批判している"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Путин примет участие в саммите G20 по видеосвязи. Зеленского на саммит не пригласили",
+    "link": "https://meduza.io/news/2026/12/13/putin-primet-uchastie-v-sammite-g20-po-videosvyazi-zelenskogo-na-sammit-ne-priglasili",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "G20サミットへのプーチン大統領のビデオ参加決定とゼレンスキー大統領の招待状をめぐる事実中心の報道であり、事実に基づいた情報提供が中心。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Прокатная десятка // Что посмотреть в кино на выходных 12–13 декабря",
+    "link": "https://www.kommersant.ru/doc/9179884",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "週末の映画上映作品に関する映画批評家の評価を集めた記事で、ロシアのメディア出版物だが国際的な映画作品が主な対象であり、事実的で批評的表現が含まれている。"
+    }
+  }
+]
