@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Meduza",
+    "title": "ФАС: запрет на рекламу в телеграме и ютубе вступит в силу с 1 января 2027 года. Новой отсрочки не будет",
+    "link": "https://meduza.io/news/2026/12/14/fas-zapret-na-reklamu-v-telegrame-i-yutube-vstupit-v-silu-s-1-yanvarya-2027-goda-novoy-otsrochki-ne-budet",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア連邦反独占庁による広告規制の施行通知であり、ロシア国内の経済・法規制が話題の中心で、事実中心の報道である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Reuters узнало о согласовании ЕС 22-го пакета антироссийских санкций",
+    "link": "https://www.rbc.ru/politics/14/12/2026/6b1fb1167235e817bfe90fdc",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "EUの対ロシア制裁決定という政治的な外交ニュースで、ロシア側の反論も引用されており、事実中心の報道であるが速報的性質が強い"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Сербия после взрыва завода в Бариче берет под усиленную охрану объекты военной промышленности и энергетики",
+    "link": "https://www.bbc.com/russian/articles/cvrlg63wx9glo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "セルビアの爆発事件と政府の対応を事実的に報道しており、ロシアとの直接的な関係はない"
+    }
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "source": "BBC",
+    "title": "«Правильнее будет остаться в зале». Британский премьер готов к первому разговору с Путиным на саммите G20",
+    "link": "https://www.bbc.com/russian/articles/c6x2ez5p23x4o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "G20サミットにおけるプーチン大統領のビデオ参加とイギリス首相の対応についての事実報道だが、「違法な侵攻」という評価的表現が含まれており、やや一方的な見方が反映されている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Британия подозревает российскую ФСБ в июньской кибератаке на энергетический сектор страны",
+    "link": "https://www.bbc.com/russian/articles/cqn0dj9y31p5o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ロシアのFSBによるサイバー攻撃疑惑と英国の対抗措置を報道した記事で、英首相の発言に「Кремльが何をするかを示す」といった評価的表現が含まれており、中立性がやや損なわれている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Сербия после взрыва завода в Бариче берет под усиленную охрану объекты военной промышленности и энергетики",
+    "link": "https://www.bbc.com/russian/articles/cvrlg63wx9glo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "セルビアの爆発事件と政府の対応を事実的に報道しており、ロシアとの直接的な関係はない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Коварный интеллект. Как ИИ втирается в доверие и влияет на умы людей",
+    "link": "https://www.bbc.com/russian/articles/cm5y1zw441p4o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 1,
+      "reason": "人工知能の影響力に関する科学的研究の報道だが、見出しに「狡猾な知能」という評価的表現があり、本文も警告的なトーンで書かれており、ロシアとの関連性はない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Букингемский дворец предупреждал власти Люксембурга о связях банкиров бывшего принца Эндрю с Северной Кореей",
+    "link": "https://www.bbc.com/russian/articles/cw074r7p8k40o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "英国王室とルクセンブルク当局間の外交的警告に関する報道であり、ロシアとほぼ関係がなく、事実報道が中心だが評価的表現はほぼない"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Акции VK выросли на фоне заявления о запрете рекламы в телеграме и ютубе",
+    "link": "https://meduza.io/news/2026/12/14/aktsii-vk-vyrosli-na-fone-zayavleniya-o-zaprete-reklamy-v-telegrame-i-yutube",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアの企業VKの株価上昇を、政府の広告規制決定との関連で事実ベースで報道しており、評価的表現が最小限に抑えられているが、規制の背景や論点は限定的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "ФАС: запрет на рекламу в телеграме и ютубе вступит в силу с 1 января 2027 года. Новой отсрочки не будет",
+    "link": "https://meduza.io/news/2026/12/14/fas-zapret-na-reklamu-v-telegrame-i-yutube-vstupit-v-silu-s-1-yanvarya-2027-goda-novoy-otsrochki-ne-budet",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア連邦反独占庁による広告規制の施行通知であり、ロシア国内の経済・法規制が話題の中心で、事実中心の報道である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Бернэм заявил, что летом 2026 года ФСБ организовала кибератаку на энергетический сектор Великобритании. Это первый подобный случай",
+    "link": "https://meduza.io/news/2026/12/14/bernem-zayavil-chto-letom-2026-goda-fsb-organizovala-kiberataku-na-energeticheskiy-sektor-velikobritanii-eto-pervyy-podobnyy-sluchay",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアのFSBによるサイバー攻撃をイギリス首相の発言に基づいて報道しており、事実中心だが一方的な主張（ロシアの責任）が中心となっている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Российские операторы связи договорились с Samsung о доступе абонентов к 5G",
+    "link": "https://meduza.io/news/2026/12/14/rossiyskie-operatory-svyazi-dogovorilis-s-samsung-o-dostupe-abonentov-k-5g",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアの通信事業者とSamsungの5G接続契約について、事実中心に報道した記事で、ロシア国内の通信インフラ整備に関わる経済ニュースである。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Китае произошло землетрясение магнитудой 5,8. Погибли больше 60 человек, тысячи домов повреждены",
+    "link": "https://meduza.io/news/2026/12/14/v-kitae-proizoshlo-zemletryasenie-magnitudoy-5-8-pogibli-bolshe-60-chelovek-tysyachi-domov-povrezhdeny",
+    "meta": {
+      "category": "incident",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 1,
+      "reason": "中国での地震災害に関する速報で、事実の客観的報告が中心だが、ロシアとの関わりがなく、また短い速報形式のため学習教材としての価値は限定的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Минцифры может получить право устанавливать ограничения на зарубежный интернет для россиян. По данным «Коммерсанта», рассматривается лимит в 50 гигабайт",
+    "link": "https://meduza.io/news/2026/12/14/mintsifry-mozhet-poluchit-pravo-ustanavlivat-ogranicheniya-na-zarubezhnyy-internet-dlya-rossiyan-po-dannym-kommersanta-rassmatrivaetsya-limit-v-50-gigabayt",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア政府がインターネット規制を強化する法案を検討している国内政策の報道であり、事実報道が中心だが政府と市場情報源の双方の見解が含まれており、背景説明も充分にある。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Reuters назвал 2027 год опасным для Си Цзиньпина",
+    "link": "https://www.rbc.ru/politics/11/12/2026/6b1ba5628fdacb640a805894",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "中国の政治的転機についてのReuters報道を紹介しており、事実ベースながら「危険」という評価的見出しと経済問題の指摘で若干一方的であり、ロシアとの関わりはない"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "AC узнал, что экс-советники Рубио не ждут его на президентских выборах",
+    "link": "https://www.rbc.ru/politics/18/11/2026/6afde182a9872299930e173c",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国の政治人物の大統領選出馬予測に関する報道であり、ロシアとの関わりがなく、また元顧問の確実でない推測に基づいた速報的な内容"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Reuters узнало о согласовании ЕС 22-го пакета антироссийских санкций",
+    "link": "https://www.rbc.ru/politics/14/12/2026/6b1fb1167235e817bfe90fdc",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "EUの対ロシア制裁決定という政治的な外交ニュースで、ロシア側の反論も引用されており、事実中心の報道であるが速報的性質が強い"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "«Медиалогия» назвала самый популярный мем 2026 года",
+    "link": "https://www.rbc.ru/society/01/12/2026/6b0e49762c2b4af15e2a898d",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシア語圏のソーシャルメディアにおけるメム文化の2026年トレンドを、調査機関の数値データに基づいて客観的に報告した文化記事である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Один из лучших бомбардиров прошлого сезона выступит на Матче звезд КХЛ",
+    "link": "https://www.rbc.ru/sport/07/12/2026/6b166a4c8f62e6b593fbd8ff",
+    "meta": {
+      "category": "sports",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "KHL(ユーラシア大陸ホッケーリーグ)のオールスターマッチへの選手選出を報じた速報的な記事で、事実中心だが情報量は限定的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "В Подмосковье в выходные выпало около 40% месячной нормы осадков",
+    "link": "https://www.interfax.ru/moscow/1135455",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワ州の異常降雪とそれへの対応を事実中心に報道した短い速報記事で、ロシア国内の気象・交通インフラの話題が中心である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Футболисты \"Спартака\" U-17 завоевали бронзу международного турнира в Чили",
+    "link": "https://www.sport-interfax.ru/1135454",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシアのスパルタク U-17チームがチリの国際大会で3位入賞した事実報道であり、感情的表現がなく客観的だが、短い速報的な内容で教材価値は限定的"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "БелАЭС остановит энергоблок №2 на плановый ремонт",
+    "link": "https://www.interfax.ru/world/1135453",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ベラルーシの原発の定期保全作業についての事務的な報道であり、ロシアとの直接的な関わりはない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Сделка по продаже 15% Armani может быть заключена до конца года",
+    "link": "https://www.interfax.ru/world/1135450",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "イタリアのファッションハウスの株式売却に関する国際的な経済ニュースで、ロシアとの直接的な関連性がなく、事実報道中心だが速報性が強い"
+    }
+  }
+]
