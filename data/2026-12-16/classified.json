@@ -1,0 +1,290 @@
+[
+  {
+    "source": "BBC",
+    "title": "В Беларуси начался крупнейший обмен военнопленными между Россией и Украиной",
+    "link": "https://www.bbc.com/russian/articles/cmeq43jx39ewo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアとウクライナ間の大規模な捕虜交換の実施を事実中心に報道しており、一部の情報未確認を明記するなど比較的中立的だが、ロシア国防省の発表が主要な情報源となっている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Война в Украине: Москва и Киев обменялись 500 пленными с каждой стороны",
+    "link": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナとロシア間の捕虜交換という武力紛争に関連する停戦交渉の事実報道であり、両国の発言を並記する中立的な記述ながら、ウクライナ大統領の発言が中心となっており、ロシア側の情報は最小限である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Для танго нужны двое». Трамп не согласился с тем, что только Путин может остановить войну в Украине",
+    "link": "https://www.bbc.com/russian/articles/ckjwjelgj2ejo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "米国大統領による停戦仲介発言を報道しており、ウクライナ戦争が主題であるが、トランプの発言をやや肯定的に紹介する構成が見られるため中程度の中立性にとどまる"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Выборы генсека ООН: Гутерриш уходит, но Совбез не может договориться о его преемнике. Последний раз такое было 30 лет назад",
+    "link": "https://www.bbc.com/russian/articles/cmlyd0e2n7gvo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 2,
+      "reason": "国連事務総長選出の国際政治的対立を事実ベースで報道しており、ロシアは安保理常任理事国として関わるが主題ではない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Полицейский в Оклахоме ударил электрошокером 70-летнюю женщину-водителя. В итоге весь полицейский участок ушел в отставку",
+    "link": "https://www.bbc.com/russian/articles/ckdd18yyev18o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国オクラホマ州での警察官による高齢者への暴力事件に関する速報であり、ロシアとの関わりがなく、事実報道が中心だが記事が短くやや表面的である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Такое может случиться с кем угодно»: Джоанн Янг — о том, как муж 13 лет накачивал ее наркотиками и насиловал",
+    "link": "https://www.bbc.com/russian/articles/cje39rkdl3rzo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イギリスの女性が被害者証言を語るドキュメンタリー記事で、ロシアとは無関係だが、深刻な犯罪被害を事実に基づいて報道している。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Если со мной что-то произойдет, прошу винить ФСБ». Политолог Кынев заявил, что сотрудники спецслужбы неоднократно приходили к нему в СИЗО и угрожали",
+    "link": "https://meduza.io/news/2026/12/15/esli-so-mnoy-chto-to-proizoydet-proshu-vinit-fsb-politolog-kynev-zayavil-chto-sotrudniki-spetssluzhby-neodnokatno-prihodili-k-nemu-v-sizo-i-ugrozhali",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア国内の政治活動家の逮捕・拷問疑惑が話題の中心で、被告の一方的な主張が大きく取り上げられており、中立性が低い"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Украине объявили обязательную эвакуацию из Камышевахи — поселка в Запорожской области, где из-за удара России погибли более 70 человек",
+    "link": "https://meduza.io/news/2026/12/15/v-ukraine-ob-yavili-obyazatelnuyu-evakuatsiyu-iz-kamyshevahi-poselka-v-zaporozhskoy-oblasti-gde-iz-za-udara-rossii-pogibli-bolee-70-chelovek",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアの空爆による死傷者を報じた記事で、事実中心だが«死傷者数»に関する異なる情報源の並列記述が見られ、ウクライナ当局の公式発表と軍事関連機関の見解が示されている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Война. 1756-й день. Россия и Украина начали крупнейший обмен пленными. Это пока единственный результат осенних мирных переговоров в Абу-Даби",
+    "link": "https://meduza.io/feature/2026/12/15/voyna",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア・ウクライナ戦争の捕虜交換という具体的な戦争関連ニュースを報道しており、ロシアのオンブズマン職の登場やモスクワメディアの特性から中立性は中程度だが、戦争に関する情報価値は高い"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Apple отложила запуск функций умных часов, связанных с прослушиванием разговоров",
+    "link": "https://meduza.io/news/2026/12/15/apple-otlozhila-zapusk-funktsiy-umnyh-chasov-svyazannyh-s-proslushivaniem-razgovorov",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "Apple社の製品機能延期に関する技術ニュースであり、ロシアとの関わりはなく、事実を客観的に報道した速報的な内容"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Таиланде введут туристический сбор — 450 батов (13 долларов)",
+    "link": "https://meduza.io/news/2026/12/15/v-tailande-vvedut-turisticheskiy-sbor-450-batov-13-dollarov",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "タイの新しい観光税導入について、政府決定と実施方法を事実中心に報道した記事で、ロシアとの関わりがない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Умер еще один раненый в результате украинской атаки по Таганрогу. В списке погибших 17 человек",
+    "link": "https://meduza.io/news/2026/12/15/umer-esche-odin-ranenyy-v-rezultate-ukrainskoy-ataki-po-taganrogu-v-spiske-pogibshih-17-chelovek",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ウクライナによるタガンログへの攻撃と被害状況の事実報道であり、ロシア国内の戦争被害が話題の中心だが、一部引用されたウクライナ側の目標説明も含まれている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Forbes узнал, как сооснователь Tinder тайно создал инвестиционную империю",
+    "link": "https://www.rbc.ru/finances/13/12/2026/6b1e0ceb412ec62fd6c6dd18",
+    "meta": {
+      "category": "economy",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の実業家の投資活動についての記事で、ロシアとの関わりがなく、«子どもっぽい行動»«賢くない印象»といった評価的表現が含まれている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Шохин сообщил о росте добровольных перечислений бизнеса в бюджет «в разы»",
+    "link": "https://www.rbc.ru/economics/03/09/2026/6a993c15d99c762d4d34bad5",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの企業による自発的予算納付の増加について、RSPП指導者の発言を中心に報道しており、事実報道だが政府寄りの視点が見られる"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "СПФС: как работает система передачи финансовых сообщений",
+    "link": "https://www.rbc.ru/base/15/12/2026/6b20d4a8d3283a71fe3ba994",
+    "meta": {
+      "category": "economy",
+      "neutrality": 5,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア中央銀行が運営する金融メッセージング・システムSPFSの機能と仕組みを、事実的かつ中立的に説明した教育的な記事である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Эксперты оценили, может ли ИИ узнать пароль по отражению в глазах",
+    "link": "https://www.rbc.ru/rbcfreenews/6b20dea29a36d121f23f3cc5",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "AI技術が目の反射からパスワードを読み取れるかという実験結果について、専門家の見解を中心に事実ベースで報道しており、感情的表現は少ないが、「テクノロジーハイプ」という評価的表現が含まれている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Лантратова заявила, что Киев не ответил на предложение по Константиновке",
+    "link": "https://www.rbc.ru/rbcfreenews/6b1d23338f16183fb9063a67",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ウクライナとの捕虜交換交渉に関する戦争関連の記事であり、ロシア側の主張を中心に報道されている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Кому Уоррен Баффетт завещал почти все свое состояние. Инфографика",
+    "link": "https://www.rbc.ru/photoreport/02/12/2026/608bbc849a7947b1136a4566",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国の著名投資家の遺産相続に関する事実報道であり、ロシアとの関わりがなく、速報的で教材価値は限定的である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Турция, Казахстан, Узбекистан присоединяются к проекту \"Маршрут Трампа\"",
+    "link": "https://www.interfax.ru/world/1135793",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "米国大統領による新しい国際経済プロジェクトの発表で、事実中心の報道であり、ロシアは直接の当事者ではないが地政学的に関連がある地域が話題の中心。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Россия и Израиль обсудили перспективы развития отношений",
+    "link": "https://www.interfax.ru/russia/1135791",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "ロシアとイスラエル間の外交会談を事実中心に報道しており、イスラエル新政権の方針が引用されているが、記事自体の評価的表現は最小限であり、ロシアは重要な当事者として関わる国際政治の記事である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин высказался против перепрофилирования объектов культуры для бизнеса",
+    "link": "https://www.interfax.ru/russia/1135790",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア大統領が文化施設のビジネス転用に反対する政策方針を述べたもので、ロシア国内政治が話題の中心だが、発表の報道に留まり、背景や論点の掘り下げが限定的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Лантратова заявила, что идет подготовка к новым обменам пленными между РФ и Украиной",
+    "link": "https://www.interfax.ru/russia/1135789",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシア人権委員会による捕虜交換の準備状況に関する事実報道であり、一方的な見解ではなく、交換の進行状況と人道的取り組みについて客観的に伝えている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Часть Вязьмы осталась без газа и тепла из-за повреждения газопровода",
+    "link": "https://www.interfax.ru/russia/1135788",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア内の地方都市における公共インフラの事故を事実中心に報道した短い速報記事であり、ガス管破損による被害状況が数字で具体的に述べられている。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Пальто Джейн Биркин // Андрей Плахов — к 80-летию иконы стиля Джейн Биркин",
+    "link": "https://www.kommersant.ru/doc/9184528",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "イギリス出身の女優ジェーン・バーキンの生涯と芸能人としての活動を紹介する文化的伝記記事であり、ロシアとの直接的な関係がない。"
+    }
+  }
+]
