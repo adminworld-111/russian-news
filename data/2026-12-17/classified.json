@@ -1,0 +1,290 @@
+[
+  {
+    "source": "BBC",
+    "title": "Четверо миротворцев ООН погибли в Сирии в результате артиллерийского удара Израиля",
+    "link": "https://www.bbc.com/russian/articles/cw62pprm1p86o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "イスラエル軍の砲撃によるUN平和維持要員の死亡事件を、事実ベースで報道しており、双方の見解を記載しているが、ロシアとの直接的な関わりはない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Трамп затягивает войну в Украине». Что мировая пресса пишет об итогах саммита G20 с Путиным и Лавровым",
+    "link": "https://www.bbc.com/russian/articles/c6r7ggr8gzm9o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナ戦争に関するG20サミットでのロシアの立場とトランプの対応が中心で、記事見出しや冒頭に「トランプが戦争を長引かせる」という評価的表現が含まれているが、複数の国際メディアの見解を紹介する構成になっており、背景情報が豊富である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Неясно, что мы сделали не так». Латвия начала отказывать российским журналистам в продлении ВНЖ",
+    "link": "https://www.bbc.com/russian/articles/cm879zq71n39o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "ラトビアのロシア人ジャーナリスト居住権取消政策を、具体的な事例と国際人権団体の懸念を含めて報道しており、事実中心で背景情報が豊かだが、ロシア側の正当性を引き出す表現が見出しに含まれている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Что-то, вероятно, произойдет» на Кубе. Может ли Трамп начать вторжение?",
+    "link": "https://www.bbc.com/russian/articles/cqdr18pr605vo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国とキューバの関係に関する政治的な記事で、トランプ大統領の発言と米国の軍事介入計画を報道しているが、見出しの«Что-то, вероятно, произойдет»という表現は不確定性を強調しており、やや推測的なトーンが含まれている。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Анкара, Москва и Вашингтон договариваются о том, как избавить Турцию от С-400",
+    "link": "https://www.bbc.com/russian/articles/c60ev0jyy12no?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 4,
+      "reason": "トルコのS-400システム転売問題について、米国、トルコ、ロシアの三者交渉を事実ベースで報道しており、ロシアの公式見解も含まれている政治的報道である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "По книге Саймона Шустера про Владимира Зеленского собираются снять фильм. Роль президента Украины исполнит звезда «Мстителей» Себастиан Стэн",
+    "link": "https://meduza.io/news/2026/12/16/po-knige-saymona-shustera-pro-vladimira-zelenskogo-sobirayutsya-snyat-film-rol-prezidenta-ukrainy-ispolnit-zvezda-mstiteley-sebastian-sten",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ウクライナ大統領を題材とした映画化プロジェクトについての事実報道であり、ロシアとの直接的な関わりがなく、娯楽産業のニュースである。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Четыре штата США подали иск к OpenAI, Google и Anthropic. Они предлагают не выпускать новые ИИ-модели «с высоким уровнем риска» без независимой проверки",
+    "link": "https://meduza.io/news/2026/12/16/chetyre-shtata-ssha-podali-isk-k-openai-google-i-antropic-oni-predlagayut-ne-vypuskat-novye-ii-modeli-s-vysokim-urovnem-riska-bez-nezavisimoy-proverki",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の複数州がAI企業を相手に訴訟を起こしたという法的事件であり、ロシアとほぼ関係がないため。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Бывшим вице-президентам российской системы бронирования авиабилетов дали по три года колонии по делу об утечке данных пассажиров. Саму компанию ранее национализировали",
+    "link": "https://meduza.io/news/2026/12/16/byvshim-vitse-prezidentam-rossiyskoy-sistemy-bronirovaniya-aviabiletov-dali-po-tri-goda-kolonii-po-delu-ob-utechke-dannyh-passazhirov-samu-kompaniyu-ranee-natsionalizirovali",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの航空チケット予約システム企業における情報漏洩事件に関する司法判断を事実中心で報道しており、ロシア国内のサイバーセキュリティ犯罪事件が話題の中心である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В России решили создать кадетские классы в каждой школе",
+    "link": "https://meduza.io/news/2026/12/16/v-rossii-reshili-sozdat-kadetskie-klassy-v-kazhdoy-shkole",
+    "meta": {
+      "category": "society",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの教育政策におけるカデット制度導入に関する報道で、政府方針を事実ベースで伝えているが、軍事教育推進の背景が含まれる"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Подмосковье арестовали обвиняемого в «непристойной переписке» с несовершеннолетними. По данным «Базы», речь идет о сооснователе сообщества «Империя гусей»",
+    "link": "https://meduza.io/news/2026/12/16/v-podmoskovie-arestovali-obvinyaemogo-v-nepristoynoy-perepiske-s-nesovershennoletnimi-po-dannym-bazy-rech-idet-o-soosnovatele-soobschestva-imperiya-gusey",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワ州での逮捕事件を事実ベースで報道した短い速報記事で、ロシア国内の犯罪事件が中心だが、背景情報が限定的である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Москве задержали Z-блогера и основателя сети магазинов «Цветочный ряд» Ивана Утенкова",
+    "link": "https://meduza.io/news/2026/12/16/v-moskve-zaderzhali-z-blogera-i-osnovatelya-seti-magazinov-tsvetochnyy-ryad-ivana-utenkova",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "モスクワで実業家が詐欺容疑で拘束されたという事実報道であり、評価的表現は少なく、ロシア国内の事件が話題の中心"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "THR сообщил, что сыгравший Трампа актер исполнит роль Зеленского",
+    "link": "https://www.rbc.ru/politics/11/11/2021/618ccfa29a7947eae64a2472",
+    "meta": {
+      "category": "culture",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 1,
+      "reason": "ハリウッド映画制作に関する事実報道であり、ロシアとの関わりはなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В США испытали ракету с целевой дальностью 1000 км",
+    "link": "https://www.rbc.ru/politics/11/06/2026/6a2a911e9a794789aa36c391",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "米国の新型長距離ミサイル開発に関する事実報道であり、ロシアとの直接的な対立ではないが、米国の軍事力強化という文脈でロシアの戦略環境に関わるため"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В Германии предупредили о планшетах с предустановленным вирусом",
+    "link": "https://www.rbc.ru/technology_and_media/17/12/2026/6b23324611b28fb3cfda38eb",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "ドイツのサイバーセキュリティ機関による公式警告を事実的に報道した記事で、ロシアとの関わりはない"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В Техасе загорелся нефтехимический комплекс LyondellBasell",
+    "link": "https://www.rbc.ru/rbcfreenews/6b1d0211d5a2f515bf1334fa",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国テキサス州の石油化学施設の火災についての事実報道であり、ロシアとの関連性がほぼなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Трамп допустил сотрудничество с Китаем по непередовым чипам",
+    "link": "https://www.rbc.ru/rbcfreenews/6372ec4e9a7947accaf7b0ca",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "米中間の半導体協力に関する米国大統領の発言を報道した記事で、ロシアとの関わりがなく、事実中心で評価的表現は最小限である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Трамп назвал обмен пленными между Россией и Украиной \"прекрасным днем\"",
+    "link": "https://www.interfax.ru/world/1136131",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 4,
+      "reason": "捕虜交換という戦争関連の話題が中心で、トランプ大統領の肯定的な評価や和平への言及が含まれており、ロシア・ウクライナの主要な当事者が登場する。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "США провели испытание оперативно-тактической ракеты PrSM повышенной дальности",
+    "link": "https://www.interfax.ru/world/1136130",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 2,
+      "reason": "米国の新型ミサイル試験に関する事実報道であり、戦争に関連する軍事技術が話題の中心だが、ロシアとの直接的な関係は明示されていない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Евросовет призвал не обсуждать без него вопросы европейской безопасности",
+    "link": "https://www.interfax.ru/world/1136128",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "EUの安全保障参加の原則を述べた公式声明の報道で、事実中心だが背景にはウクライナ情勢とロシアとの交渉が関わっており、ロシアが交渉相手国として主要な当事者として関連している"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Четыре землетрясения за утро произошли на севере Камчатки",
+    "link": "https://www.interfax.ru/russia/1136127",
+    "meta": {
+      "category": "incident",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア領カムチャッカ地方の地震をデータ中心に報道した事実記事であり、感情的表現がなく、ロシア国内の自然災害が話題の中心である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Стоимость создания новой американской МБР Sentinel выросла до $185 млрд",
+    "link": "https://www.interfax.ru/world/1136126",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "米国のICBM開発計画の経費増加という軍事技術の報道だが、ロシアのメディアによる客観的な事実報告であり、ロシアとの直接的な関係は薄い。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Совмещенные ценности // В Большом театре показали «Скифов» и «Весну священную»",
+    "link": "https://www.kommersant.ru/doc/9186756",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの主要劇場で上演されたバレエ作品の紹介記事であり、事実中心で評価的表現は限定的、ロシア文化が話題の中心。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Bild: Metallica заработала за один концерт рекордные €13,5 млн",
+    "link": "https://www.kommersant.ru/doc/9186764",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "海外の音楽グループのコンサート収益に関する事実報道であり、ロシアとの関わりがほぼない。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Молодой да раненый // «Маскарад» Лермонтова поставили в Красноярске",
+    "link": "https://www.kommersant.ru/doc/9186734",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの劇作家レルモントフの作品をクラスノヤルスク劇場が上演した舞台評で、ロシア国内の文化活動が話題の中心だが、記事は俳優名と舞台写真の列挙が中心で情報量が限定的である。"
+    }
+  }
+]

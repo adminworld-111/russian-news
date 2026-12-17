@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Kommersant_Culture",
+    "title": "Совмещенные ценности // В Большом театре показали «Скифов» и «Весну священную»",
+    "link": "https://www.kommersant.ru/doc/9186756",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの主要劇場で上演されたバレエ作品の紹介記事であり、事実中心で評価的表現は限定的、ロシア文化が話題の中心。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Четыре землетрясения за утро произошли на севере Камчатки",
+    "link": "https://www.interfax.ru/russia/1136127",
+    "meta": {
+      "category": "incident",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア領カムチャッカ地方の地震をデータ中心に報道した事実記事であり、感情的表現がなく、ロシア国内の自然災害が話題の中心である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Анкара, Москва и Вашингтон договариваются о том, как избавить Турцию от С-400",
+    "link": "https://www.bbc.com/russian/articles/c60ev0jyy12no?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 4,
+      "reason": "トルコのS-400システム転売問題について、米国、トルコ、ロシアの三者交渉を事実ベースで報道しており、ロシアの公式見解も含まれている政治的報道である。"
+    }
+  }
+]
