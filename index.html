@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ロシア語ニュース教材</title>
+<title>Новости дня</title>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#d9534a">
@@ -45,6 +45,7 @@ body {
 }
 .wrap { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
 [lang="ru"] { font-family: var(--f-ru); }
+[lang="ja"] { font-family: var(--f-ui); }   /* ロシア語の画面の中にある日本語（意味・文法メモ）は日本語の書体で */
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }
 button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -207,6 +208,29 @@ details ul { margin: 6px 0 0; padding-left: 1.2em; }
 .b-status { flex: 0 0 auto; font-size: 11px; padding: 0 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
 .b-status.done { background: var(--ok-soft); color: var(--ok); }
 .b-detail { display: flex; flex-direction: column; gap: 4px; padding: 0 2px 12px; }
+
+/* 学習カレンダー（記録の画面） */
+.top-btns { display: flex; gap: 6px; }
+.cal-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.cal-stat { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); }
+.cal-stat b { font-family: var(--f-mono); font-size: 22px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.cal-stat span { font-size: 12px; color: var(--muted); }
+.cal-scroll { overflow-x: auto; padding: 2px; }
+.cal { display: grid; grid-auto-flow: column; grid-template-rows: 14px repeat(7, 15px); grid-auto-columns: 15px; gap: 3px; width: max-content; }
+.cal-m { font-size: 10px; line-height: 14px; color: var(--muted); white-space: nowrap; }
+.cal-w { font-size: 9px; line-height: 15px; color: var(--muted); text-align: center; }
+.cal-d { width: 15px; height: 15px; padding: 0; border: 0; border-radius: 3px; background: var(--rule); }
+.cal-d.l1 { background: color-mix(in srgb, var(--accent) 30%, var(--surface)); }
+.cal-d.l2 { background: color-mix(in srgb, var(--accent) 55%, var(--surface)); }
+.cal-d.l3 { background: color-mix(in srgb, var(--accent) 80%, var(--surface)); }
+.cal-d.l4 { background: var(--accent); }
+.cal-d.today { box-shadow: 0 0 0 1.5px var(--ink); }
+.cal-d.sel { box-shadow: 0 0 0 2px var(--warn); }
+.cal-d.future { visibility: hidden; }
+.cal-legend { display: flex; align-items: center; justify-content: flex-end; gap: 3px; font-size: 11px; color: var(--muted); }
+.cal-legend .cal-d { display: inline-block; width: 11px; height: 11px; }
+.cal-detail { margin: 0; padding: 10px 12px; border-radius: 8px; background: var(--surface); border: 1px solid var(--rule); font-size: 13.5px; }
+.cal-note { margin: 0; font-size: 12px; color: var(--muted); }
 </style>
 </head>
 <body>
@@ -214,25 +238,28 @@ details ul { margin: 6px 0 0; padding-left: 1.2em; }
   <header class="top">
     <div class="brand">
       <h1 lang="ru">Новости дня</h1>
-      <small>露検1級レベルのニュース教材</small>
+      <small lang="ru">Учим русский по свежим новостям</small>
     </div>
     <div class="datebar">
-      <button id="prev" type="button" aria-label="前の日">◀</button>
-      <input id="date" type="date" aria-label="日付">
-      <button id="next" type="button" aria-label="次の日">▶</button>
+      <button id="prev" type="button" aria-label="Предыдущий день">◀</button>
+      <input id="date" type="date" aria-label="Дата">
+      <button id="next" type="button" aria-label="Следующий день">▶</button>
     </div>
-    <button id="bookBtn" type="button" class="ghost bookbtn">単語帳</button>
+    <div class="top-btns">
+      <button id="calBtn" type="button" class="ghost bookbtn" lang="ru">Прогресс</button>
+      <button id="bookBtn" type="button" class="ghost bookbtn" lang="ru">Словарь</button>
+    </div>
   </header>
-  <p class="msg" id="msg" hidden></p>
+  <p class="msg" id="msg" lang="ru" hidden></p>
   <nav class="tabs" id="tabs" role="tablist" hidden></nav>
   <main id="view"></main>
-  <footer class="data-tools">
+  <footer class="data-tools" lang="ru">
     <details>
-      <summary>記録の管理（バックアップ）</summary>
-      <p>解答の記録と単語帳はこのブラウザの中だけに保存されます。ときどき書き出しておくと、消えたときや別の端末に移るときに戻せます。</p>
+      <summary>Резервная копия</summary>
+      <p>Ответы, словарь и прогресс хранятся только в этом браузере. Время от времени сохраняйте копию: с ней можно восстановить данные или перенести их на другое устройство.</p>
       <div class="row">
-        <button id="export" type="button" class="ghost">記録を書き出す</button>
-        <button id="import" type="button" class="ghost">記録を読み込む</button>
+        <button id="export" type="button" class="ghost">Сохранить копию</button>
+        <button id="import" type="button" class="ghost">Загрузить копию</button>
         <input id="importFile" type="file" accept=".json,application/json" hidden>
       </div>
       <p id="persistNote"></p>
@@ -245,9 +272,11 @@ details ul { margin: 6px 0 0; padding-left: 1.2em; }
 const DATA_DIR = "data";          // 教材の置き場所（このページから見た相対パス）
 const MAX_LESSONS = 3;            // 1日の教材の最大数（main.py の DAILY_COUNT と同じ）
 const LOOKBACK_DAYS = 14;         // 今日の分がないとき、何日前までさかのぼって探すか
-const STORE_KEY = "rnews-pages-v1";   // ※変えると過去の記録が読めなくなるので、変更しない
+const STORE_KEY = "rnews-pages-test";   // ※テスト版。本番（index.html）に貼るときは "rnews-pages-v1" に戻す
 const REVIEW_DAYS = [1, 3, 7, 14, 30];   // 単語帳：「覚えた」を押した回数ごとの、次の復習までの日数（5回で習得）
-const SOURCE_LABEL = { tap: "要約から登録", list: "単語欄から登録", cloze: "穴埋めで誤答", reveal: "意味を表示" };   // 単語帳に入ったきっかけ   // 単語帳に入ったきっかけ
+const SOURCE_LABEL = { tap: "из пересказа", list: "из списка слов", cloze: "ошибка в пропусках", reveal: "просмотр значения" };   // 単語帳に入ったきっかけ
+const CAL_WEEKS = 16;             // 学習カレンダーに並べる週の数（スマホの幅に収まる数）
+const CAL_LEVELS = [1, 5, 10, 20];   // マスの色の濃さの境目（その日に解いた問題＋復習した語の数）
 
 // 文法問題の分野（main.py の GRAMMAR_TOPICS と同じキー）。弱点の集計にも使う
 const TOPIC_LABEL = { case_government: "格支配", prepositions: "前置詞と格", aspect: "動詞の体", motion_verbs: "運動の動詞",
@@ -256,21 +285,24 @@ const TOPIC_LABEL = { case_government: "格支配", prepositions: "前置詞と�
 const CATEGORY = { culture: "文化", science: "科学", economy: "経済", society: "社会", sports: "スポーツ", incident: "事件", politics: "政治", war: "戦争" };
 const state = { date: null, lessons: [], active: 0, answers: {}, hideMeaning: false, cloze: false,
   words: {},          // 単語帳（キーは比較用に整えた語、値は意味・例文・復習の予定など）
-  view: "lesson",     // 今の画面（"lesson"＝教材、"book"＝単語帳）
+  log: {},            // 学習の記録（キーは学習した日、値は { q: 解いた問題数, c: 正解数, r: 復習した回数, e: 記録開始前の解答数 }）
+  view: "lesson",     // 今の画面（"lesson"＝教材、"book"＝単語帳、"cal"＝記録）
   review: null,       // 復習中の状態（復習していないときは null）
-  bookOpen: null };   // 単語帳の一覧で、詳細を開いている語（なければ null）
+  bookOpen: null,     // 単語帳の一覧で、詳細を開いている語（なければ null）
+  calSel: null };     // カレンダーで選んでいる日（なければ今日を表示）
 
-// ===== 保存と復元（解答・単語帳・表示設定。このブラウザの中だけ） =====
+// ===== 保存と復元（解答・単語帳・学習の記録・表示設定。このブラウザの中だけ） =====
 function restore() {
   try {
     const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
     state.answers = saved.answers || {};
     state.hideMeaning = !!saved.hideMeaning;
     state.words = saved.words || {};                     // 単語帳がまだない古い記録でも動くように
+    state.log = saved.log || logFromAnswers(state.answers);   // 学習の記録がまだなければ、過去の解答から作る
   } catch (e) { /* 保存領域が使えなくても画面は動く */ }
 }
 function persist() {
-  try { localStorage.setItem(STORE_KEY, JSON.stringify({ answers: state.answers, hideMeaning: state.hideMeaning, words: state.words })); }
+  try { localStorage.setItem(STORE_KEY, JSON.stringify({ answers: state.answers, hideMeaning: state.hideMeaning, words: state.words, log: state.log })); }
   catch (e) { /* 保存できなくても画面は動く */ }
 }
 
@@ -284,6 +316,7 @@ function shiftDate(d, days) {
   t.setUTCDate(t.getUTCDate() + days);
   return t.toISOString().slice(0, 10);
 }
+function weekdayOf(d) { return new Date(d + "T00:00:00Z").getUTCDay(); }   // 0＝日曜、1＝月曜 … 6＝土曜
 
 // ===== 教材の読み込み =====
 async function getJSON(path) {
@@ -323,12 +356,12 @@ function fixStressMarks(lesson) {
 
 async function show(date) {
   state.view = "lesson"; state.review = null;              // 日付を変えたら教材の画面に戻る
-  showMsg("読み込み中…");
+  showMsg("Загрузка…");
   const lessons = await loadDate(date);
   setDate(date);
   if (!lessons) {
     state.lessons = [];
-    showMsg(`${date} の教材はありません。`, "err");
+    showMsg(`Уроков за ${date} нет.`, "err");
     document.getElementById("tabs").hidden = true;
     document.getElementById("view").replaceChildren();
     updateBookBtn();
@@ -349,7 +382,7 @@ async function start() {
     d = shiftDate(d, -1);
   }
   setDate(todayJST());
-  showMsg(`最近${LOOKBACK_DAYS}日間の教材が見つかりませんでした。`, "err");
+  showMsg(`За последние ${ruDays(LOOKBACK_DAYS)} уроков не найдено.`, "err");
 }
 
 function setDate(d) {
@@ -559,6 +592,133 @@ function scoreOf(l) {
   return { total, correct };
 }
 
+// ===== 学習の記録（カレンダー用） =====
+// 問題を解いた・単語を復習したときに、「今日（日本時間）」の欄に1回分を足す
+function logActivity(kind, ok) {
+  const d = todayJST();
+  if (!state.log[d]) state.log[d] = {};                     // 今日の欄がまだなければ作る
+  const e = state.log[d];
+  if (kind === "q") {                                       // 問題を1問解いた
+    e.q = (e.q || 0) + 1;
+    if (ok) e.c = (e.c || 0) + 1;                           // 正解なら正解数も足す
+  } else if (kind === "r") {                                // 単語帳で1語復習した
+    e.r = (e.r || 0) + 1;
+  }
+}
+
+// 記録を始める前の解答から、学習した日を作る（解答のキー "2026-11-28#0|grammar|2" の先頭10文字＝教材の日付）
+// いつ解いたかは残っていないので、教材の日付に解いたとみなし、正誤は数えない（e＝記録開始前の解答数）
+function logFromAnswers(answers) {
+  const log = {};
+  for (const k of Object.keys(answers || {})) {
+    const d = k.slice(0, 10);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;           // 日付の形でないキーは飛ばす
+    if (!log[d]) log[d] = {};
+    log[d].e = (log[d].e || 0) + 1;
+  }
+  return log;
+}
+
+function amountOf(v) { return v ? (v.q || 0) + (v.e || 0) + (v.r || 0) : 0; }   // その日の学習量（解答＋復習）
+function isActive(d) { return amountOf(state.log[d]) > 0; }
+
+// 連続日数：いまの連続と、これまでの最長
+function streaks() {
+  let d = todayJST();
+  if (!isActive(d)) d = shiftDate(d, -1);                   // 今日まだでも、昨日まで続いていれば連続は切れていない
+  let current = 0;
+  while (isActive(d)) { current++; d = shiftDate(d, -1); }
+  const days = Object.keys(state.log).filter(isActive).sort();   // 学習した日を古い順に並べる
+  let longest = 0, run = 0, prev = null;
+  for (const x of days) {
+    run = prev && shiftDate(prev, 1) === x ? run + 1 : 1;  // 前の日の翌日なら連続を伸ばし、そうでなければ1から数え直す
+    longest = Math.max(longest, run);
+    prev = x;
+  }
+  return { current, longest };
+}
+
+// カレンダーの表示に使うロシア語
+const RU_MON_SHORT = ["янв", "фев", "мар", "апр", "май", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"];   // 月の見出し
+const RU_MON_GEN = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"];   // 「18 декабря」の形（生格）
+const RU_MON_PREP = ["январе", "феврале", "марте", "апреле", "мае", "июне", "июле", "августе", "сентябре", "октябре", "ноябре", "декабре"];   // 「в декабре」の形（前置格）
+// 数に合わせて語の形を選ぶ：1 день / 2 дня / 5 дней（11〜14 は дней、21 は день）
+function ruPlural(n, [one, few, many]) {
+  const a = n % 10, b = n % 100;
+  if (a === 1 && b !== 11) return one;
+  if (a >= 2 && a <= 4 && (b < 12 || b > 14)) return few;
+  return many;
+}
+const ruDays = (n) => `${n} ${ruPlural(n, ["день", "дня", "дней"])}`;
+
+function levelOf(n) {                                       // 学習量 → 色の濃さ（0〜4）
+  let lv = 0;
+  CAL_LEVELS.forEach((t, i) => { if (n >= t) lv = i + 1; });
+  return lv;
+}
+
+function renderCalendar() {
+  const root = el("div", { class: "wrap", lang: "ru" });     // 記録の画面はロシア語で表示する
+  const today = todayJST();
+  const st = streaks();
+  const month = today.slice(0, 7);                          // "2026-12"
+  let days = 0, mq = 0, mc = 0;
+  for (const [d, v] of Object.entries(state.log)) {
+    if (amountOf(v) > 0) days++;
+    if (d.startsWith(month)) { mq += v.q || 0; mc += v.c || 0; }   // 今月の正答率（記録開始後の解答だけ）
+  }
+  const stat = (big, label) => el("div", { class: "cal-stat" }, el("b", null, big), el("span", null, label));
+
+  root.append(el("section", { lang: "ja" },                 // 数字の欄はシンプルに日本語で表示する
+    el("div", { class: "sec-head" }, el("h3", null, "学習の記録")),
+    el("div", { class: "cal-stats" },
+      stat(`${st.current}日`, "連続"),
+      stat(`${st.longest}日`, "最長連続"),
+      stat(`${days}日`, "学習日数"),
+      stat(mq ? `${Math.round(mc / mq * 100)}%` : "—", "今月の正答率"))
+  ));
+
+  // カレンダーの左上の日：今週の月曜から (CAL_WEEKS - 1) 週さかのぼった月曜
+  const first = shiftDate(today, -((weekdayOf(today) + 6) % 7) - 7 * (CAL_WEEKS - 1));
+  const grid = el("div", { class: "cal" });
+  grid.append(el("span", { class: "cal-m" }),               // 左端の列：曜日の見出し
+    ...["пн", "", "ср", "", "пт", "", "вс"].map((t) => el("span", { class: "cal-w" }, t)));
+  let lastMonth = "";
+  for (let w = 0; w < CAL_WEEKS; w++) {
+    const weekStart = shiftDate(first, w * 7);
+    const m = weekStart.slice(5, 7);
+    const short = w === 0 && shiftDate(weekStart, 7).slice(5, 7) !== m;   // 左端の月が1週だけなら、次の月の見出しと重なるので書かない
+    grid.append(el("span", { class: "cal-m" }, m !== lastMonth && !short ? RU_MON_SHORT[Number(m) - 1] : ""));   // 月が変わった列にだけ月を書く
+    lastMonth = m;
+    for (let i = 0; i < 7; i++) {
+      const d = shiftDate(weekStart, i);
+      if (d > today) { grid.append(el("span", { class: "cal-d future" })); continue; }   // 未来の日は場所だけ取る
+      const n = amountOf(state.log[d]);
+      const cls = `cal-d l${levelOf(n)}` + (d === today ? " today" : "") + (d === state.calSel ? " sel" : "");
+      grid.append(el("button", { type: "button", class: cls, "aria-label": `${d} — ${n}`,
+        onclick: () => { state.calSel = state.calSel === d ? null : d; render(); } }));   // もう一度押すと選択を外す
+    }
+  }
+
+  // 選んだ日（選んでいなければ今日）の内訳
+  const sel = state.calSel || today;
+  const v = state.log[sel] || {};
+  const bits = [];
+  if (v.q) bits.push(`ответов: ${v.q} (верных: ${v.c || 0})`);
+  if (v.e) bits.push(`ответов: ${v.e} (до начала учёта)`);
+  if (v.r) bits.push(`повторений слов: ${v.r}`);
+  const label = `${Number(sel.slice(8, 10))} ${RU_MON_GEN[Number(sel.slice(5, 7)) - 1]}${sel === today ? " (сегодня)" : ""}`;   // 「18 декабря (сегодня)」
+
+  root.append(el("section", null,
+    el("div", { class: "sec-head" }, el("h3", null, "Календарь")),
+    el("div", { class: "cal-scroll" }, grid),
+    el("div", { class: "cal-legend" }, "меньше", [0, 1, 2, 3, 4].map((lv) => el("span", { class: `cal-d l${lv}` })), "больше"),
+    el("p", { class: "cal-detail" }, `${label} — `, bits.length ? bits.join(" · ") : "занятий не было"),
+    el("p", { class: "cal-note" }, "Нажмите на клетку, чтобы увидеть данные за день. Ответы до начала учёта засчитаны по дате урока.")
+  ));
+  return root;
+}
+
 // ===== 単語帳 =====
 // 語を単語帳に入れる。既にある語なら「また分からなかった」として、復習を最初からやり直す
 function addWord(item, src) {
@@ -580,18 +740,18 @@ function addWord(item, src) {
 // 未登録なら「＋ 単語帳に登録」、登録済みなら「✓ 登録済み」と「削除」を出す
 function addButton(item, src = "tap") {
   const key = normRu(item.word || item.phrase || "");      // 単語帳のキー（addWord と同じ作り方）
-  const box = el("span", { class: "g-addbox" });
+  const box = el("span", { class: "g-addbox", lang: "ru" });
   const draw = () => {                                      // 登録・削除のたびに、このボタンだけを描き直す
     if (!state.words[key]) {
       box.replaceChildren(el("button", { type: "button", class: "g-add",
-        onclick: () => { addWord(item, src); draw(); } }, "＋ 単語帳に登録"));
+        onclick: () => { addWord(item, src); draw(); } }, "＋ В словарь"));
       return;
     }
     const del = el("button", { type: "button", class: "g-del", onclick: () => {
       delete state.words[key];                              // 押したらすぐ単語帳から消す（復習の記録も消える）
       persist(); updateBookBtn(); draw();                   // 消したあとは「＋ 単語帳に登録」に戻るので、登録し直せる
-    } }, "削除");
-    box.replaceChildren(el("span", { class: "g-in" }, "✓ 単語帳に登録済み"), del);
+    } }, "Удалить");
+    box.replaceChildren(el("span", { class: "g-in" }, "✓ В словаре"), del);
   };
   draw();
   return box;
@@ -603,12 +763,16 @@ function dueKeys() {
   return Object.keys(state.words).filter((k) => state.words[k].box < REVIEW_DAYS.length && state.words[k].due <= today);
 }
 
-// 画面上部の「単語帳」ボタンの表示を、今の状態に合わせる
+// 画面上部の「記録」「単語帳」ボタンの表示を、今の状態に合わせる
 function updateBookBtn() {
+  const cal = document.getElementById("calBtn");
+  const streak = streaks().current;
+  cal.textContent = state.view === "cal" ? "← К урокам" : streak ? `Серия: ${ruDays(streak)}` : "Прогресс";   // 続いている間は連続日数を出す
+
   const btn = document.getElementById("bookBtn");
   const n = dueKeys().length;
-  if (state.view === "book") { btn.textContent = "← 教材に戻る"; btn.classList.remove("has-due"); return; }
-  btn.textContent = n ? `単語帳・復習 ${n}` : `単語帳 ${Object.keys(state.words).length}`;
+  if (state.view === "book") { btn.textContent = "← К урокам"; btn.classList.remove("has-due"); return; }
+  btn.textContent = n ? `Повторить: ${n}` : `Словарь: ${Object.keys(state.words).length}`;   // 復習する語があれば、その数を出す
   btn.classList.toggle("has-due", n > 0);                  // 復習する語があるときはボタンを目立たせる
 }
 
@@ -617,18 +781,19 @@ function renderBook() {
   const keys = Object.keys(state.words);
   const due = dueKeys();
   const mastered = keys.filter((k) => state.words[k].box >= REVIEW_DAYS.length).length;
+  root.lang = "ru";                                         // 単語帳の画面はロシア語で表示する（日本語の意味は lang="ja" で）
 
   root.append(el("section", null,
-    el("div", { class: "sec-head" }, el("h3", null, "自分の単語帳", el("span", { lang: "ru" }, "Мой словарь"))),
+    el("div", { class: "sec-head" }, el("h3", null, "Мой словарь")),
     el("div", { class: "b-stats" },
-      el("span", null, "登録 ", el("b", null, keys.length), " 語"),
-      el("span", null, "今日の復習 ", el("b", null, due.length), " 語"),
-      el("span", null, "習得 ", el("b", null, mastered), " 語"))
+      el("span", null, "Слов: ", el("b", null, keys.length)),
+      el("span", null, "Повторить сегодня: ", el("b", null, due.length)),
+      el("span", null, "Выучено: ", el("b", null, mastered)))
   ));
 
   if (!keys.length) {
     root.append(el("p", { class: "b-empty" },
-      "まだ語がありません。要約の下線・波線の語や単語・熟語欄、穴埋めの結果にある「＋ 単語帳に登録」を押すと、ここに集まります。"));
+      "Словарь пока пуст. Добавляйте слова кнопкой «＋ В словарь»: она есть у подчёркнутых слов в пересказе, в списке слов и в итогах упражнения с пропусками."));
     return root;
   }
 
@@ -639,25 +804,25 @@ function renderBook() {
     .sort((a, b) => (b[1].date || "").localeCompare(a[1].date || "") || b[1].count - a[1].count);
   // 一覧は「語＋意味」の1行だけ。押した語だけ、文法・例文・削除ボタンを開く
   root.append(el("section", null,
-    el("div", { class: "sec-head" }, el("h3", null, "一覧", el("span", { lang: "ru" }, "Все слова"))),
+    el("div", { class: "sec-head" }, el("h3", null, "Все слова")),
     el("ul", { class: "b-list" }, list.map(([k, w]) => {
       const open = state.bookOpen === k;                    // 今開いている語か
-      const status = w.box >= REVIEW_DAYS.length ? "✓" : w.due <= todayJST() ? "今日" : "";   // 右端の小さな印
+      const status = w.box >= REVIEW_DAYS.length ? "✓" : w.due <= todayJST() ? "сегодня" : "";   // 右端の小さな印
       return el("li", { class: open ? "open" : null },
         el("button", { type: "button", class: "b-line", "aria-expanded": String(open),
           onclick: () => { state.bookOpen = open ? null : k; render(); } },   // もう一度押すと閉じる
           el("span", { class: "b-ru", lang: "ru" }, w.text),
-          el("span", { class: "b-ja" }, w.meaning),
+          el("span", { class: "b-ja", lang: "ja" }, w.meaning),
           status ? el("span", { class: "b-status" + (status === "✓" ? " done" : "") }, status) : null),
         open ? el("div", { class: "b-detail" },
-          w.grammar ? el("div", { class: "w-gram" }, w.grammar) : null,
+          w.grammar ? el("div", { class: "w-gram", lang: "ja" }, w.grammar) : null,
           w.example ? el("div", { class: "w-ex", lang: "ru" }, w.example) : null,
           el("div", { class: "b-meta" },
             el("span", null, SOURCE_LABEL[w.src] || ""),
-            w.count > 1 ? el("span", null, `つまずき ${w.count} 回`) : null,
-            el("span", null, w.box >= REVIEW_DAYS.length ? "✓ 習得"
-              : w.due <= todayJST() ? "今日復習" : `次の復習 ${w.due.slice(5).replace("-", "/")}`),
-            el("button", { type: "button", class: "ghost del", onclick: () => { delete state.words[k]; state.bookOpen = null; persist(); render(); } }, "削除"))
+            w.count > 1 ? el("span", null, `трудное слово ×${w.count}`) : null,
+            el("span", null, w.box >= REVIEW_DAYS.length ? "✓ выучено"
+              : w.due <= todayJST() ? "повторить сегодня" : `следующее повторение: ${w.due.slice(8, 10)}.${w.due.slice(5, 7)}`),
+            el("button", { type: "button", class: "ghost del", onclick: () => { delete state.words[k]; state.bookOpen = null; persist(); render(); } }, "Удалить"))
         ) : null);
     }))
   ));
@@ -666,45 +831,47 @@ function renderBook() {
 
 // 復習カード：語だけを見て意味を思い出し、「覚えた／まだ」で次の復習日を決める
 function renderReview(due) {
-  const sec = el("section", null, el("div", { class: "sec-head" }, el("h3", null, "復習", el("span", { lang: "ru" }, "Повторение"))));
+  const sec = el("section", null, el("div", { class: "sec-head" }, el("h3", null, "Повторение")));
   const r = state.review;
 
   if (!r) {                                                 // まだ復習を始めていない
     sec.append(due.length
       ? el("div", { class: "b-actions" }, el("button", { type: "button", class: "start",
-          onclick: () => { state.review = { queue: [...due], open: false, done: 0 }; render(); } }, `復習を始める（${due.length} 語）`))
-      : el("p", { class: "b-empty" }, "今日復習する語はありません。"));
+          onclick: () => { state.review = { queue: [...due], open: false, done: 0 }; render(); } }, `Начать повторение (${due.length} ${ruPlural(due.length, ["слово", "слова", "слов"])})`))
+      : el("p", { class: "b-empty" }, "На сегодня повторять нечего."));
     return sec;
   }
   if (!r.queue.length) {                                    // 全部終わった
-    sec.append(el("p", { class: "b-done" }, `今日の復習は完了です（${r.done} 語）`),
-      el("div", { class: "b-actions" }, el("button", { type: "button", onclick: () => { state.review = null; render(); } }, "閉じる")));
+    sec.append(el("p", { class: "b-done" }, `Повторение на сегодня завершено (${r.done} ${ruPlural(r.done, ["слово", "слова", "слов"])})`),
+      el("div", { class: "b-actions" }, el("button", { type: "button", onclick: () => { state.review = null; render(); } }, "Закрыть")));
     return sec;
   }
 
   const k = r.queue[0], w = state.words[k];
   if (!w) { r.queue.shift(); return renderReview(due); }   // 復習中に削除された語は飛ばす
   const card = el("div", { class: "q" },
-    el("span", { class: "q-num" }, `残り ${r.queue.length} 語`),
+    el("span", { class: "q-num" }, `Осталось: ${r.queue.length}`),
     el("p", { class: "b-word", lang: "ru" }, w.text));
   if (!r.open) {
     card.append(el("div", { class: "b-actions" },
-      el("button", { type: "button", onclick: () => { r.open = true; render(); } }, "意味を見る")));
+      el("button", { type: "button", onclick: () => { r.open = true; render(); } }, "Показать значение")));
   } else {
     card.append(el("div", { class: "b-back" },
-      el("span", { class: "w-mean" }, w.meaning),
-      w.grammar ? el("span", { class: "w-gram" }, w.grammar) : null,
+      el("span", { class: "w-mean", lang: "ja" }, w.meaning),
+      w.grammar ? el("span", { class: "w-gram", lang: "ja" }, w.grammar) : null,
       w.example ? el("span", { class: "w-ex", lang: "ru" }, w.example) : null));
     card.append(el("div", { class: "b-actions" },
       el("button", { type: "button", class: "no", onclick: () => {
         w.box = 0; w.due = todayJST();                      // まだ：最初からやり直し、今日の最後にもう一度出す
+        logActivity("r");                                   // 学習の記録：復習1回
         r.queue.push(r.queue.shift()); r.open = false; persist(); render();
-      } }, "まだ"),
+      } }, "Ещё не помню"),
       el("button", { type: "button", class: "yes", onclick: () => {
         w.box += 1;                                         // 覚えた：次の復習日を先に延ばす
         w.due = w.box >= REVIEW_DAYS.length ? "" : shiftDate(todayJST(), REVIEW_DAYS[w.box - 1]);
+        logActivity("r");                                   // 学習の記録：復習1回
         r.queue.shift(); r.done += 1; r.open = false; persist(); render();
-      } }, "覚えた")));
+      } }, "Помню")));
   }
   sec.append(card);
   return sec;
@@ -715,9 +882,9 @@ function render() {
   updateBookBtn();
   const tabs = document.getElementById("tabs");
   tabs.replaceChildren();
-  if (state.view === "book") {                              // 単語帳の画面
+  if (state.view === "book" || state.view === "cal") {      // 単語帳・記録の画面（タブは使わない）
     tabs.hidden = true;
-    document.getElementById("view").replaceChildren(renderBook());
+    document.getElementById("view").replaceChildren(state.view === "book" ? renderBook() : renderCalendar());
     return;
   }
   tabs.hidden = state.lessons.length < 2;
@@ -815,7 +982,7 @@ function renderLesson(l) {
 
   root.append(el("div", { class: "foot" }, el("button", { class: "ghost", onclick: () => {
     for (const k of Object.keys(state.answers)) if (k.startsWith(key + "|")) delete state.answers[k];
-    persist(); render();
+    persist(); render();                                    // 学習の記録（カレンダー）は消さない
   } }, "この教材の解答をリセット")));
   return root;
 }
@@ -836,7 +1003,11 @@ function renderQuestion(q, i, sec, akey) {
       else if (n === chosen) cls += " wrong";
       if (c && !c.ok && c.valid.includes(n) && n !== q.answer) cls += " also";
     }
-    return el("button", { class: cls, lang: "ru", disabled: done, onclick: () => { state.answers[akey] = n; persist(); render(); } }, o === "" ? "（なし）" : o);
+    return el("button", { class: cls, lang: "ru", disabled: done, onclick: () => {
+      state.answers[akey] = n;
+      logActivity("q", n === q.answer);                     // 学習の記録：1問解いた（正解かどうかも）
+      persist(); render();
+    } }, o === "" ? "（なし）" : o);
   })));
 
   if (done) {
@@ -866,26 +1037,28 @@ document.getElementById("prev").addEventListener("click", () => show(shiftDate(s
 document.getElementById("next").addEventListener("click", () => show(shiftDate(state.date, 1)));
 document.getElementById("date").addEventListener("change", (e) => { if (e.target.value) show(e.target.value); });
 
-// ===== 単語帳と教材の切り替え =====
-document.getElementById("bookBtn").addEventListener("click", () => {
-  state.view = state.view === "book" ? "lesson" : "book";
-  state.review = null;
+// ===== 画面の切り替え（教材・単語帳・記録） =====
+function switchView(name) {
+  state.view = state.view === name ? "lesson" : name;       // 同じボタンをもう一度押すと教材に戻る
+  state.review = null; state.calSel = null;
   if (state.view === "lesson" && !state.lessons.length) { show(state.date); return; }   // 教材がまだ読めていなければ読み直す
   render();
   window.scrollTo({ top: 0 });
-});
+}
+document.getElementById("bookBtn").addEventListener("click", () => switchView("book"));
+document.getElementById("calBtn").addEventListener("click", () => switchView("cal"));
 
 // ===== 記録の書き出し（バックアップ） =====
 function exportData() {
-  const payload = { app: "rnews", version: 2,               // version 2：単語帳を追加
+  const payload = { app: "rnews", version: 3,               // version 3：学習の記録（カレンダー）を追加
     exported_at: new Date().toISOString(),
-    answers: state.answers, hideMeaning: state.hideMeaning, words: state.words };
+    answers: state.answers, hideMeaning: state.hideMeaning, words: state.words, log: state.log };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });  // 記録をファイルの形にする
   const url = URL.createObjectURL(blob);                     // そのファイルを指す一時的なURLを作る
   const a = el("a", { href: url, download: `rnews-backup-${todayJST()}.json` });  // ダウンロード用のリンク
   document.body.append(a); a.click(); a.remove();            // 見えないリンクを押して、すぐ片付ける
   setTimeout(() => URL.revokeObjectURL(url), 1000);          // 一時URLを解放する
-  showMsg(`記録を書き出しました（解答 ${Object.keys(state.answers).length} 件・単語帳 ${Object.keys(state.words).length} 語）`);
+  showMsg(`Копия сохранена: ответов — ${Object.keys(state.answers).length}, слов — ${Object.keys(state.words).length}, дней занятий — ${Object.keys(state.log).length}`);
 }
 
 // ===== 記録の読み込み（今の記録に合流させる） =====
@@ -893,7 +1066,7 @@ async function importData(file) {
   try {
     const data = JSON.parse(await file.text());              // ファイルを文字として読み、JSONに戻す
     if (data.app !== "rnews" || !data.answers || typeof data.answers !== "object") {
-      throw new Error("このアプリの記録ファイルではありません");
+      throw new Error("это не файл копии этого приложения");
     }
     let added = 0;
     for (const [k, v] of Object.entries(data.answers)) {
@@ -908,13 +1081,23 @@ async function importData(file) {
         state.words[k] = w; addedWords++;
       }
     }
+    // 学習の記録：version 2 以前のファイルにはないので、解答から作る。同じ日があれば、項目ごとに多い方を残す
+    const incoming = data.log && typeof data.log === "object" ? data.log : logFromAnswers(data.answers);
+    let addedDays = 0;
+    for (const [d, v] of Object.entries(incoming)) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(d) || !v || typeof v !== "object") continue;   // 形が違う日は飛ばす
+      if (!state.log[d]) { state.log[d] = {}; addedDays++; }
+      for (const f of ["q", "c", "r", "e"]) {
+        if (Number.isInteger(v[f])) state.log[d][f] = Math.max(state.log[d][f] || 0, v[f]);
+      }
+    }
     if (typeof data.hideMeaning === "boolean") state.hideMeaning = data.hideMeaning;
     persist();
-    if (state.lessons.length || state.view === "book") render();   // 表示中の画面を描き直す
+    if (state.lessons.length || state.view !== "lesson") render();   // 表示中の画面を描き直す
     else updateBookBtn();
-    showMsg(`記録を読み込みました（解答 ${added} 件・単語 ${addedWords} 語を追加）`);
+    showMsg(`Копия загружена. Добавлено: ответов — ${added}, слов — ${addedWords}, дней занятий — ${addedDays}`);
   } catch (e) {
-    showMsg(`読み込めませんでした：${e.message}`, "err");
+    showMsg(`Не удалось загрузить копию: ${e.message}`, "err");
   }
 }
 
@@ -925,10 +1108,10 @@ async function protectStorage() {
     if (!(navigator.storage && navigator.storage.persist)) throw new Error();  // 対応していないブラウザ
     const ok = (await navigator.storage.persisted()) || (await navigator.storage.persist());
     note.textContent = ok
-      ? "✓ このブラウザでは、記録が自動で消されにくい設定になっています（手動でデータを消した場合は消えます）"
-      : "このブラウザでは保護を設定できませんでした。定期的に書き出してください";
+      ? "✓ Браузер не будет удалять данные автоматически (ручная очистка данных сайта их всё же удалит)"
+      : "Браузер не разрешил защитить данные. Регулярно сохраняйте копию";
   } catch (e) {
-    note.textContent = "このブラウザでは保護を設定できません。定期的に書き出してください";
+    note.textContent = "Этот браузер не умеет защищать данные. Регулярно сохраняйте копию";
   }
 }
 
@@ -937,7 +1120,7 @@ document.getElementById("import").addEventListener("click", () => document.getEl
 document.getElementById("importFile").addEventListener("change", (e) => {
   const file = e.target.files[0];
   if (file) importData(file);
-  e.target.value = "";                                       // 同じファイルをもう一度選べるように空にする
+  e.target.value = "";                                     // 同じファイルをもう一度選べるように空にする
 });
 
 restore();
