@@ -1,0 +1,314 @@
+[
+  {
+    "source": "BBC",
+    "title": "Конгресс преодолел вето Трампа на законопроект о публикации архивов Эпштейна. Трамп сказал, что ему нечего скрывать",
+    "link": "https://www.bbc.com/russian/articles/cwdr115ngzdlo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の議会がトランプ大統領のエプスタイン関連文書公開法案への拒否権を覆した政治的事件の事実報道であり、ロシアとの関わりはない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Из США уезжает больше людей, чем приезжает. Рост населения — на историческом минимуме",
+    "link": "https://www.bbc.com/russian/articles/cmkgddz1yyxko?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "society",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の人口動態に関する事実報道だが、ホワイトハウス代表の評価的な主張が含まれており、ロシアとの関係性がない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Как возродить Британию за 10 лет. У Энди Бернема есть план",
+    "link": "https://www.bbc.com/russian/articles/crp3eez7jkyko?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "イギリスの政治計画に関する報道であり、支持者と反対者の見解を紹介しながらも「最も人気のある首相」「光の未来の構築」といった評価的表現が含まれている。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Война в Украине: ЕС принял 22-й пакет санкций против России и договорился с Украиной об оборонном сотрудничестве",
+    "link": "https://www.bbc.co.uk/russian/live/c95y1j7k8e6nt?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナへの攻撃と被害報告が中心で、EUの制裁決定も記事タイトルに含まれており、事実中心の報道であるが一部はロシア側の行動を記述している。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Украина начинает применять рои дронов: что это такое и почему это может стать революцией",
+    "link": "https://www.bbc.com/russian/articles/ckdd18pqmq8zo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "ウクライナの新型ドローン群技術の軍事応用が主要な話題であり、「革命」などの評価的表現が含まれるが、戦術的な説明が詳しく教材価値が高く、ロシアとの紛争が前提となっている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Власти Сицилии хотят ежемесячно платить 500 евро молодым людям, которые останутся жить на острове",
+    "link": "https://www.bbc.com/russian/articles/crx2004j2400o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "シチリアの若年層定住支援政策についての事実報道であり、ロシアとは関係がない社会政策のニュース。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Журналистка сообщила, что в Латвию не впустили режиссера Адольфа Шапиро",
+    "link": "https://meduza.io/news/2026/12/18/zhurnalistka-soobschila-chto-v-latviyu-ne-vpustili-rezhissera-adolfa-shapiro",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ラトビアの入国管理による演出家の入国拒否事件で、ロシアの立場を示す質問（ウクライナ情勢の呼び方）が中心となっており、一方の視点から報告されている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Они не смогут купить квартиру и взять ипотеку. Вряд ли у них будет даже машина». Глава ВЦИОМ — о молодых россиянах",
+    "link": "https://meduza.io/news/2026/12/17/oni-ne-smogut-kupit-kvartiru-i-vzyat-ipoteku-vryad-li-u-nih-budet-dazhe-mashina-glava-vtsiom-o-molodyh-rossiyanah",
+    "meta": {
+      "category": "society",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシアの若年層の経済状況について、公的世論調査機関の責任者の悲観的な見方を中心に報道しており、事実報道の要素がありながらも、センセーショナルな見出しと問題提示的な論調が目立つ。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Конгресс США преодолел вето Трампа на законопроект о публикации новых материалов по делу Эпштейна",
+    "link": "https://meduza.io/news/2026/12/17/kongress-ssha-preodolel-veto-tramp-na-zakonoproekt-o-publikatsii-novyh-materialov-po-delu-epshteyna",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国議会がトランプ大統領の拒否権を覆してエプスタイン事件関連文書公開法を可決した事実を報道した記事で、ロシアとの関わりはなく、米国内政の標準的なニュース報道である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Бывшего депутата Госдумы от «Единой России» Александра Мажугу арестовали по делу о хищении 100 миллионов рублей у Минобороны",
+    "link": "https://meduza.io/news/2026/12/17/byvshego-deputata-gosdumy-ot-edinoy-rossii-aleksandra-mazhugu-arestovali-po-delu-o-hischenii-100-millionov-rubley-u-minoborony",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内での横領事件に関する事実報道であり、基本的に中立的だが、被告人の肩書きの羅列に若干の強調がある"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Белоусов заявил, что НАТО хочет нанести России «стратегическое поражение» на «рубеже 2030-х годов»",
+    "link": "https://meduza.io/news/2026/12/17/belousov-zayavil-chto-nato-hochet-nanesti-rossii-strategicheskoe-porazhenie-na-rubezhe-2030-h-godov",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国防相の警告的な発言を中心に報道しており、NATOの意図に関する一方的な主張が強調されている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Патриарх Кирилл — на фоне дискуссии о Дзержинском — высказался о «палачах» и «безумных правителях». Но никаких имен не назвал. Краткий пересказ",
+    "link": "https://meduza.io/feature/2026/12/17/patriarh-kirill-na-fone-diskussii-o-dzerzhinskom-vyskazalsya-o-palachah-i-bezumnyh-pravitelyah-no-nikakih-imen-ne-nazval",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア正教会の指導者が革命期の歴史認識について評価的・感情的な表現（«палачи»、«безумные правители»、«безбожники»）を用いて一方的に主張しており、中立性が低い"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Польский суд объявил в розыск мужчину, родившегося в 1865 году",
+    "link": "https://www.rbc.ru/rbcfreenews/6aab0a911dd4401cf16144f5",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ポーランドの地方裁判所による行方不明者捜索公告という法手続きの事務報道であり、ロシアとほぼ関係がなく、事実の簡潔な報道に特化している。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Reuters узнал об угрозе кибератаки на Госдеп США",
+    "link": "https://www.rbc.ru/rbcfreenews/6b17c1ed4ed56f3fa9ce0f03",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国国務省のサイバーセキュリティインシデントに関する事実報道であり、ロシアとの直接的な関連性がなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В США заявили о планах визита двухпартийной делегации конгресса в Москву",
+    "link": "https://www.rbc.ru/rbcfreenews/6975dacf9a7947467d125543",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "米国議員によるモスクワ訪問計画についての事実報道であり、ロシアと米国の外交接触に関わる政治ニュースだが、詳細な背景情報が限定的である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Бразилия пригласила делегацию из России на инаугурацию Лулы да Силвы",
+    "link": "https://www.rbc.ru/rbcfreenews/6adf288722706a3c52516855",
+    "meta": {
+      "category": "politics",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 3,
+      "reason": "ブラジルの大統領就任式へのロシア代表団の招待という外交的事実の報道であり、評価的表現がなく事務的だが、記事の情報量は限定的である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Сицилия одобрила выплаты по €500 в месяц молодежи за отказ от переезда",
+    "link": "https://www.rbc.ru/rbcfreenews/6b2391939dab97d3f464efb7",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "イタリア・シチリアの地域政策に関する事実報道であり、ロシアとの関わりがなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Верховный суд отказал в пересмотре приговора Елене Блиновской",
+    "link": "https://www.rbc.ru/society/29/07/2026/6a69d0909a794701d2f9807f",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア最高裁がブロガーの脱税・マネーロンダリング事件の再審請求を却下した司法判断について、事実中心に報道した短めの速報記事"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Суд в США приговорил россиянина к восьми годам тюрьмы по делу о кибератаках",
+    "link": "https://www.interfax.ru/world/1136383",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 3,
+      "reason": "米国の司法判断を報道する事実中心の短編記事で、ロシア人の犯罪者が関わるが国家としてのロシアとの直接的な関連性は低い"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Аракчи сообщил о требованиях Ирана для урегулирования конфликта с США",
+    "link": "https://www.interfax.ru/world/1136382",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イランの米国との紛争解決条件についての外交的発言を報道した記事で、事実中心だが、イランの要求を列挙する形式であり、ロシアとの直接的な関わりはない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "На Камчатке объявили предупреждение о лавинной опасности",
+    "link": "https://www.interfax.ru/world/1136381",
+    "meta": {
+      "category": "incident",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "カムチャツカ地域における雪崩警報の発令についての事実報道であり、感情的表現がなく、ロシア国内の自然災害に関する標準的なニュースである。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Землетрясение магнитудой 4,3 зарегистрировано у Северных Курил",
+    "link": "https://www.interfax.ru/russia/1136380",
+    "meta": {
+      "category": "incident",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシア領北クリル諸島での地震に関する事実報道であり、客観的かつ中立的な表現で、被害がないことも明記されている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Пострадавшие по делу Эпштейна подали иски к Минюсту США после преодоления вето Трампа",
+    "link": "https://www.interfax.ru/world/1136379",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国司法省とエプスタイン事件の文書公開をめぐる米国内の法的手続きが主題であり、ロシアとの関わりがなく、速報的な事実報道が中心である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Трамп считает преждевременным обсуждать кандидата в президенты США от республиканцев",
+    "link": "https://www.interfax.ru/world/1136378",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国大統領選の共和党候補者選出についてのトランプの発言を報道した記事で、ロシアとの関わりがなく、速報的な事務的内容である。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Переменное постоянство // Центр «Зотов» представил экспозицию, посвященную конструктивизму",
+    "link": "https://www.kommersant.ru/doc/9187715",
+    "meta": {
+      "category": "culture",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの構成主義美術の展覧会を紹介する記事で、評価的表現「不必要ながらも必要な仕事をしている」が含まれるため中立性は中程度である。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Человек, который вернул Петергоф // К 90-летию Вадима Знаменова",
+    "link": "https://www.kommersant.ru/doc/9186606",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ペテルゴフ宮殿博物館の元館長ワディム・ズナメーノフの90周年を記念する人物伝記で、ロシア文化遺産の保護と復興に貢献した人物の経歴と功績を事実中心に紹介している。"
+    }
+  }
+]

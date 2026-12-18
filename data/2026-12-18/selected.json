@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Kommersant_Culture",
+    "title": "Человек, который вернул Петергоф // К 90-летию Вадима Знаменова",
+    "link": "https://www.kommersant.ru/doc/9186606",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ペテルゴフ宮殿博物館の元館長ワディム・ズナメーノフの90周年を記念する人物伝記で、ロシア文化遺産の保護と復興に貢献した人物の経歴と功績を事実中心に紹介している。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "На Камчатке объявили предупреждение о лавинной опасности",
+    "link": "https://www.interfax.ru/world/1136381",
+    "meta": {
+      "category": "incident",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "カムチャツカ地域における雪崩警報の発令についての事実報道であり、感情的表現がなく、ロシア国内の自然災害に関する標準的なニュースである。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В США заявили о планах визита двухпартийной делегации конгресса в Москву",
+    "link": "https://www.rbc.ru/rbcfreenews/6975dacf9a7947467d125543",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "米国議員によるモスクワ訪問計画についての事実報道であり、ロシアと米国の外交接触に関わる政治ニュースだが、詳細な背景情報が限定的である"
+    }
+  }
+]
