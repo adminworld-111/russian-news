@@ -2,6 +2,7 @@
 # ロシア語ニュース学習アプリ　GitHub Actions版
 # 作成：2026-11-01（Colab版 2026-10-31 時点のコードをもとに移植）
 # 更新：2026-11-27　文法問題に分野タグ（topic）を追加
+# 更新：2026-12-18    　前日（モスクワ時間）の記事から散らして選ぶ
 #
 # 実行環境：GitHub Actions（毎朝自動で実行）
 # 実行方法：python main.py
@@ -23,7 +24,7 @@
 # =====================================================================
 
 import glob, json, os, re, sys
-from datetime import datetime
+from datetime import datetime, timedelta, timezone   # timedelta（日数の差）と timezone（UTC）を追加 (18.12.2026)
 from zoneinfo import ZoneInfo
 
 import anthropic, feedparser, requests
@@ -89,7 +90,7 @@ GRAMMAR_TOPICS = {
 # 保存先
 DATA_DIR = "data"            # リポジトリの中の data フォルダ（Colab版はGoogleドライブ）
 TIMEZONE = "Asia/Tokyo"      # 日付を決めるタイムゾーン（GitHubのサーバーはUTCなので必ず指定する）
-
+NEWS_TZ = "Europe/Moscow"    # 記事の発行日を判定するタイムゾーン（読む日の前日のモスクワ時間の記事を使う）(18.12.2026)
 
 # %% 2 AI呼び出し層 =======================================================
 
@@ -153,6 +154,28 @@ def get_feed(name, url):
         print(f"⚠ RSS取得失敗（ステータス{res.status_code}）：{name}")
         return []
     return feedparser.parse(res.content).entries     # 文字コードはfeedparserが自動で判断する
+
+def news_date(): # added 18.12.2026
+    """記事を選ぶ日（モスクワ時間）＝ 読む日（日本時間の今日）の前日"""
+    read_day = datetime.strptime(today_str(), "%Y-%m-%d")       # 教材の日付（文字列）を日付に戻す
+    return (read_day - timedelta(days=1)).strftime("%Y-%m-%d")  # 1日前を「2026-12-15」の形にする
+
+def published_msk(entry): # added 18.12.2026
+    """記事の発行日時をモスクワ時間で返す。日時がなければ None"""
+    if not entry.get("published_parsed"):
+        return None
+    # feedparserはUTCにそろえた日時を返すので、UTCとして作ってからモスクワ時間に直す
+    return datetime(*entry.published_parsed[:6], tzinfo=timezone.utc).astimezone(ZoneInfo(NEWS_TZ))
+
+def pick_entries(entries, target): # added 18.12.2026
+    """target の日に出た記事だけを残し、1日の中で間隔をあけて PER_FEED 本選ぶ"""
+    dated = [(published_msk(e), e) for e in entries]                            # （日時, 記事）の組にする
+    dated = [(t, e) for t, e in dated if t and t.strftime("%Y-%m-%d") == target]  # 対象の日だけ残す
+    dated.sort(key=lambda x: x[0])                                              # 古い順に並べる
+    if len(dated) <= PER_FEED:                                                  # 少なければ全部使う
+        return [e for t, e in dated]
+    step = len(dated) / PER_FEED                                                # 何本おきに取るか
+    return [dated[int(i * step)][1] for i in range(PER_FEED)]                   # 等間隔に取る
 
 def clean_html(html):
     """HTMLタグや&laquo;などを取り除いてプレーンテキストにする"""
@@ -239,8 +262,10 @@ def collect_and_select():
     """記事を集めて判定し、教材にする記事を選ぶ。（全記事, 選んだ記事）を返す"""
     # --- 収集 ---
     articles = []
+    target = news_date() # 記事を選ぶ日（モスクワ時間）18.12.2026
+    print(f"対象日（モスクワ時間）：{target}") # Actionsのログで確認できるようにする 18.12.2026
     for name, url in FEEDS.items():
-        entries = get_feed(name, url)[:PER_FEED]
+        entries = pick_entries(get_feed(name, url), target)  # 新しい順の6本 → 前日から散らして6本
         count = 0
         for entry in entries:
             body = get_body(name, entry)
