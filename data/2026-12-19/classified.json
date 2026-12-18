@@ -1,0 +1,266 @@
+[
+  {
+    "source": "BBC",
+    "title": "Как возродить Британию за 10 лет. У Энди Бернема есть план",
+    "link": "https://www.bbc.com/russian/articles/crp3eez7jkyko?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "イギリス首相の政策計画に関する政治記事だが、支持者と反対者の両見解を並列して扱いつつ、首相の成功可能性に対して懐疑的なニュアンスが感じられ、ロシアとの直接的な関連性がない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Из США уезжает больше людей, чем приезжает. Рост населения — на историческом минимуме",
+    "link": "https://www.bbc.com/russian/articles/cmkgddz1yyxko?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "society",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国の人口動態に関する事実報道だが、ホワイトハウス代表の発言がトランプ政策の成果を主張する形で引用されており、やや一方的な色合いがある"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Анализ: Трамп получил жесткий отпор со стороны Конгресса — и это только начало",
+    "link": "https://www.bbc.com/russian/articles/cm93rr210v6qo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国の政治情勢分析で、トランプ大統領と議会の関係を述べており、ロシアとの関連性がなく、やや論評的な表現が見られる。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Роботы-санитары, интернет и цифровое управление. Минобороны РФ хочет реформировать армию по примеру украинской",
+    "link": "https://www.bbc.com/russian/articles/c8vg22gn450ko?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア国防省がウクライナ戦争から学んだ軍事改革について報じており、ロシア軍の現状と戦略変化が話題の中心で、専門家の評価も含まれている。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Федеральные земли Германии проголосовали за создание комиссии для изучения возможности запрета партии АдГ",
+    "link": "https://www.bbc.com/russian/articles/c5zjrjym09g2o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 2,
+      "reason": "ドイツの極右政党の禁止可能性を検討する委員会設置の投票という政治的事実を中心に報道しており、ロシアは党の政策方向の説明要素として言及されているにすぎない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Он разваливается». РПЦ забрала из Третьяковки древний Дмитровский крест, за который опасаются реставраторы",
+    "link": "https://www.bbc.com/russian/articles/cvde11eyr9p8o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 5,
+      "reason": "13世紀のロシア正教会の重要な美術品がモスクワの美術館から教会に移譲される状況について、専門家の懸念を引用しながら報道しているが、題名の«разваливается»など評価的な表現が含まれている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Журналистка сообщила, что в Латвию не впустили режиссера Адольфа Шапиро",
+    "link": "https://meduza.io/news/2026/12/18/zhurnalistka-soobschila-chto-v-latviyu-ne-vpustili-rezhissera-adolfa-shapiro",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 3,
+      "reason": "ラトビアの入国管理による演出家の扱いについての報道で、ラトビア当局の行動に対する批判的なトーンが見られ、ウクライナ情勢についての質問という政治的な背景を含む事案である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Адольфа Шапиро все-таки впустили в Латвию. Накануне его знакомые сообщили, что режиссера задержали на границе и аннулировали его ВНЖ",
+    "link": "https://meduza.io/news/2026/12/18/adolfa-shapiro-vse-taki-vpustili-v-latviyu-nakanune-ego-znakomye-soobschili-chto-rezhissera-zaderzhali-na-granitse-i-annulirovali-ego-vnzh",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ラトビアの入国管理に関する政治的な事例報道であり、ロシア系住民の権利問題に関わるが、事実報道に引用発言の評価的表現が混在している"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Элизабет Холмс — основательница Theranos и героиня фильма «Вы можете увидеть всё» — попросила отменить свой приговор. В ее деле нашли документы, считавшиеся утраченными",
+    "link": "https://meduza.io/news/2026/12/18/elizabet-holms-osnovatelnitsa-theranos-i-geroinya-filma-vy-mozhete-uvidet-vsyo-poprosila-otmenit-prigovor-o-moshennichestve-v-ee-dele-nashli-dokumenty-schitavshiesya-utrachennymi",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の詐欺事件に関する法的進展の報道であり、ロシアとの関係性がなく、弁護側の主張が一定程度強調されている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Суд в Москве отменил административный арест психолога Анны Кумец. Ее задержали после возвращения из Израиля и обвиняли в хулиганстве, которое она не совершала",
+    "link": "https://meduza.io/news/2026/12/18/sud-v-moskve-otmenil-administrativnyy-arest-psihologa-anny-kumets-ee-zaderzhali-posle-vozvrascheniya-iz-izrailya-i-obvinyali-v-huliganstve-kotoroe-ona-ne-sovershala",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "モスクワの心理士が不当な行政逮捕から解放された事件で、事実中心の報道だが見出しで「彼女が犯していない暴行」と価値判断が含まれている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Джастин Тимберлейк рассказал, что в трехлетнем возрасте подвергся сексуализированному насилию со стороны церковного пастора",
+    "link": "https://meduza.io/news/2026/12/18/dzhastin-timberleyk-rasskazal-chto-v-trehletnem-vozraste-podvergsya-seksualizirovannomu-nasiliyu-so-storony-tserkovnogo-pastora",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国の著名人による過去の被害告白に関するエンタメニュースで、ロシアとの関連性がなく、事実報道中心だが速報的で学習価値に乏しい"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Это подарок России к юбилею театра». Путин — о передаче Большому театру здания РГГУ на Никольской",
+    "link": "https://meduza.io/news/2026/12/18/eto-podarok-rossii-k-yubileyu-teatra-putin-o-peredache-bolshomu-teatru-zdaniya-rggu-na-nikolskoy",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア大統領がモスクワの主要劇場への施設提供という文化政策について発表した記事で、事実報道が中心だが、プーチンの発言を肯定的に報道する傾向がある。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Залужный подал в отставку с поста посла в Британии",
+    "link": "https://www.rbc.ru/politics/22/07/2026/6a6074a09a79473334c9769d",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "ウクライナの大使が辞職した事実を、複数の公式情報源の発言を引用して報道した中立的な記事であり、ロシアとの直接的な関連性はない。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Лев Лазарев в 17 лет выиграл чемпионат России по фигурному катанию",
+    "link": "https://www.rbc.ru/technology_and_media/18/12/2026/6b23cb6c777dd563cb2f5d85",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内のフィギュアスケート選手権大会の結果を事実ベースで報道した記事であり、感情的表現がなく、ロシア国内のスポーツが話題の中心である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Министр торговли США и дело о чипах Nvidia. Что рассказал Лютник в сенате",
+    "link": "https://www.rbc.ru/politics/03/12/2026/6b11679d12d6c695927edbe2",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国内の行政手続（上院での閣僚聴聞会）についての報道であり、ロシアとほぼ関係がなく、事実中心で評価的表現は控えめである。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Что поможет не заболеть гриппом. Видеоинструкция от эксперта Минздрава",
+    "link": "https://www.rbc.ru/rbcfreenews/6acb2e0b02731609e5cf5b92",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシア保健省の感染症専門家による流感予防対策の実用的な説明で、事実中心かつ評価的表現がほぼなく、ロシアの公式専門家による情報であるが、一般的な健康情報としての価値は標準的である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В Москве задержали экс-главу разработчика вакцин для животных",
+    "link": "https://www.rbc.ru/society/24/07/2026/6a630acb9a794762d97fc9b6",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の公務員汚職事件であり、事実中心の報道だが速報的性質が強く、背景や論点の深掘りが限定的"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Telegraph узнал о просьбе ЕС к Украине смягчить критику Трампа",
+    "link": "https://www.rbc.ru/rbcfreenews/6b22272094d765996ea29b02",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "ウクライナ大統領のトランプ批判に対するEU外交官の懸念という政治外交の記事で、外交官の発言を通じて一方的な見方が示されている一方、背景にある国際的な緊張関係について考察する価値がある。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Минимальная розничная цена на водку в РФ с января повысится до 439 руб. за 0,5 литра",
+    "link": "https://www.interfax.ru/business/1137608",
+    "meta": {
+      "category": "economy",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の酒類最低小売価格改定に関する事務的な事実報道であり、評価的表現がなく中立的だが、速報的で学習教材としての深さに欠ける"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "СБ ООН проголосовал за вывод миротворцев из Ливана",
+    "link": "https://www.interfax.ru/world/1137614",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "国連安全保障理事会のレバノン派遣部隊撤収決議を事実中心に報道した記事で、ロシアは投票国の一つとして関わるが主要な当事者ではない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "ДКП рискует сменить вектор монотонности. Заявление Банка России",
+    "link": "https://www.interfax.ru/business/1137612",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア中央銀行の金融政策決定に関する事実中心の報道であり、背景となるインフレリスクの文脈も含まれており、ロシア経済の重要な話題である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Воробьев подписал закон о принятии актов Мособлдумой в двух чтениях",
+    "link": "https://www.interfax.ru/russia/1137619",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワ州知事による地域法改正に関する事務的な報道で、ロシア国内政治の制度変更を事実中心に伝えており、感情的表現はほぼない。"
+    }
+  }
+]

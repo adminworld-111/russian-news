@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Interfax",
+    "title": "ДКП рискует сменить вектор монотонности. Заявление Банка России",
+    "link": "https://www.interfax.ru/business/1137612",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア中央銀行の金融政策決定に関する事実中心の報道であり、背景となるインフレリスクの文脈も含まれており、ロシア経済の重要な話題である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Лев Лазарев в 17 лет выиграл чемпионат России по фигурному катанию",
+    "link": "https://www.rbc.ru/technology_and_media/18/12/2026/6b23cb6c777dd563cb2f5d85",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内のフィギュアスケート選手権大会の結果を事実ベースで報道した記事であり、感情的表現がなく、ロシア国内のスポーツが話題の中心である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Суд в Москве отменил административный арест психолога Анны Кумец. Ее задержали после возвращения из Израиля и обвиняли в хулиганстве, которое она не совершала",
+    "link": "https://meduza.io/news/2026/12/18/sud-v-moskve-otmenil-administrativnyy-arest-psihologa-anny-kumets-ee-zaderzhali-posle-vozvrascheniya-iz-izrailya-i-obvinyali-v-huliganstve-kotoroe-ona-ne-sovershala",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "モスクワの心理士が不当な行政逮捕から解放された事件で、事実中心の報道だが見出しで「彼女が犯していない暴行」と価値判断が含まれている"
+    }
+  }
+]
