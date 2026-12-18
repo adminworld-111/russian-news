@@ -1,12 +1,19 @@
+# updated 18.12.2026
 name: daily-lessons
 
 on:
   schedule:
-    - cron: "00 21 * * *"    # 毎日21:00（UTC）＝ 日本時間の朝6:00
+    - cron: "47 18 * * *"    # 日本時間 3:47（モスクワ 21:47）本命
+    - cron: "47 20 * * *"    # 日本時間 5:47　予備1（本命が遅れた・飛ばされたとき用）
+    - cron: "47 3 * * *"     # 日本時間 12:47　予備2（6時に間に合わなくても、その日の分は作る）
   workflow_dispatch:          # 画面のボタンから手動でも実行できるようにする
 
 permissions:
   contents: write             # 作った教材をリポジトリに保存（コミット）するため
+
+concurrency:                  # 同じワークフローを同時に2つ動かさない
+  group: daily-lessons        # このグループ名の実行は1つずつ順番に動く
+  cancel-in-progress: false   # 動いている実行は止めず、後の実行を待たせる
 
 jobs:
   run:
