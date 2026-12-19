@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Meduza",
+    "title": "В России повысят минимальные цены на водку, коньяк и виски",
+    "link": "https://meduza.io/news/2026/12/19/v-rossii-povysyat-minimalnye-tseny-na-vodku-konyak-i-viski",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア政府が2027年から実施する酒類の最低小売価格引き上げについての事実報道で、政策内容と具体的な数字が客観的に記述されており、ロシア経済政策の中心的な話題である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Москве крупный пожар в ресторане на Патриарших прудах. Внутри находились более 100 человек, в том числе дети. Они выбрались через окна. Главное",
+    "link": "https://meduza.io/feature/2026/12/19/v-moskve-krupnyy-pozhar-v-restorane-na-patriarshih-prudah-v-zdanii-nahodilis-bolee-100-chelovek-v-tom-chisle-deti",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "モスクワの飲食店火災の事実報道であり、被害規模や消火状況を客観的に記述しているが、一部メディア引用で「建物が完全に焼けた」という評価的表現が含まれている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Anadolu раскрыло дорожную карту по отказу Турции от С-400",
+    "link": "https://www.rbc.ru/politics/12/12/2026/6b1d56e17a1dae7e1eaa4c0e",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "トルコのF-35プログラム復帰とS-400問題に関する政治的取り組みを段階的に説明した記事で、事実中心の報道であり、ロシアのS-400が政治的対立の背景にある"
+    }
+  }
+]

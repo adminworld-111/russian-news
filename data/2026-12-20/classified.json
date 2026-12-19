@@ -1,0 +1,302 @@
+[
+  {
+    "source": "BBC",
+    "title": "Приговор по делу об убийстве главы страховой компании UnitedHealthcare в США: Луиджи Манджоне получил 35 лет",
+    "link": "https://www.bbc.com/russian/articles/cmqj5jr20ye4o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国の刑事事件の判決報道であり、ロシアとの関わりがなく、事実報道中心だが速報的な内容"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Джастин Тимберлейк в документальном фильме о себе рассказал о насилии, пережитом в детстве",
+    "link": "https://www.bbc.com/russian/articles/cq1mdm5xpzm1o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国の有名ポップスター・ジャスティン・ティンバーレイクのドキュメンタリー番組での個人的な告白を事実ベースで報道しており、ロシアとの関係性がない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Папины дочки. В Центральной Азии на политическую авансцену выходит новое поколение — дочерей президентов",
+    "link": "https://www.bbc.com/russian/articles/c3rrggeqd98qo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 2,
+      "reason": "中央アジア諸国の政治指導者層の世代交代を扱う政治記事であり、ロシアは言及されるが主要な当事者ではなく、記事は事実報道だが見出しに「パパの娘たち」という若干軽い表現が含まれている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Американцу девять раз назначали дату казни, ему трижды давали последнюю трапезу. Теперь он вышел на свободу",
+    "link": "https://www.bbc.com/russian/articles/crlyeydpz11xo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の死刑囚釈放という司法事件についての事実報道で、ロシアとの関わりがなく、評価的表現は控えめである"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Кто такие «буба» и «кики» и почему они так интересуют лингвистов (и собак)",
+    "link": "https://www.bbc.com/russian/articles/ck4gn1yp69vzo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 5,
+      "value": 5,
+      "russia": 1,
+      "reason": "言語学と認知科学の国際的な研究トピックについて、事実中心で客観的に報道されており、ロシアとの直接的な関わりはない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Даже с новым законом о публикации архивов Эпштейна администрация Трампа сможет помешать их обнародованию. Почему?",
+    "link": "https://www.bbc.com/russian/articles/crly5y252dpgo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国内のアーカイブ公開法をめぐる政治的対立が主題だが、ロシアとの関わりがなく、記事にはトランプ政権の見解が前面に出ている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В России повысят минимальные цены на водку, коньяк и виски",
+    "link": "https://meduza.io/news/2026/12/19/v-rossii-povysyat-minimalnye-tseny-na-vodku-konyak-i-viski",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア政府が2027年から実施する酒類の最低小売価格引き上げについての事実報道で、政策内容と具体的な数字が客観的に記述されており、ロシア経済政策の中心的な話題である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Екатерина Мизулина заявила, что полиция проводит проверку «деструктивного контента» блогеров и комиков, шутивших о сексуализированном насилии",
+    "link": "https://meduza.io/news/2026/12/19/ekaterina-mizulina-zayavila-chto-politsiya-provodit-proverku-destruktivnogo-kontenta-blogerov-i-komikov-shutivshih-o-seksualizirovannom-nasilii",
+    "meta": {
+      "category": "society",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の社会問題（セクシャルハラスメント関連の発言と警察調査）が主題であり、公式人物の一方的な主張と告発が中心となっているため"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "СБУ обвинила 66-летнего уроженца Томской области в организации подрыва машины с военными в Киеве",
+    "link": "https://meduza.io/news/2026/12/19/sbu-obvinila-66-letnego-urozhentsa-tomskoy-oblasti-v-organizatsii-podryva-mashiny-s-voennymi-v-kieve",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 4,
+      "reason": "ウクライナの爆弾テロ事件に関する報道で、ロシアとの関わりが重要な要素となっており、ウクライナ当局の発表が中心だが一定の事実報道である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Москве крупный пожар в ресторане на Патриарших прудах. Внутри находились более 100 человек, в том числе дети. Они выбрались через окна. Главное",
+    "link": "https://meduza.io/feature/2026/12/19/v-moskve-krupnyy-pozhar-v-restorane-na-patriarshih-prudah-v-zdanii-nahodilis-bolee-100-chelovek-v-tom-chisle-deti",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "モスクワの飲食店火災の事実報道であり、被害規模や消火状況を客観的に記述しているが、一部メディア引用で「建物が完全に焼けた」という評価的表現が含まれている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Во Франции произошел пожар на авиазаводе Safran. Там производят запчасти для гражданской и военной авиации",
+    "link": "https://meduza.io/news/2026/12/19/vo-frantsii-proizoshel-pozhar-na-aviazavode-safran-tam-proizvodyat-zapchasti-dlya-grazhdanskoy-i-voennoy-aviatsii",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "フランスの航空機部品工場での火災事故の報道で、事実中心に被害状況と対応措置を説明しているが、ロシアとの関わりがなく速報的な内容"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Журналисты выяснили имена двух российских летчиков — они бомбят Украину и публикуют в телеграме видео атак",
+    "link": "https://meduza.io/feature/2026/12/19/zhurnalisty-vyyasnili-imena-dvuh-rossiyskih-letchikov-oni-bombyat-ukrainu-i-publikuyut-v-telegrame-video-atak",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナ爆撃に関わるロシア人パイロットの身元特定に関する調査報道であり、戦争が話題の中心だが、個人的な側面や社会メディアでの活動など背景情報も含まれている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Эксперты оценили риски закрытия границы Латвии с Россией",
+    "link": "https://www.rbc.ru/politics/08/12/2026/6b17e4ca793ddeb72379b192",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ラトビアとロシアの国境閉鎖による経済的影響について、ロシアの専門家の見解を中心に報道しており、ロシア側の観点がやや強調されている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Bloomberg узнал о регулярных беседах Залужного с Уиткоффом до отставки",
+    "link": "https://www.rbc.ru/politics/18/12/2026/6b256e37b3ce2259efb61322",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナの人事・外交交渉に関する政治記事で、複数の未確認情報源に基づく報道のため中立性がやや低く、ロシアは直接の当事者ではないが紛争との関連性がある。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Семь человек погибли в столкновениях с силовиками в Бангладеш",
+    "link": "https://www.rbc.ru/politics/05/12/2026/6b14732edc42540a26746e54",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "バングラデシュの衝突事件についての事実報道で、ロシアとの関わりがなく、速報的な内容である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Чемпионат России по фигурному катанию: расписание, результаты, трансляции",
+    "link": "https://www.rbc.ru/sport/11/12/2026/6b1bca5989655714b277f006",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア選手権フィギュアスケートの日程・放送情報を事実的に列挙した速報で、評価的表現がなく、ロシア国内のスポーツイベントだが情報的価値は限定的である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Time рассказал о рисках перевооружения Европы при росте правых сил",
+    "link": "https://www.rbc.ru/rbcfreenews/6b1c03c7912bd44993f4d81c",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "ヨーロッパの軍備増強と右派勢力の台頭という複雑な政治状況を報じており、ロシアとの関係に言及しているが、Time誌の評価的見方が反映されており、やや一方的な構成"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Anadolu раскрыло дорожную карту по отказу Турции от С-400",
+    "link": "https://www.rbc.ru/politics/12/12/2026/6b1d56e17a1dae7e1eaa4c0e",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "トルコのF-35プログラム復帰とS-400問題に関する政治的取り組みを段階的に説明した記事で、事実中心の報道であり、ロシアのS-400が政治的対立の背景にある"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Подача отопления и горячей воды в столичном ВАО осуществляется в штатном режиме",
+    "link": "https://www.interfax.ru/moscow/1137699",
+    "meta": {
+      "category": "society",
+      "neutrality": 5,
+      "value": 1,
+      "russia": 5,
+      "reason": "モスクワ東部地区の暖房・給湯システムの定期メンテナンス完了に関する事務的な報道で、評価的表現がなく、ロシア国内の生活インフラに関する内容である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Подразделение беспилотников может появиться в ВМС Японии",
+    "link": "https://www.interfax.ru/world/1137703",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "日本の防衛政策における無人機部隊の新設計画を事実ベースで報じた記事であり、ロシアとはほぼ関係がない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Фигуристы Бойкова и Козловский стали четырехкратными чемпионами России",
+    "link": "https://www.sport-interfax.ru/1137707",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアのフィギュアスケート選手権での優勝報道で、事実のみの記載だが、短い速報的な内容"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Превышений вредных веществ после пожара в ресторане в Москве не выявлено",
+    "link": "https://www.interfax.ru/russia/1137715",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワのレストラン火災後の大気汚染調査結果を報告した事実ベースの記事で、官庁発表と調査方法が客観的に述べられている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Более 70 тыс. человек протестовали в субботу во Франции против роста цен",
+    "link": "https://www.interfax.ru/world/1137719",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "フランスの物価上昇に対する抗議運動を事実ベースで報道した記事であり、ロシアとの関係性がほぼないため"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "«Я безнадежен. Придется до конца дней играть таксистов» // Андрей Плахов — памяти Марчелло Мастроянни",
+    "link": "https://www.kommersant.ru/doc/9203105",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 2,
+      "reason": "イタリアの俳優マルチェロ・マストロヤンニについてのロシアの映画批評家による回想記事であり、事実と評論が中心で、ロシアとの直接の関連は限定的である"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Большой видится на расстоянии // Расстояние, как убедился вчера Владимир Путин, составляет 250 лет",
+    "link": "https://www.kommersant.ru/doc/9203496",
+    "meta": {
+      "category": "culture",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ボリショイ劇場の250周年記念式典でプーチン大統領が勲章授与した事実を、見出しの皮肉的な表現「距離は250年に見える」と共に、政治的人物の列挙を通じて風刺的に報道している"
+    }
+  }
+]
