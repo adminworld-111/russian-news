@@ -1,0 +1,38 @@
+[
+  {
+    "source": "BBC",
+    "title": "«Мы думали, что она умирает»: как крошечные донорские легкие спасли жизнь младенцу",
+    "link": "https://www.bbc.com/russian/articles/cre3ddjnkvzxo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "スペインの医療機関による小児肺移植の医学的成果に関する報道であり、ロシアとの関わりがなく、医学的背景と専門家の見解が含まれている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "«Манчестер Юнайтед» впервые за 90 лет оказался худшим в лиге на Рождество",
+    "link": "https://www.rbc.ru/sport/03/12/2026/6b114c5cb705d4120973f958",
+    "meta": {
+      "category": "sports",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "マンチェスター・ユナイテッドのプレミアリーグでの不調を事実に基づいて報道した記事で、ロシアとの関わりはない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Сербия привлечет международных экспертов для расследования взрывов на заводе. Свою помощь уже предложили ЕС, Великобритания и США",
+    "link": "https://meduza.io/news/2026/12/20/serbiya-privlechet-mezhdunarodnyh-ekspertov-dlya-rassledovaniya-vzryvov-na-zavode-svoyu-pomosch-uzhe-predlozhili-es-velikobritaniya-i-ssha",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "セルビアの弾薬工場爆発事件の調査に関する事実報道であり、ロシアとの関わりはない。"
+    }
+  }
+]

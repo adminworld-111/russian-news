@@ -1,0 +1,266 @@
+[
+  {
+    "source": "BBC",
+    "title": "Первая леди Мелания Трамп назвала ложью утверждения конгрессмена-республиканца по делу Эпштейна",
+    "link": "https://www.bbc.com/russian/articles/ck7v2vgzz7qmo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国内の政治論争を報道した記事で、メラニア・トランプの反論が«あなたの告発と示唆は嘘だ»«真実を言うことを学べ»など感情的・一方的な表現が中心であり、ロシアとの関わりはない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Сербия проведет международное расследование взрывов на заводе в Бариче; NYT сообщила о «российском следе». Что известно",
+    "link": "https://www.bbc.com/russian/articles/cq8j4jz14v0xo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "セルビアの爆発事故の報道だが、米国情報機関の「ロシア関与説」と「ロシアの否定」を対比させることで、やや一方向性を持たせている。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Мы думали, что она умирает»: как крошечные донорские легкие спасли жизнь младенцу",
+    "link": "https://www.bbc.com/russian/articles/cre3ddjnkvzxo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "スペインの医療機関による小児肺移植の医学的成果に関する報道であり、ロシアとの関わりがなく、医学的背景と専門家の見解が含まれている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Выступление Вэнса на консервативной конференции встретили недовольными выкриками",
+    "link": "https://www.bbc.com/russian/articles/cmewwl1j85xvo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の共和党内政治に関する報道であり、ロシアとの関わりがほぼなく、事実報道中心だが速報的な内容"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Рождественское обращение короля Карла III впервые прозвучит из его поместья Хайгроув",
+    "link": "https://www.bbc.com/russian/articles/c6x22xdppqx9o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 1,
+      "reason": "イギリス国王の伝統的なクリスマス放送に関する事実報道であり、ロシアとの関わりがなく、ニュース価値も限定的です。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Десятки тысяч сторонников «Хезболлы» вышли на акцию протеста в центре Бейрута",
+    "link": "https://www.bbc.com/russian/articles/ck98854p46l1o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "レバノン内政の政治紛争が主題であり、ロシアとの関わりがないため。記事はイスラエル占領やテロ対策という背景を述べており、一定の中立性があるが、ヘズボラの抗議行動を中心に報道している。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "ВСУ снова атаковали Крымский мост. Движение поездов остановлено",
+    "link": "https://meduza.io/news/2026/12/20/vsu-snova-atakovali-krymskiy-most-dvizhenie-po-nemu-ostanovleno",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ウクライナによるクリミア大橋への攻撃を事実中心に報道していますが、ロシア当局者とウクライナ側の発言を並列させており、一部情報は未確認のまま掲載されています。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Сербия привлечет международных экспертов для расследования взрывов на заводе. Свою помощь уже предложили ЕС, Великобритания и США",
+    "link": "https://meduza.io/news/2026/12/20/serbiya-privlechet-mezhdunarodnyh-ekspertov-dlya-rassledovaniya-vzryvov-na-zavode-svoyu-pomosch-uzhe-predlozhili-es-velikobritaniya-i-ssha",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "セルビアの弾薬工場爆発事件の調査に関する事実報道であり、ロシアとの関わりはない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Война. 1761-й день. Европа начала скрывать от США информацию о планируемых украинских ударах. Спецслужбы опасаются, что Вашингтон будет передавать эти данные Москве",
+    "link": "https://meduza.io/feature/2026/12/20/voyna",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 3,
+      "reason": "ウクライナへの軍事支援と情報共有に関する戦争関連記事だが、見出しで「スペシャルサービスが懸念」と一方的な懸念を強調し、評価的な表現が目立つ"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Разведка США считает, что ко взрывам на заводе в Сербии причастна Россия. По информации Bloomberg, предприятие было в списке целей ГРУ",
+    "link": "https://meduza.io/feature/2026/12/20/razvedka-ssha-schitaet-chto-ko-vzryvam-na-voennom-zavode-v-serbii-prichastna-rossiya-po-informatsii-bloomberg-predpriyatie-bylo-v-spiske-tseley-gru",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "米国諜報機関がセルビア工場爆発にロシアGRU関与を主張する内容で、米国側の推定を事実として伝える報道姿勢が見られるが、背景情報と影響分析が充実している"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "После пожара в ресторане на Патриарших прудах задержали главу агентства по организации праздников",
+    "link": "https://meduza.io/news/2026/12/20/posle-pozhara-v-restorane-na-patriarshih-prudah-zaderzhali-glavu-agentstva-po-organizatsii-prazdnikov",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワのレストラン火災事件を報じた速報的な記事で、事実中心だが情報が断片的であり、ロシア国内の事件が話題の中心である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Летчику и основателю Z-канала «Воевода вещает» заменили оставшийся срок на принудительные работы",
+    "link": "https://meduza.io/news/2026/12/20/letchiku-i-osnovatelyu-z-kanala-voevoda-veschaet-zamenili-ostavshiysya-srok-na-prinuditelnye-raboty",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の法的措置に関する事実報道だが、被告人支持者の発言が中心であり、事件の背景や詳細な説明が不足している"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В Индии признали долг $5,6 млн после матчей с тремя участниками ЧМ-2026",
+    "link": "https://www.rbc.ru/sport/28/09/2026/6aba7d609a79470f6bc6677c",
+    "meta": {
+      "category": "sports",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "インド国内のサッカー連盟の財政問題に関する事実報道であり、ロシアとの関わりがない"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "СКА проиграл бывшему клубу Разина в матче с 11 голами",
+    "link": "https://www.rbc.ru/sport/18/12/2026/6b2537ec7f4bea3f2c114563",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアのアイスホッケーリーグの試合結果を事実的に報道した短い速報記事であり、感情的表現がなく中立的だが、教材価値は低い。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Головин впервые за полтора месяца попал в заявку «Монако»",
+    "link": "https://www.rbc.ru/sport/16/12/2026/6b228e3b4f3e08eafb27b86f",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 3,
+      "reason": "ロシア人選手の怪我からの復帰と試合出場に関する事実報道であり、感情的表現がなく中立的だが、速報的で学習教材としての深さに欠ける"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Турция закроет часть неба над Черным морем",
+    "link": "https://www.rbc.ru/rbcfreenews/6b210ed867c0f8bee5bf6bbf",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 2,
+      "reason": "トルコの軍事演習による一時的な空域制限に関する事務的な報道で、事実情報が中心だが、ロシアとの直接的な関係は明確でない"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "«Манчестер Юнайтед» впервые за 90 лет оказался худшим в лиге на Рождество",
+    "link": "https://www.rbc.ru/sport/03/12/2026/6b114c5cb705d4120973f958",
+    "meta": {
+      "category": "sports",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "マンチェスター・ユナイテッドのプレミアリーグでの不調を事実に基づいて報道した記事で、ロシアとの関わりはない。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "«Радиостанция Судного дня» передала в эфир слова «министр» и «античный»",
+    "link": "https://www.rbc.ru/rbcfreenews/69d253ca9a7947c9450fce5c",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシアの謎の短波ラジオ局UVB-76の通常と異なる放送内容を報道した速報で、事実中心だが情報量が限定的"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Что произошло за день: воскресенье, 20 декабря",
+    "link": "https://www.interfax.ru/russia/1137810",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ウクライナ軍によるクリミア橋攻撃が冒頭に置かれており、武力紛争が話題の中心であり、事実的な報道だが速報形式で情報量が限定されている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Город Валуйки Белгородской области оказался под массированной атакой БПЛА",
+    "link": "https://www.interfax.ru/russia/1137820",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 5,
+      "reason": "ウクライナのドローン攻撃によるロシア・ベルゴロド州の被害報告で、被害状況が事実中心だが«キエフ体制»などの評価的表現が含まれており、ロシア側の公式発表を基とした記事"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Электроснабжение Севастополя почти полностью восстановлено",
+    "link": "https://www.interfax.ru/russia/1137823",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "セバストポリの電力供給復旧に関する事実報道であり、地域当局の公式発表に基づいた客観的な情報伝達が中心だが、ウクライナ侵攻に関連する被害状況の報告としての文脈を持つ"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Отсчет источников // Музыкальная программа «ГЭС-2» справила пятилетие",
+    "link": "https://www.kommersant.ru/doc/9204068",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "モスクワの音楽プログラム「GES-2」の5周年記念イベントを報道する文化記事で、出演者の写真説明が中心となっており、事実的だが情報量は限定的である。"
+    }
+  }
+]
