@@ -1,0 +1,38 @@
+[
+  {
+    "source": "RBK",
+    "title": "Эксперты назвали минусы инициативы контроля за гаджетами детей",
+    "link": "https://www.rbc.ru/tv/22/12/2026/6b2aba87e471aa15286d3178",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの地方議会が提案した子どもの端末監視法案について、専門家の批判的見解を事実ベースで報道している記事で、ロシア国内の政治立法が話題の中心である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Вирус Нипах, зоонозы и вечная мерзлота: где искать будущие эпидемии",
+    "link": "https://www.rbc.ru/radio/22/12/2026/6b2a95e452ea2983db3ad111",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "ニパーウイルスなどの人獣共通感染症と気候変動の関係について、モスクワ大学の専門家の解説を事実的に報道した科学教育記事であり、ロシアの専門家による説明が中心だが一般的国際的話題である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Греции нашли мозаику возрастом больше двух тысяч лет. Она украшала школу, в которой Аристотель учил Александра Македонского. Теперь и вы можете ее рассмотреть. Фотографии",
+    "link": "https://meduza.io/feature/2026/12/22/v-gretsii-nashli-mozaiku-kotoroy-bolshe-dvuh-tysyach-let-ona-ukrashala-shkolu-v-kotoroy-aristotel-uchil-aleksandra-makedonskogo",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "古代ギリシャの重要な考古学的発見についての事実報道であり、ロシアとはほぼ関係がないが、古典教養と美術史の観点から学習価値がある。"
+    }
+  }
+]

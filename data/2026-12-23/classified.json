@@ -1,0 +1,254 @@
+[
+  {
+    "source": "BBC",
+    "title": "У Гренландии был план на случай захвата острова американскими войсками, заявил премьер-министр Нильсен",
+    "link": "https://www.bbc.com/russian/articles/c5y44lj038g9o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "グリーンランド首相による米国との領土紛争に関する政治的発言の報道であり、ロシアとの直接的な関わりはない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Как изменилась жизнь Запорожья из-за российских ударов по городу",
+    "link": "https://www.bbc.com/russian/articles/cm4ggqg2njnzo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシアの軍事攻撃によるザポリージャの生活変化を報道した記事で、ウクライナ大統領の評価的発言を含むが、被害の実態描写が中心であり、戦争の具体的な影響を学べる教材価値がある"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "В США приняли жесткий закон об экспорте чипов. Китай и Европа возмущены",
+    "link": "https://www.bbc.com/russian/articles/cmq55eg3961lo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国の半導体輸出規制法に関する政治ニュースで、民主党の肯定的評価や「危険な抜け穴」という評価的表現が含まれており、やや一方的だが、背景と国際的な影響について考える価値がある記事である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Совбез ООН не смог выбрать генсека. Впервые будет назначен временно исполняющий обязанности",
+    "link": "https://www.bbc.com/russian/articles/cvgllk04l8kno?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "国連事務総長選出の歴史的な決定についての事実報道であり、ロシアとの直接的な関わりは薄い"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Закон о ставках на смерть»: в США запретили делать на рынках прогнозов ставки, связанные со смертью и войной",
+    "link": "https://www.bbc.com/russian/articles/c50mm099rxn4o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国議会が死亡や戦争に関する予測市場での賭けを禁止する法案を承認した米国国内の政治的動向を報道したもので、ロシアとの直接的な関連性がない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Смерть Диего Марадоны: шесть медиков получили тюремные сроки от трех до 10 лет",
+    "link": "https://www.bbc.com/russian/articles/cqj331llp2vdo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "アルゼンチンの司法判決に関する事実報道であり、ロシアとの関わりがなく、速報的性質の記事である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Десятки конгрессменов США призвали Белый дом продать Украине как минимум 100 истребителей F-16",
+    "link": "https://meduza.io/news/2026/12/22/desyatki-kongressmenov-ssha-prizvali-belyy-dom-prodat-ukraine-kak-minimum-100-istrebiteley-f-16",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "米国議会議員のウクライナへのF-16戦闘機売却要求という軍事支援が主題であり、一部の解釈的表現（「как минимум」の強調など）が含まれるため、やや評価的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "НАТО перебрасывает в Румынию средства для перехвата беспилотников — из-за роста числа атак в Черном море",
+    "link": "https://meduza.io/news/2026/12/22/nato-perebrasyvaet-v-rumyniyu-sredstva-dlya-perehvata-bespilotnikov-iz-za-rosta-chisla-atak-v-chernom-more",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "黒海でのドローン攻撃に対するNATOの防衛対応を事実中心に報道しており、ロシアのドローン攻撃が背景にある紛争関連の記事である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Греции нашли мозаику возрастом больше двух тысяч лет. Она украшала школу, в которой Аристотель учил Александра Македонского. Теперь и вы можете ее рассмотреть. Фотографии",
+    "link": "https://meduza.io/feature/2026/12/22/v-gretsii-nashli-mozaiku-kotoroy-bolshe-dvuh-tysyach-let-ona-ukrashala-shkolu-v-kotoroy-aristotel-uchil-aleksandra-makedonskogo",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "古代ギリシャの重要な考古学的発見についての事実報道であり、ロシアとはほぼ関係がないが、古典教養と美術史の観点から学習価値がある。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Запись в российские консульства по всему миру не работает почти неделю. В некоторых странах ее и так приходится ждать месяцами",
+    "link": "https://meduza.io/news/2026/12/22/zapis-v-rossiyskie-konsulstva-po-vsemu-miru-ne-rabotaet-pochti-nedelyu-v-nekotoryh-stranah-ee-i-tak-prihoditsya-zhdat-mesyatsami",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア領事館の予約システム障害による実害を事実中心に報道した記事で、タイムリーな情報だが深掘りは限定的"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Вышли две новые ИИ-модели от Anthropic. Выход самой мощной из них откладывали из-за рисков создания биологического оружия (так утверждают в самой компании)",
+    "link": "https://meduza.io/news/2026/12/22/vyshli-dve-novye-ii-modeli-ot-anthropic-vyhod-samoy-moschnoy-iz-nih-otkladyvali-iz-za-riskov-sozdaniya-biologicheskogo-oruzhiya-tak-utverzhdayut-v-samoy-kompanii",
+    "meta": {
+      "category": "science",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "AI企業の新モデル発表という科学技術ニュースだが、セキュリティ懸念に関する企業側の主張が強調されており、やや一方的な構成になっている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Военнослужащих с ранениями разрешат лечить в гражданских больницах. Госдума одобрила такие поправки в первом чтении",
+    "link": "https://meduza.io/news/2026/12/22/voennosluzhaschih-s-raneniyami-razreshat-lechit-v-grazhdanskih-bolnitsah-gosduma-odobrila-takie-popravki-v-pervom-chtenii",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの国防関連の法案可決に関する報道で、事実中心に進行状況と法案内容を説明しており、感情的表現は少なく、ロシア国内の戦争対応に直結した政治・立法の記事である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Лукашенко назвал некрасивым «выпад» Пашиняна в адрес Белоруссии",
+    "link": "https://www.rbc.ru/rbcfreenews/6b23e5f08d170ab6ce341078",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 1,
+      "reason": "ベラルーシ大統領がアルメニア首相の発言を「見苦しい」と非難する相互批判の報道であり、評価的表現が含まれ、ロシアとの直接的な関係性が薄い。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Вирус Нипах, зоонозы и вечная мерзлота: где искать будущие эпидемии",
+    "link": "https://www.rbc.ru/radio/22/12/2026/6b2a95e452ea2983db3ad111",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "ニパーウイルスなどの人獣共通感染症と気候変動の関係について、モスクワ大学の専門家の解説を事実的に報道した科学教育記事であり、ロシアの専門家による説明が中心だが一般的国際的話題である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Хуанг подготовил план на случай, если его «собьет автобус»",
+    "link": "https://www.rbc.ru/business/16/12/2026/6b21ee8ab5935b10ff0a9e2d",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国企業NvidiaのCEOによる経営継承計画についての速報で、ロシアとの関連性がなく、事実報道中心の短い記事である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Эксперты назвали минусы инициативы контроля за гаджетами детей",
+    "link": "https://www.rbc.ru/tv/22/12/2026/6b2aba87e471aa15286d3178",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの地方議会が提案した子どもの端末監視法案について、専門家の批判的見解を事実ベースで報道している記事で、ロシア国内の政治立法が話題の中心である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Силы ПВО уничтожили пять БПЛА на подлете к Москве",
+    "link": "https://www.rbc.ru/rbcfreenews/6b14f5871cce4ef91404c000",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワへのドローン攻撃と防空システムの対応という戦闘関連の事実を、評価的表現をほぼ含まずに報道した速報記事である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Формулировки итогового заявления ВЕЭС слегка скорректировали с учетом информации от Пашиняна",
+    "link": "https://www.interfax.ru/world/1138301",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "ユーラシア経済連合の最高評議会の最終声明文案について、アルメニア首相の意見を受けて若干の修正が加えられたという事実を、ロシア副首相の発言を通じて報道する政治記事である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Главу Пентагона вызвали в Сенат на слушания по Ирану",
+    "link": "https://www.interfax.ru/world/1138306",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国上院の軍事委員会による行政監視の手続きについての事実報道であり、ロシアとの直接的な関係はない。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "\"Спартак\" в день своего 80-летия проиграл \"Динамо\" в матче КХЛ",
+    "link": "https://www.sport-interfax.ru/1138310",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワの二つのプロホッケーチームの試合結果を事実的に報道した記事で、スパルタクの80周年という背景情報も含まれているが、基本的には試合結果の速報である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Трамп сообщил о покупке здания Американского Красного Креста для Белого дома",
+    "link": "https://www.interfax.ru/world/1138311",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国内の不動産取得に関する政治的発表であり、ロシアとの関わりがなく、速報的な事実報道が中心である"
+    }
+  }
+]
