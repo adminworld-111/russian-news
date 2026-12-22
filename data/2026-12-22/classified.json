@@ -1,0 +1,254 @@
+[
+  {
+    "source": "BBC",
+    "title": "«Непригоден для перевозок». Что известно о последних атаках на Крымский мост?",
+    "link": "https://www.bbc.com/russian/articles/cm3rrd9d3n8qo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナによるクリミア橋への攻撃を事実ベースで報道していますが、ウクライナ側の発表を中心に構成されており、ロシア側の対応は簡潔にのみ記載されているため一定の傾向性がある"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Умер музыкант Фрэнки Валли, исполнитель песни Canʼt Take My Eyes Off You",
+    "link": "https://www.bbc.com/russian/articles/ckjrrdqyw7y2o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国の著名な音楽家の訃報を事実中心で報道しており、ロシアとの関わりはなく、速報的な内容である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Европейские следователи прибывают в Сербию, чтобы помочь установить причину взрыва на военном заводе в Бариче",
+    "link": "https://www.bbc.com/russian/articles/cwkgg2lnp9m4o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "セルビアの爆発事件の調査についての報道だが、ロシアの関与疑惑に言及することで、やや一方的な文脈が導入されている。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Британец, который годами накачивал жену наркотиками и насиловал, проведет за решеткой минимум 24 года",
+    "link": "https://www.bbc.com/russian/articles/c6vggdwxwyk5o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "イギリスの刑事裁判事件で、ロシアとの関連性がなく、事実報道中心だが速報的性質が強い"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Трамп заявил, что промежуточные выборы в конгресс были сфальсифицированы. Демократы на них получили контроль над обеими палатами",
+    "link": "https://meduza.io/news/2026/12/21/tramp-zayavil-chto-promezhutochnye-vybory-v-kongress-byli-sfalsifitsirovany-demokraty-na-nih-poluchili-kontrol-nad-obeimi-palatami",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の選挙についてトランプの一方的な主張（選挙不正疑惑）を中心に報道しており、事実検証なく彼の発言を記述しているため、中立性が低い"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Крыму заявили, что восстановили движение по Крымскому мосту, остановленное после украинского удара. В правительстве РФ это отрицают",
+    "link": "https://meduza.io/news/2026/12/21/po-krymskomu-mostu-vosstanovili-dvizhenie-poezdov-ostanovlennoe-posle-udara-ukrainy",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "クリミア大橋へのウクライナ攻撃とその復旧状況という戦争関連の話題が中心で、ロシア政府内の矛盾した主張を事実的に報道している"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В России вынесли приговор по одному из дел о госизмене из-за «звезд» в телеграме. Подсудимый получил 15 лет",
+    "link": "https://meduza.io/news/2026/12/21/v-rossii-vynesli-prigovor-po-odnomu-iz-del-o-gosizmene-iz-za-zvezd-v-telegrame-podsudimyy-poluchil-15-let",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の司法判決を報じた事務的な記事で、事実中心だが詳細情報が限定的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Сербии задержан Милош Вучевич — бывший премьер-министр и соратник экс-президента страны Александра Вучича",
+    "link": "https://meduza.io/news/2026/12/21/v-serbii-zaderzhan-milosh-vuchevich-byvshiy-premier-ministr-i-soratnik-eks-prezidenta-strany-aleksandra-vuchicha",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "セルビアの前首相逮捕に関する事実報道であり、ロシアとの関わりはなく、事務的な事実中心の記事である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Главный мем в России в конце 2026 года: с 1 января всех россиян расстреляют. Записываться на расстрел нужно через единый портал очередей, который называется «Госрасстрел»",
+    "link": "https://meduza.io/feature/2026/12/21/rossiyane-pod-konets-goda-ustali-ot-vsego-ocheredey-zapretov-i-ozhidaniya-kogda-uzhe-budet-luchshe-no-ne-ot-mrachnogo-yumora-naprimer-pro-rasstrel-s-1-yanvarya",
+    "meta": {
+      "category": "society",
+      "neutrality": 5,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア国内のインターネット文化と官僚主義を風刺したユーモアサイトについての報道で、事実描写が中心かつロシア社会の話題が中核であり、ロシア政府機関の仕組みを批判的に模倣する文化現象を記録している"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Хочу жить»: в украинском плену находятся 33 россиянина, которые сдались повторно. После первого освобождения из плена их снова отправили воевать",
+    "link": "https://meduza.io/news/2026/12/21/hochu-zhit-v-ukrainskom-plenu-nahodyatsya-33-rossiyanina-kotorye-sdalis-povtorno-posle-pervogo-osvobozhdeniya-iz-plena-ih-snova-otpravili-voevat",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 4,
+      "reason": "ウクライナのプロジェクト«Хочу жить»による主張が中心で、ロシアの再投入政策に対する批判的な文脈が含まれており、やや一方的な構成となっている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Алиев третий год подряд пропустил саммит лидеров СНГ в Петербурге",
+    "link": "https://www.rbc.ru/politics/21/12/2026/6b2957998ab6ab683fc072ac",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "アゼルバイジャン大統領のCNG首脳会談欠席という事実報道が中心で、評価的表現はほぼなく、ロシアが主催する会議の参加状況を伝える記事"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Пашинян показал свой гостиничный номер на саммите в Петербурге. Видео",
+    "link": "https://www.rbc.ru/politics/21/12/2026/6b2957998ab6ab683fc072ac",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 1,
+      "russia": 3,
+      "reason": "アルメニア首相がペテルブルグのホテル部屋を紹介する動画に関する事務的な報道で、CIS首脳会談という政治的文脈を持つが、ニュース価値は低い。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Сбежавшего из психбольницы фаната задержали у дома капитана «Баварии»",
+    "link": "https://www.rbc.ru/sport/05/12/2026/6b140373a44391b5f39c7e1e",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ドイツの有名サッカー選手に対するストーカー行為と精神科病院からの脱走という事件を事実ベースで報道しており、ロシアとの関連はほぼない。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Выплаты неустоек дольщикам предложили отложить до середины 2029 года",
+    "link": "https://www.rbc.ru/rbcfreenews/698d98789a7947638841d588",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の住宅建設業者向けの立法提案について、事実中心に報道した政治記事である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Медведев назвал сроки индексации пенсий в 2027 году",
+    "link": "https://www.rbc.ru/rbcfreenews/6a88fda89a79479a71416983",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの2027年の年金・児童手当の指数化計画に関する政府公式発表であり、事実中心で評価的表現がほぼなく、ロシア国内経済政策が直接的な話題である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Дольщиков обяжут тратить взысканные с застройщиков средства на устранение недостатков",
+    "link": "https://www.interfax.ru/russia/1138022",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの住宅建設法改正に関する政治的な法案報道であり、事実中心で評価的表現は少ないが、買い手保護のための規制内容を事務的に説明している。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Азербайджан и Великобритания утвердили план военного сотрудничества на 2027 год",
+    "link": "https://www.interfax.ru/world/1138023",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "アゼルバイジャンと英国の軍事協力協定に関する事実報道であり、ロシアはニュース配信元の所在地以外に実質的な関わりがない。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин допустил применение технологий \"Курчатовского института\" при строительстве АЭС в странах СНГ",
+    "link": "https://www.interfax.ru/russia/1138024",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの核技術研究機関の施設訪問とCIS諸国への技術応用について、事実中心に報道した記事で、プーチン大統領の発言を直接引用しながらも記事自体は客観的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Отряд \"Барс-Белгород\" за неделю сбил 85 беспилотников ВСУ",
+    "link": "https://www.interfax.ru/russia/1138026",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ウクライナ軍のドローン撃墜数を具体的に列挙した速報だが、ロシア側の一方的な主張のみで検証情報がなく、ドローン型の詳細な列挙は事務的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Турция пригрозила ЕС ответом из-за недопуска к европейским тендерам",
+    "link": "https://www.interfax.ru/world/1138027",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "トルコとEUの通商紛争に関する政治的交渉の記事で、トルコ大統領の脅迫的な発言が中心だが、ロシアとの直接的な関わりはほぼない。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Власти Крыма запустили ежедневные пассажирские катера на Кубань",
+    "link": "https://www.interfax.ru/russia/1138028",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ウクライナ軍によるクリミア橋攻撃と、その結果としての代替交通手段の開設という戦争関連の事実を報じているが、橋の損傷状況を明確に述べず、ウクライナ軍の行為を記述する文脈に一定の政治的性質がある。"
+    }
+  }
+]

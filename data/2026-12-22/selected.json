@@ -1,0 +1,38 @@
+[
+  {
+    "source": "RBK",
+    "title": "Медведев назвал сроки индексации пенсий в 2027 году",
+    "link": "https://www.rbc.ru/rbcfreenews/6a88fda89a79479a71416983",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの2027年の年金・児童手当の指数化計画に関する政府公式発表であり、事実中心で評価的表現がほぼなく、ロシア国内経済政策が直接的な話題である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Главный мем в России в конце 2026 года: с 1 января всех россиян расстреляют. Записываться на расстрел нужно через единый портал очередей, который называется «Госрасстрел»",
+    "link": "https://meduza.io/feature/2026/12/21/rossiyane-pod-konets-goda-ustali-ot-vsego-ocheredey-zapretov-i-ozhidaniya-kogda-uzhe-budet-luchshe-no-ne-ot-mrachnogo-yumora-naprimer-pro-rasstrel-s-1-yanvarya",
+    "meta": {
+      "category": "society",
+      "neutrality": 5,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア国内のインターネット文化と官僚主義を風刺したユーモアサイトについての報道で、事実描写が中心かつロシア社会の話題が中核であり、ロシア政府機関の仕組みを批判的に模倣する文化現象を記録している"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Выплаты неустоек дольщикам предложили отложить до середины 2029 года",
+    "link": "https://www.rbc.ru/rbcfreenews/698d98789a7947638841d588",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の住宅建設業者向けの立法提案について、事実中心に報道した政治記事である。"
+    }
+  }
+]
