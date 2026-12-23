@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Interfax",
+    "title": "Ущерб от дистанционных хищений в Москве с начала года оценили в десятки млрд рублей",
+    "link": "https://www.interfax.ru/moscow/1138577",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "モスクワにおけるネット犯罪による被害額と件数を官公庁の統計数字で報告した事実中心の記事で、ロシア内務省の公式発表を基に構成されている。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Почему на Западе винят во взрыве на заводе в сербском Бариче Россию? Анализ Би-би-си",
+    "link": "https://www.bbc.com/russian/articles/cm2ddpdllp0jo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "セルビアの工場爆発事件についての分析記事で、ロシアへの疑惑を客観的に報道しつつ、公式否定と調査状況を並記しており、全体として事実中心だが一部推測的な表現がある"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Литва обязала российских артистов подписывать декларацию с осуждением агрессии России против Украины",
+    "link": "https://meduza.io/news/2026/12/23/litva-obyazala-rossiyskih-artistov-podpisyvat-deklaratsiyu-s-osuzhdeniem-agressii-rossii-protiv-ukrainy",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "リトアニアの議会がロシア・ベラルーシ国民に対して政策を施行した政治的決定について、事実を中心に報道しており、評価的表現はほぼ見られない。"
+    }
+  }
+]

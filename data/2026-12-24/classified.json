@@ -1,0 +1,218 @@
+[
+  {
+    "source": "BBC",
+    "title": "Трамп принял нового премьер-министра Израиля Айзенкота и заявил, что новых ударов по Ирану не планируется",
+    "link": "https://www.bbc.com/russian/articles/cq622m0zrlx5o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国とイスラエルのイラン軍事作戦に関する政治的決定を報じており、トランプの「評価的損失」との記述など若干の評価的表現があるが、背景情報が豊富で学習教材として有用である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Валяй, порадуй меня!» Жизнь Клинта Иствуда в кадре и за кадром",
+    "link": "https://www.bbc.com/russian/articles/cm2ddpyd4p0xo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "ハリウッド俳優クリント・イーストウッドの生涯と映画キャリアについての追悼記事であり、ロシアとの関わりがなく、文化的な人物伝として事実中心に書かれている。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Умер символ Голливуда Клинт Иствуд. Ему было 96 лет",
+    "link": "https://www.bbc.com/russian/articles/cm4gg57kp7xlo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ハリウッドの象徴的俳優クリント・イーストウッドの訃報を事実中心に報道した短い速報記事であり、ロシアとの関連性がない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Почему на Западе винят во взрыве на заводе в сербском Бариче Россию? Анализ Би-би-си",
+    "link": "https://www.bbc.com/russian/articles/cm2ddpdllp0jo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 3,
+      "reason": "セルビアの工場爆発事件についての分析記事で、ロシアへの疑惑を客観的に報道しつつ、公式否定と調査状況を並記しており、全体として事実中心だが一部推測的な表現がある"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Трамп впервые встретился с новым премьером Израиля Гади Айзенкотом — и заявил, что у США нет «конкретных планов» по Ирану",
+    "link": "https://meduza.io/news/2026/12/23/tramp-vpervye-vstretilsya-s-novym-premierom-izrailya-gadi-ayzenkotom-i-zayavil-chto-u-ssha-net-konkretnyh-planov-po-iranu",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国とイスラエルの外交会談を報道した記事で、トランプ大統領の発言を中心に構成されており、イランに関する評価的表現が含まれているが、基本的には事実報道であり、ロシアとの関係性はほぼない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Литва обязала российских артистов подписывать декларацию с осуждением агрессии России против Украины",
+    "link": "https://meduza.io/news/2026/12/23/litva-obyazala-rossiyskih-artistov-podpisyvat-deklaratsiyu-s-osuzhdeniem-agressii-rossii-protiv-ukrainy",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "リトアニアの議会がロシア・ベラルーシ国民に対して政策を施行した政治的決定について、事実を中心に報道しており、評価的表現はほぼ見られない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Сочи за неделю до Нового года — пустующие склоны. Туроператоры говорят, что спрос снизился на треть, а туристы показывают абсолютно безлюдные трассы",
+    "link": "https://meduza.io/feature/2026/12/23/v-sochi-za-nedelyu-do-novogo-goda-pustuyuschie-sklony-turoperatory-govoryat-chto-spros-snizilsya-na-tret-a-turisty-pokazyvayut-absolyutno-bezlyudnye-trassy",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシアの観光地ソチのスキーシーズンの客足減少を事実ベースで報道しているが、原因についての複数の関係者の見解が提示されており、やや一方的な印象も残る"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "The Washington Post: ГРУ пересматривает стратегию «гибридной войны» в Европе. Западные разведки ожидают, что диверсий и попыток заказных убийств станет больше",
+    "link": "https://meduza.io/news/2026/12/23/the-washington-post-gru-peresmatrivaet-strategiyu-gibridnoy-voyny-v-evrope-zapadnye-razvedki-ozhidayut-chto-diversiy-i-popytok-zakaznyh-ubiystv-stanet-bolshe",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシアの軍事戦略転換を報じた記事で、西側情報機関の見方を中心に構成されており、一定の背景情報を提供しているが、ロシア側の反論がないため中立性は部分的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Под Самарой бывший участник войны пригрозил чиновнику кувалдой, а потом забаррикадировался в доме с тремя детьми. Полиция попыталась взять его штурмом — он бросил гранату. Два сотрудника СОБРа ранены",
+    "link": "https://meduza.io/feature/2026/12/23/pod-samaroy-byvshiy-uchastnik-voyny-prigrozil-chinovniku-kuvaldoy-a-potom-zabarrikadirovalsya-v-dome-s-tremya-detmi",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア南部サマラ州での人質篭城事件を報道した記事で、事実に基づく報道だが「якобы（いわゆる）」など不確かな情報の取扱いと地元メディアの伝聞が混在しており、中立性がやや低い。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "МВД Латвии подтвердило «Медузе», что аннулировало ВНЖ шести россиян — журналистов и членов их семей. И отказалось объяснять почему",
+    "link": "https://meduza.io/news/2026/12/23/mvd-latvii-podtverdilo-meduze-chto-annulirovalo-vnzh-shesti-rossiyan-zhurnalistov-i-chlenov-ih-semey-i-otkazalos-ob-yasnyat-pochemu",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ラトビア当局による6人のロシア国籍者の滞在許可取り消しについて報道していますが、当局が理由を明かさないため、「セキュリティ優先」や「ロシアの軍事侵攻」といった国家安全保障の観点からの一方的な正当化が記事に反映されています。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Ущерб от дистанционных хищений в Москве с начала года оценили в десятки млрд рублей",
+    "link": "https://www.interfax.ru/moscow/1138577",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "モスクワにおけるネット犯罪による被害額と件数を官公庁の統計数字で報告した事実中心の記事で、ロシア内務省の公式発表を基に構成されている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин поблагодарил бизнес за \"неформальную поддержку\" бюджета",
+    "link": "https://www.interfax.ru/russia/1138580",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア大統領がビジネス界の予算支援に感謝する政治的な発言を報道しており、「非公式な支援」という曖昧な表現が含まれているため中立性がやや低い"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин предложил представителям бизнеса обсудить инвестиционный климат в РФ",
+    "link": "https://www.interfax.ru/russia/1138582",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の投資環境に関するプーチン大統領と実業家代表との会談で、「安定性」「確信」といったやや肯定的な表現が含まれているため中立性が若干低い"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Спикер парламента Сербии поручил Шошкичу сформировать правительство",
+    "link": "https://www.interfax.ru/world/1138583",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "セルビアの政府組閣人事に関する事実報道であり、ロシアとの関わりはなく、スピーカーの肯定的コメントが含まれるものの概ね中立的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Генассамблея ООН утвердила Поллард временным генсеком организации",
+    "link": "https://www.interfax.ru/world/1138587",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "国連事務総長代行の任命に関する国際的な政治ニュースで、ロシアとの直接的な関わりはなく、事実報道が中心の速報である"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "«Не будь я мечтателем, я бы ничего не достиг» // Клинт Иствуд и его роли в кино",
+    "link": "https://www.kommersant.ru/doc/2738745",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "ハリウッド俳優クリント・イーストウッドの経歴と映画キャリアを、本人の引用とともに紹介する事実中心の記事であり、ロシアとの関わりはない。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Умер американский актер и режиссер Клинт Иствуд",
+    "link": "https://www.kommersant.ru/doc/9206508",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "アメリカの著名映画俳優兼監督の訃報を、彼の生涯と名言を交えて報道した記事で、ロシアとの関係性はほぼない。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Человечный двигатель // Умер Клинт Иствуд",
+    "link": "https://www.kommersant.ru/doc/9207098",
+    "meta": {
+      "category": "culture",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 1,
+      "reason": "クリント・イーストウッドの訃報と経歴紹介の記事で、感情的な引用句が見出しと本文に含まれており、ロシアとの関わりはほぼない。"
+    }
+  }
+]
