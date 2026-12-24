@@ -1,0 +1,278 @@
+[
+  {
+    "source": "BBC",
+    "title": "Финляндия сообщила, что сбила беспилотник, пересекший ее восточную границу с Россией",
+    "link": "https://www.bbc.com/russian/articles/c6d00ggz1jymo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "ロシア領土からの無人機侵入という国境紛争を報道する事実ベースの記事で、ロシアとの関わりは主要だが、事実的情報が中心で評価的表現は限定的"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "SpaceX признала, что замедляла работу Starlink в Украине. Почему?",
+    "link": "https://www.bbc.com/russian/articles/cqkggv7dv8mjo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "ウクライナへのStarlink速度制限という米国企業の政策決定が主題であり、ロシア・ウクライナ戦争の文脈で重要だが、直接的な戦闘ではなく外交・政治的な問題として扱われている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Холодная луна»: последнее и самое яркое суперлуние 2026 года",
+    "link": "https://www.bbc.com/russian/articles/c9x22lx4jxeno?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 1,
+      "reason": "天文学的な現象である2026年のスーパームーンについての事実報道であり、ロシアとの直接的な関連はない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Ослики, фенечки и скандинавский нуар. Что выбрали для открыток к Рождеству королевские семьи Европы",
+    "link": "https://www.bbc.com/russian/articles/cqvgg3ly2pr2o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ヨーロッパの王室のクリスマスカードの選択について、事実中心に報道した文化的な記事であり、ロシアとの関わりがない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Рождественское перемирие в Украине в целом соблюдается, но Зеленский говорит о гибели людей; Европа призывает продлить прекращение огня",
+    "link": "https://www.bbc.com/russian/articles/cmd66vxpvq1lo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナとロシアのクリスマス休戦に関する記事で、双方の主張と停戦延長の呼びかけを報道しているが、ゼレンスキーの死傷者発言を見出しで強調するなど、やや一方的な構成となっている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Вступило в силу первое рождественское перемирие между Россией и Украиной. Оно должно продлиться двое суток",
+    "link": "https://meduza.io/news/2026/12/24/vstupilo-v-silu-pervoe-rozhdestvenskoe-peremirie-mezhdu-rossiey-i-ukrainoy-ono-dolzhno-prodlitsya-dvoe-sutok",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア・ウクライナ間の休戦合意という戦争に直結する事実報道であり、両国指導部の発言を公平に並置して記述しており、背景のある重要なニュースである。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "ООН временно возглавит Кэтрин Поллард. Она станет первой женщиной на этом посту за всю историю организации (но, видимо, ненадолго)",
+    "link": "https://meduza.io/news/2026/12/24/oon-vremenno-vozglavila-ketrin-pollard-ona-stanet-pervoy-zhenschinoy-na-etom-postu-za-vsyu-istoriyu-organizatsii",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "国連事務総長の一時的な交代という国際政治ニュースであり、ロシアとの直接的な関わりがなく、事実中心で中立的な報道"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "США начали следить за соблюдением рождественского перемирия, заявили в Киеве. Москва утверждает, что ей об этом ничего не известно",
+    "link": "https://meduza.io/news/2026/12/24/ssha-nachali-sledit-za-soblyudeniem-rozhdestvenskogo-peremiriya-mezhdu-rossiey-i-ukrainoy-minoborony-rf-uzhe-zayavilo-o-346-narusheniyah-so-storony-vsu",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "クリスマス停戦の監視メカニズムについて、ウクライナ側とロシア側の相矛盾する主張を並列で報道しており、事実報道は客観的だが、停戦協議という戦争関連の政治的対立が中心であり、ロシア国防省の違反主張が含まれている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "FT: ограничения на экспорт реактивных двигателей из Китая ударили по Украине сильнее, чем по России — хотя Киев сам их добивался",
+    "link": "https://meduza.io/news/2026/12/24/ft-ogranicheniya-na-eksport-reaktivnyh-dvigateley-iz-kitaya-udarili-po-ukraine-silnee-chem-po-rossii-hotya-kiev-sam-ih-dobivalsya",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "中国のジェットエンジン輸出規制がウクライナに与えた影響を報じており、ウクライナ関係者の発言を中心としているため一方的な側面があるが、背景や政策効果についての具体的な情報があり学習価値がある。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Трамп все еще хочет надавить на кубинский режим. Но признает, что военное вмешательство не принесет выгоды США — потому что «у Кубы нет нефти»",
+    "link": "https://meduza.io/feature/2026/12/24/tramp-vse-esche-hochet-nadavit-na-kubinskiy-rezhim-no-priznaet-chto-voennoe-vmeshatelstvo-ne-prineset-vygody-ssha-potomu-chto-u-kuby-net-nefti",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国のキューバ政策を扱う記事であり、トランプ大統領の発言や米国防省などの提案内容が具体的に報道されているが、「ロシアとの関係性がなく、米国とキューバの二国間関係が焦点である」"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Россия и Украина договорились сразу о трех перемириях — но по плану они будут чередоваться с периодами боевых действий. Соцсети ответили на это вирусной картинкой про «график отключения войны»",
+    "link": "https://meduza.io/feature/2026/12/24/rossiya-i-ukraina-dogovorilis-srazu-o-treh-peremiriyah-no-po-planu-oni-budut-cheredovatsya-s-periodami-boevyh-deystviy",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシア・ウクライナ間の停戦協議と相互の違反主張を事実ベースで報道していますが、ソーシャルメディアの風刺的反応を見出しに含めることで若干の評価的トーンが混在しています。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Обожают Борисова и гордятся Овечкиным. Почему в США снова любят русских?",
+    "link": "https://www.rbc.ru/tv/24/12/2026/6b2d5e1f6273cd14760cbb47",
+    "meta": {
+      "category": "culture",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア人の国際的な人気についての記事で、肯定的な事例を並べながらも専門家コメントで課題を指摘しており、やや一方的な楽観的トーンが見られる。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Путин ответил на претензии о «стиле переговоров» из-за отключения с G20",
+    "link": "https://www.rbc.ru/rbcfreenews/6b28c72a8aca7f1efdd2afd1",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "プーチン大統領のG20サミット退出に関する釈明記事であり、一方的な大統領の弁明が中心で評価的表現を含むが、事務的な速報的内容である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Insidethegames назвал риски для World Athletics из-за судов с Россией",
+    "link": "https://www.rbc.ru/sport/08/12/2026/6b17cce641e1c7682169c320",
+    "meta": {
+      "category": "sports",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "World Athleticsとロシア陸上競技連盟の訴訟に関する経済的分析で、ロシアが当事者として関わる国際スポーツ紛争が主題であり、専門家の見積もりという限定的な見解が含まれている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Несущая стена обрушилась в школе в Новомосковске. Видео",
+    "link": "https://www.rbc.ru/society/01/12/2026/6b0e72a526bbcea2083d3e29",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア南部トゥーラ州の学校建物の壁崩落事故に関する事実報道であり、官公庁の発表と知事のコメントに基づいており、評価的表現はほぼなく、ロシア国内の事件を直接報道している。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Трамп удивился стоимости подписанного им закона на $1,4 трлн",
+    "link": "https://www.rbc.ru/rbcfreenews/6ad673326fd0a2f4e6bb9546",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の農業法案に関する報道であり、トランプ大統領の発言と政策効果の見通しに対する記者の指摘を含むため中立性がやや欠ける一方、ロシアとの関わりはない。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В Петербурге во время рейда задержали 56 подростков",
+    "link": "https://www.rbc.ru/society/09/11/2026/6af1a74d9c53098928b20b70",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "サンクトペテルブルク警察が実施した摘発作戦の事実報道で、検挙数や違反内容などの客観的データが中心となっており、事務的かつ中立的に記述されている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин надеется, что удастся выстраивать отношения с критиками стиля поведения РФ",
+    "link": "https://www.interfax.ru/russia/1138790",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア大統領の国際外交姿勢に関する発言報道で、事実中心だが引用された発言に評価的なトーンが含まれており、ロシア側の見解が中心である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин заявил, что под контролем Украины в ДНР находится уже меньше 8% территории",
+    "link": "https://www.interfax.ru/russia/1138794",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 5,
+      "reason": "ウクライナ領土の«解放»という肯定的評価を含むロシア大統領の一方的な主張を中心とした記事で、事実検証を欠いた戦争報道である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин заявил, что не отключался от G20, трансляцию прервали организаторы",
+    "link": "https://www.interfax.ru/russia/1138795",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "プーチン大統領のG20サミット出席に関する発言を報道した記事で、事実中心だが速報的な内容であり、ロシア政府の主張を直接伝えている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Президенты Франции и Ирана обсудили по телефону ситуацию на Ближнем Востоке",
+    "link": "https://www.interfax.ru/world/1138798",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "フランスとイランの大統領による中東情勢の電話協議についての事実報道で、両首脳の発言を並列記載しており、評価的表現が最小限だが、ロシアとの直接的な関わりはない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Саддам Хафтар возглавил Ливийскую национальную армию",
+    "link": "https://www.interfax.ru/world/1138801",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "リビアの軍事指導部の権力移譲に関する事実報道であり、ロシアとの直接的な関わりはなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "ЦСКА обыграл \"Локомотив\" в 800-м матче тренера Никитина в КХЛ",
+    "link": "https://www.sport-interfax.ru/1138805",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "モスクワのアイスホッケーKHL試合結果を事実中心で報道しており、感情的表現がなく、ロシア国内のスポーツが話題の中心である。"
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Interfax",
+    "title": "ЦСКА обыграл \"Локомотив\" в 800-м матче тренера Никитина в КХЛ",
+    "link": "https://www.sport-interfax.ru/1138805",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "モスクワのアイスホッケーKHL試合結果を事実中心で報道しており、感情的表現がなく、ロシア国内のスポーツが話題の中心である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Холодная луна»: последнее и самое яркое суперлуние 2026 года",
+    "link": "https://www.bbc.com/russian/articles/c9x22lx4jxeno?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 1,
+      "reason": "天文学的な現象である2026年のスーパームーンについての事実報道であり、ロシアとの直接的な関連はない"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "ООН временно возглавит Кэтрин Поллард. Она станет первой женщиной на этом посту за всю историю организации (но, видимо, ненадолго)",
+    "link": "https://meduza.io/news/2026/12/24/oon-vremenno-vozglavila-ketrin-pollard-ona-stanet-pervoy-zhenschinoy-na-etom-postu-za-vsyu-istoriyu-organizatsii",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "国連事務総長の一時的な交代という国際政治ニュースであり、ロシアとの直接的な関わりがなく、事実中心で中立的な報道"
+    }
+  }
+]
