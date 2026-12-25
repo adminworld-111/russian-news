@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Kommersant_Culture",
+    "title": "Прокатная семерка // Что посмотреть в кино в последние выходные года",
+    "link": "https://www.kommersant.ru/doc/9224303",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア映画の映画評論家による作品紹介記事で、事実的な説明と批評家の見解を引用した標準的な文化記事"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Российских ИИ-помощников предложили внести в список ПО для предустановки",
+    "link": "https://www.rbc.ru/technology_and_media/26/10/2026/6adc928009a30fd51b0e8461",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア政府がAIアシスタントのプリインストール施策を提案する国内経済政策についての事実中心の報道であり、ロシアのデジタル産業育成と技術主権を巡る重要な施策を扱っている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Минздрав РФ предложил новый порядок оформления больничных для часто болеющих граждан",
+    "link": "https://www.interfax.ru/russia/1139002",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア保健省が頻繁に病気休暇を取得する国民向けの新しい病欠手続きを提案したという、ロシア国内の社会政策に関する事実中心の報道"
+    }
+  }
+]

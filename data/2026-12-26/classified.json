@@ -1,0 +1,290 @@
+[
+  {
+    "source": "BBC",
+    "title": "«Мы постоянно в боевой готовности». Как в прифронтовых Сумах в первый день перемирия готовились встретить Рождество",
+    "link": "https://www.bbc.com/russian/articles/cq4ggm4m7y0lo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "停戦期間中のウクライナ軍の前線での活動を描写した記事で、ウクライナ側の視点が中心だが、ロシア軍の存在と対立構造は客観的に記述されており、戦争に関わる制裁や交渉ではなく戦闘状況が主題である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Что мы узнали о потерях России в Украине за 2026 год?",
+    "link": "https://www.bbc.com/russian/articles/cq700498z68do?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ウクライナでのロシア軍の戦死者に関する統計的・分析的な報道であり、事実中心で評価的表現は少なく、背景情報や傾向分析が豊富であるため、ロシア関連の戦争記事として高い学習価値がある。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "В тени взрыва в Бариче и на фоне арестов чиновников: чего ждать от президентских выборов в Сербии",
+    "link": "https://www.bbc.com/russian/articles/c68xxp52qxrwo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "セルビアの大統領選挙と政権交代を背景説明付きで報道する記事であり、ロシアとの関わりはない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Организм справится сам? Насколько на самом деле вредны новогодние застолья для нашего питания и физической формы",
+    "link": "https://www.bbc.com/russian/articles/cm20064497z7o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "新年の食べ過ぎが健康に与える影響について、専門家の見解を交えた健康・生活情報の記事であり、ロシア国内の特有の問題というより国際的な話題だが、ロシアの読者にも関連性がある。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«По просьбе военачальников и воинов». РПЦ канонизировала Александра Суворова",
+    "link": "https://www.bbc.com/russian/articles/c6gmm97l3k0po?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア正教会によるスヴォーロフの列聖という国内宗教・文化事件を報道しており、政府やプーチン大統領の関与が明記されるなど政治的背景が含まれ、やや制度的な正当化論述が目立つ。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Технологии не должны затмевать свет человечности». Король Карл III выступил с рождественским обращением",
+    "link": "https://www.bbc.com/russian/articles/cm933gg37vdzo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "イギリス国王のクリスマスメッセージについての報道で、ロシアとの関わりがなく、事実報道中心だが短い速報的性質が強い"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Трамп пообещал передать Украине ракеты-перехватчики Patriot (но не уточнил, когда). Зеленский обвинял США в намеренной задержке поставок",
+    "link": "https://meduza.io/news/2026/12/25/tramp-poobeschal-peredat-ukraine-rakety-perehvatchiki-patriot-no-ne-utochnil-kogda-zelenskiy-obvinyal-ssha-v-namerennoy-zaderzhke-postavok",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "ウクライナへの防空ミサイル供給という軍事支援が主題であり、ゼレンスキーの米国非難という一方的な見解が含まれているため中立性は中程度だが、背景と政治的対立構図が示されており学習価値は高い"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Петербурге полиция провела облаву на подростков, задержаны более 50 человек. Такие же рейды проходили в Москве на Китай-городе",
+    "link": "https://meduza.io/news/2026/12/25/v-peterburge-politsiya-provela-oblavu-na-podrostkov-zaderzhany-bolee-50-chelovek-takie-zhe-reydy-prohodili-v-moskve-na-kitay-gorode",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア（ペテルブルク）の警察による未成年者の一斉検査という社会的事件を、事実ベースで報道しているが、速報的で詳細な背景分析に乏しい"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Война. 1766-й день. Второй день рождественского перемирия. Россия и Украина обвиняют друг друга в нарушениях, но массированных ударов нет",
+    "link": "https://meduza.io/feature/2026/12/25/voyna",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア・ウクライナ戦争の日次記録で、戦闘状況を報道する中心的な記事だが、冒頭で「戦争が終わることを望む」という感情的な表現が含まれており、完全な事実中心の報道とは言い難い"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«После ливня — чистота». Вышел новый альбом Tequilajazzz — первый, записанный в эмиграции",
+    "link": "https://meduza.io/feature/2026/12/25/posle-livnya-chistota-vyshel-novyy-albom-tequilajazzz-pervyy-zapisannyy-v-emigratsii",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアの音楽グループの新作アルバムリリースに関する文化ニュースで、戦争による亡命の背景を含むが、基本的に事実に基づいた報道である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Spotify начал отменять премиум-подписки россиян",
+    "link": "https://meduza.io/news/2026/12/25/spotify-nachal-otmenyat-premium-podpiski-rossiyan",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシア向けのSpotifyプレミアム購読の取り消しについて、事実ベースで報道しており、背景情報（2022年のサービス停止）も含まれているが、比較的短い速報形式である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Южной Корее сотрудники центрального банка вышли на протест против переноса штаб-квартиры из Сеула. Двое членов профсоюза публично побрились налысо",
+    "link": "https://meduza.io/news/2026/12/25/v-yuzhnoy-koree-sotrudniki-tsentralnogo-banka-vyshli-na-protest-protiv-perenosa-shtab-kvartiry-iz-seula-dvoe-chlenov-profsoyuza-publichno-pobrilis-nalyso",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "韓国の中央銀行職員によるストライキ・抗議活動についての報道であり、ロシアとの関わりがほぼないため"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Умерла пострадавшая при пожаре в ресторане «Батлер»",
+    "link": "https://www.rbc.ru/society/25/12/2026/6b2ea3f9909b34e688e08380",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "モスクワのレストラン火災による犠牲者の死亡を報じた速報記事で、事実中心だが情報量が限定的"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "FT раскрыла, сколько страны переплатили за энергоресурсы из-за конфликтов",
+    "link": "https://www.rbc.ru/economics/21/12/2026/6b2867e404cb484000411076",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 2,
+      "reason": "国際エネルギー市場への紛争の経済的影響を客観的データに基づき報道しており、ロシアは直接的な当事者ではなく背景情報の一部として言及されている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Российских ИИ-помощников предложили внести в список ПО для предустановки",
+    "link": "https://www.rbc.ru/technology_and_media/26/10/2026/6adc928009a30fd51b0e8461",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア政府がAIアシスタントのプリインストール施策を提案する国内経済政策についての事実中心の報道であり、ロシアのデジタル産業育成と技術主権を巡る重要な施策を扱っている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Батраков вошел в список Footmercato 50 лучших футболистов мира до 22 лет",
+    "link": "https://www.rbc.ru/sport/23/11/2026/6b0473663a01415f22cd7487",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 3,
+      "reason": "ロシア人サッカー選手の国際的な評価ランキング入選という事実報道で、背景情報も限定的な速報的記事である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "«Яндекс» выступил за свободу выбора ИИ-моделей после инициативы Минцифры",
+    "link": "https://www.rbc.ru/education/23/12/2026/6b21137f258c65b253e32771",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアのIT企業ヤンデックスが政府のAI政策提案に対する見解を述べた経済・産業政策に関する記事で、事実中心の報道であり、ロシア国内のAI産業が話題の中心"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "ЦБ с января увеличит лимит пополнения счета цифрового рубля до 1 млн руб. в месяц",
+    "link": "https://www.interfax.ru/business/1138984",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア中央銀行によるデジタルルーブルの送金限度額引き上げに関する政策発表で、事実中心の報道であり、ロシア経済制度の重要な動向を扱っている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Ремонтные работы в остающихся без тепла домах в Дудинке стартуют уже в пятницу",
+    "link": "https://www.interfax.ru/russia/1138994",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の暖房システム障害への対応状況を報じた事務的な記事で、事実中心だが情報量が限定的"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Рубль на \"Мосбирже\" немного подорожал к юаню при сниженной активности рынка",
+    "link": "https://www.interfax.ru/business/1138995",
+    "meta": {
+      "category": "economy",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの外国為替市場における日々の相場変動を、事実的かつ評価的表現なく報道した短い経済速報である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Минпромторг предложил смягчить предельную долю торговых сетей на уровне муниципалитетов",
+    "link": "https://www.interfax.ru/russia/1138999",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの商務産業省が食品小売業の市場支配に関する規制緩和案を提出した経済政策ニュースで、事実報道が中心だが制度背景の説明があり、ロシア国内経済が話題の中心である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Что произошло за день: пятница, 25 декабря",
+    "link": "https://www.interfax.ru/russia/1139000",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の複数の日常的事象をまとめた速報記事であり、事実報道が中心だが、ウクライナ侵攻関連の数値提示など一定の視点が反映されている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Минздрав РФ предложил новый порядок оформления больничных для часто болеющих граждан",
+    "link": "https://www.interfax.ru/russia/1139002",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア保健省が頻繁に病気休暇を取得する国民向けの新しい病欠手続きを提案したという、ロシア国内の社会政策に関する事実中心の報道"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Прокатная семерка // Что посмотреть в кино в последние выходные года",
+    "link": "https://www.kommersant.ru/doc/9224303",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア映画の映画評論家による作品紹介記事で、事実的な説明と批評家の見解を引用した標準的な文化記事"
+    }
+  }
+]
