@@ -1,0 +1,182 @@
+[
+  {
+    "source": "BBC",
+    "title": "«Рождественское перемирие» между Россией и Украиной завершилось. Как прошел второй день",
+    "link": "https://www.bbc.com/russian/articles/cwy88y383n8lo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシア・ウクライナ間の停戦交渉の終了とその経過を事実ベースで報道しており、両国の相互非難を等しく記載し、米軍の確認情報も中立的に記述している。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Просто потрясающе» или «чересчур сложно»? Что думают поклонники Гарри Поттера и критики о новом сериале",
+    "link": "https://www.bbc.com/russian/articles/c61mmrz973d5o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "新作ハリー・ポッター・シリーズに対するファンと評論家の意見を紹介する文化記事であり、事実中心で評価的表現は引用内に限定されており、ロシアとの関わりはほぼない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "От «Минотавра» до «Одиссеи»: 26 лучших фильмов 2026 года от кинокритиков Би-би-си",
+    "link": "https://www.bbc.com/russian/articles/c80449kex5zqo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "BBC映画批評家による2026年の最高の映画26本の選定リストであり、ロシア映画も1作品含まれているが、記事の中心は国際的な映画作品の紹介と評価である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Друзей не убивают». Как бездомные собаки вывели на улицу тысячи грузин",
+    "link": "https://www.bbc.com/russian/articles/c6rmmnnk07wro?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "society",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "グルジアの動物保護法改正に対する市民運動についての報道で、動物愛護に関連した社会問題が中心であり、ロシアとの関わりがほぼない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Армия Чада сообщила о гибели более 50 своих военных в боях с «Боко Харам»",
+    "link": "https://www.bbc.com/russian/articles/cr9ddp4ppx16o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "チャド軍とボコ・ハラムの国境紛争を報道した記事で、事実中心だが双方の死傷者数が並記されており、ロシアとは無関係である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Удары России по Украине сразу после «рождественского перемирия»: часть Киева без света и воды, в Днепре отключилось электричество",
+    "link": "https://www.bbc.com/russian/articles/cwkgg988p4nzo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシアによるウクライナへの軍事攻撃を直接報道した記事で、被害状況や数値は客観的だが、見出しに「クリスマス休戦直後」という文脈付けがあり若干の評価的ニュアンスを含む"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Рождественское перемирие закончилось. Россия возобновила ракетные удары. В Киеве — один погибший, 13 раненых. Город частично остался без воды",
+    "link": "https://meduza.io/news/2026/12/26/rozhdestvenskoe-peremirie-zakonchilos-rossiya-vozobnovila-raketnye-udary-v-kieve-11-ranenyh-gorod-chastichno-ostalsya-bez-vody",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナへのロシアのミサイル攻撃と被害状況を報じており、ロシア国防省の主張も引用されているが、被害の具体的記述が中心で、全体として事実報道的であるものの、ロシアの攻撃行為の記述が強調されている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "У берегов Кубы заметили американский военный корабль. По данным СМИ, администрация Трампа подготовила план военной операции на острове",
+    "link": "https://meduza.io/news/2026/12/26/u-beregov-kuby-zametili-amerikanskiy-voennyy-korabl-po-dannym-smi-administratsiya-trampa-podgotovila-plan-voennoy-operatsii-na-ostrove",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国とキューバ間の軍事的緊張を事実ベースで報じているが、見出しで「軍事作戦計画」という評価的な表現を含んでいます"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Эльдар Джарахов перечислил миллион рублей на помощь пострадавшим от насилия. До него сделать пожертвование пытался Артемий Лебедев — фонды отказались от денег",
+    "link": "https://meduza.io/news/2026/12/26/eldar-dzharahov-perechislil-million-rubley-na-pomosch-postradavshim-ot-nasiliya-do-nego-sdelat-pozhertvovanie-pytalsya-artemiy-lebedev-fondy-otkazalis-ot-deneg",
+    "meta": {
+      "category": "society",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの有名ブロガーによる暴力被害者支援への寄付という社会問題を扱う記事で、ブロガーの発言は感情的だが記事自体は事実報道が中心"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Лидер президентской гонки в Сербии назвал «аморальными» попытки обвинить Россию во взрыве на оборонном заводе в Бариче",
+    "link": "https://meduza.io/news/2026/12/26/lider-prezidentskoy-gonki-v-serbii-nazval-amoralnymi-popytki-obvinit-rossiyu-vo-vzryve-na-oboronnom-zavode-v-bariche",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "セルビア大統領候補の発言を中心に、バリチ工場爆発に関するロシア関与の疑惑について報道しており、候補者の評価的表現が含まれているが、事実ベースの報道である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Last Christmas» побила рекорд «Богемской рапсодии». Песня в третий раз возглавила рождественский хит-парад Великобритании (кстати, в год выхода ей это не удалось)",
+    "link": "https://meduza.io/news/2026/12/26/last-christmas-pobila-rekord-bogemskoy-rapsodii-pesnya-v-tretiy-raz-vozglavila-rozhdestvenskiy-hit-parad-velikobritanii-kstati-v-god-vyhoda-ey-eto-ne-udalos",
+    "meta": {
+      "category": "culture",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 1,
+      "reason": "イギリスのクリスマスチャートでの曲のランキング記録を事実中心で報道した記事で、ロシアとの関わりがない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Аракчи призвал сохранить внутренний мир в Ираке",
+    "link": "https://www.interfax.ru/world/1139110",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "イラン外相がイラクの安定維持を求める外交的発言の報道であり、事実中心で評価的表現は少ないが、速報的で内容が限定的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Хуситы сообщили об ударах по электростанциям в районе Эр-Рияда",
+    "link": "https://www.interfax.ru/world/1139112",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "フーシ派によるサウジアラビアへの軍事攻撃を事実中心に報道した記事で、ロシアとの関わりはほぼない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "\"Лада\" обыграла \"Торпедо\" и прервала серию из девяти поражений в КХЛ",
+    "link": "https://www.sport-interfax.ru/1139115",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内のKHL（コンチネンタルホッケーリーグ）の試合結果を事実中心で報道した速報で、ロシアの主要なスポーツリーグが話題の中心である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Опасения из-за ИИ и кибератак подстегнули спрос на оружие в США",
+    "link": "https://www.interfax.ru/world/1139121",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の銃火器需要の増加を報じた経済記事であり、政治的不確実性やAI・サイバー攻撃への懸念が原因として挙げられているため、やや評価的だがロシアとの関わりはほぼない"
+    }
+  }
+]
