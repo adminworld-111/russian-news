@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Meduza",
+    "title": "В Москве приземлился правительственный борт из Словакии. Кто прилетел — пока неясно (но вероятно, это Фицо)",
+    "link": "https://meduza.io/news/2026/12/27/v-moskve-prizemlilsya-pravitelstvennyy-bort-iz-slovakii-kto-priletel-poka-neyasno-no-veroyatno-eto-fitso",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "スロヴァキア首相のモスクワ訪問に関する速報であり、事実に基づいた報道だが、見出しで「おそらくフィツォ」と推測を入れており、わずかな不確実性の表現がある"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Экипаж МКС заменил сломанный насос на американском сегменте станции",
+    "link": "https://www.interfax.ru/world/1139246",
+    "meta": {
+      "category": "science",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 1,
+      "reason": "国際宇宙ステーションの修理作業に関する事実報告で、ロシアの関与がなく、米国とカナダの宇宙機関による技術的な内容である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Корейская кухня невероятно популярна по всему миру — но в самой Корее переживает не лучшие времена",
+    "link": "https://www.bbc.com/russian/articles/cmkggxx5j44xo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "韓国国内の飲食業界の経営困難を、実例を交えて報道した記事で、ロシアとの直接的な関係はない"
+    }
+  }
+]

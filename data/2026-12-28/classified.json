@@ -1,0 +1,290 @@
+[
+  {
+    "source": "BBC",
+    "title": "Напряженность вокруг Кубы: США направили в район острова самолеты-заправщики и плавучую базу",
+    "link": "https://www.bbc.com/russian/articles/cjqll5n74q4vo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国とキューバの軍事的緊張に関する記事であり、米国高官の一方的な評価的発言が引用されているが、事実ベースの報道が中心で、ロシアとは関係がない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "В Израиле в столкновениях с демонстрантами ранены десятки полицейских",
+    "link": "https://www.bbc.com/russian/articles/c8lyyewe1r2no?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "イスラエルの国内政治に関連した警察との衝突事件であり、ロシアとの関わりがなく、事実報道が中心だが双方の行動が対比的に記述されている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Умерла заслуженный тренер по фигурному катанию Татьяна Тарасова",
+    "link": "https://www.bbc.com/russian/articles/cw8dd946lm9qo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "sports",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの著名なフィギュアスケート指導者タチヤナ・タラソワの訃報を、公式な事実情報のみで伝える速報記事である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Корейская кухня невероятно популярна по всему миру — но в самой Корее переживает не лучшие времена",
+    "link": "https://www.bbc.com/russian/articles/cmkggxx5j44xo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "韓国国内の飲食業界の経営困難を、実例を交えて報道した記事で、ロシアとの直接的な関係はない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Зеленский заявил, что ВСУ впервые ударили по России украинской баллистикой. Что об этом известно",
+    "link": "https://www.bbc.com/russian/articles/cwkggr47nd3vo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナ大統領の発表を中心に報道しており、ロシアの反応や検証情報が限定的で、一方的な記述となっているため中立性は中程度だが、戦争の具体的な軍事作戦を詳しく報道する教材価値のある記事である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "СМИ сообщают, что в обмен на бразильскую футболистку в Россию экстрадирован шпион-нелегал Сергей Черкасов. Он пытался устроиться в МУС",
+    "link": "https://www.bbc.com/russian/articles/cdjny03v97wo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "スパイ交換という国際的な政治事件を報道しており、ロシアが主要な当事者として関わるが、«агента»や«нелегала»といった評価的用語が含まれているため中立性は完全ではない"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Украина запустила беспилотники по Краснодарскому краю, под удар попали два военных аэродрома. В Брянской области ракетами атакован завод",
+    "link": "https://meduza.io/news/2026/12/27/ukraina-zapustila-bespilotniki-po-krasnodarskomu-krayu-pod-udar-popali-dva-voennyh-aerodroma-v-bryanskoy-oblasti-raketami-atakovan-zavod",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ウクライナによるドローンと巡航ミサイル攻撃という武力紛争が中心で、ロシア国内の被害状況を事実ベースで報道しており、一方的な表現は少ないが速報的な内容"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "США перебросили 22 самолета со всей страны во Флориду — поближе к Кубе. Накануне неподалеку от острова заметили американский военный корабль",
+    "link": "https://meduza.io/news/2026/12/27/ssha-perebrosili-22-samoleta-so-vsey-strany-vo-floridu-poblizhe-k-kube-nakanune-nepodaleku-ot-ostrova-zametili-amerikanskiy-voennyy-korabl",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国とキューバ間の軍事的緊張に関する報道であり、ロシアとの直接的な関わりはなく、事実ベースの記事であるが、ロシア学習教材としての価値は限定的である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Губернатор Красноярского края заявил, что во время коммунальной аварии в Дудинке люди были «не организованы» и не открывали двери квартир",
+    "link": "https://meduza.io/news/2026/12/27/gubernator-krasnoyarskogo-kraya-zayavil-chto-vo-vremya-kommunalnoy-avarii-v-dudinke-lyudi-byli-ne-organizovany-i-ne-otkryvali-dveri-kvartir",
+    "meta": {
+      "category": "incident",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア南シベリアの地域でパイプ破裂事故が発生し、知事が被災者の「組織化されていなさ」を批判する発言を引用しているが、当局側の言い分のみが強調され、被災者側の視点が不足しており、一方的な報道となっている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Умерла Татьяна Тарасова",
+    "link": "https://meduza.io/news/2026/12/27/umerla-tatyana-tarasova",
+    "meta": {
+      "category": "society",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの著名なフィギュアスケート指導者の訃報であり、事実中心で評価的表現がなく、ロシア国内の人物に関する速報である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Путин во время «прямой линии» забыл слова гимна. Уже две недели Кремль занимается демедж-контролем — и никак не может остановиться. Теперь президент увидел в строчке своего сочинения «что-то от молитвы»",
+    "link": "https://meduza.io/feature/2026/12/27/putin-vo-vremya-pryamoy-linii-zabyl-slova-gimna-uzhe-dve-nedeli-kreml-zanimaetsya-demedzh-kontrolem-i-nikak-ne-mozhet-ostanovitsya",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "プーチン大統領の国歌忘却とその後の説明に関する報道だが、見出しと記事構成から事実より批判・皮肉的なトーンが強く、2週間にわたる«демедж-контроль»という評価的表現が記事の基調をなしている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Москве приземлился правительственный борт из Словакии. Кто прилетел — пока неясно (но вероятно, это Фицо)",
+    "link": "https://meduza.io/news/2026/12/27/v-moskve-prizemlilsya-pravitelstvennyy-bort-iz-slovakii-kto-priletel-poka-neyasno-no-veroyatno-eto-fitso",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "スロヴァキア首相のモスクワ訪問に関する速報であり、事実に基づいた報道だが、見出しで「おそらくフィツォ」と推測を入れており、わずかな不確実性の表現がある"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Неразбериха в Дудинке. Захват активов. Умерла Тарасова. Главное за день",
+    "link": "https://www.rbc.ru/tv/27/12/2026/6b3151806273cd14760cbcc3",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の複数の事件（ウクライナによる砲撃、暖房システム障害、著名人の訃報）をまとめた速報記事であり、事実報道が中心だが、政府高官の対応や発言が含まれており、やや公式寄りの書きぶりである。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Аэропорт в польском Люблине временно закрывали из-за работы ПВО",
+    "link": "https://www.rbc.ru/politics/25/11/2026/6b06ff1576b4eed1329dada0",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 2,
+      "reason": "ウクライナへの攻撃に対するポーランドの防空システム稼働に関する事実報道であり、ロシアとの直接的な関わりは限定的だが、ロシアの軍事行動が背景にある"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Глава Gucci заявила об обмане покупателей при продаже сумок",
+    "link": "https://www.rbc.ru/rbcfreenews/69e0bcf39a79472c3be5553e",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イタリアのファッションブランドGucci の原材料費削減と価格引き上げに関する経済ニュースであり、ロシアとの直接的な関わりがない。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Даниил Медведев проиграл на старте «Турнира шести королей» в Эр-Рияде",
+    "link": "https://www.rbc.ru/sport/11/12/2026/6b130fa64c0e357dd9a0e6ec",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 3,
+      "reason": "テニスの試合結果を事実的に報道した記事で、ロシア選手が参加する国際大会の速報である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Глава Kawasaki счел бессмысленной «гонку гуманоидов»",
+    "link": "https://www.rbc.ru/technology_and_media/08/09/2026/6a9f92fd639a31f79d6dc39d",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "川崎重工のCEOによるヒューマノイドロボットの実用性に関する見方を報道した記事で、事実中心の報道であり、ロシアとの関わりはほぼない。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "FT рассказала о катастрофических разливах нефти в Ормузском проливе",
+    "link": "https://www.rbc.ru/politics/15/12/2026/6b20e88b92e19bdefc057cd8",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "ホルムズ海峡での米国とイスラエルのイランに対する軍事作戦とイランの報復攻撃が中心であり、武力紛争に関わる話題であるため戦争に分類されるが、イラン側の環境被害評価を「過激な」と解釈させる«катастрофический»の用語やイラン側の行動を正当化するような文脈構成が見られ、やや一方的な表現がある。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "В Белгородской области из-за атак повреждены инфраструктурный и социальный объекты",
+    "link": "https://www.interfax.ru/russia/1139235",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア領内への無人機攻撃による被害報告で、事実中心だが被害の詳細列挙が中心であり、論点や背景が限定的である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Что произошло за день: воскресенье, 27 декабря",
+    "link": "https://www.interfax.ru/russia/1139237",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "ロシア国内の日常的な事件・事故（暖房復旧、著名人の死去、天候予報）と国際ニュースを機械的に羅列した速報形式で、事実中心だが情報量は限定的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Дополнительные ограничения введены в аэропорту Геленджика",
+    "link": "https://www.interfax.ru/russia/1139240",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア南部のゲレンジク空港における航空機の発着制限措置についての事実報道であり、感情的表現がなく事務的に報告されている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "МЮ покинул зону вылета из АПЛ",
+    "link": "https://www.sport-interfax.ru/1139244",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 1,
+      "reason": "イングランドプレミアリーグの試合結果報道であり、ロシアとの関わりがなく、事実情報のみの短い速報である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Экипаж МКС заменил сломанный насос на американском сегменте станции",
+    "link": "https://www.interfax.ru/world/1139246",
+    "meta": {
+      "category": "science",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 1,
+      "reason": "国際宇宙ステーションの修理作業に関する事実報告で、ロシアの関与がなく、米国とカナダの宇宙機関による技術的な内容である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "В Израиле Нетаньяху предложили вновь войти в правительство",
+    "link": "https://www.interfax.ru/world/1139249",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "イスラエルの政治的対立を報じた記事で、ロシアとの関わりはなく、政党指導者の発言に「不誠実だ」という評価的表現が含まれている。"
+    }
+  }
+]
