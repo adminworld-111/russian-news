@@ -1,0 +1,278 @@
+[
+  {
+    "source": "BBC",
+    "title": "Трамп пошел по пути ограниченного удара по Кубе. Что будет дальше, пока неясно",
+    "link": "https://www.bbc.com/russian/articles/cw2441p9r7z5o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国のキューバ攻撃を報じた記事で、トランプの判断に「不明確さ」と「困難さ」を指摘し、批判的なトーンが見られるため中立性は低いが、背景と複数の視点を含む分析的な内容である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Пингвин с уникальным голосом и насекомое, «похожее на Тейлор Свифт»: животные, которых до 2026 года наука не знала",
+    "link": "https://www.bbc.com/russian/articles/cm6229lgy2d4o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "2026年までに科学が発見した新種動物についての報道で、事実中心の記事であり、ロシアとの関わりはほぼなく、ボリビアなど他地域の生物学的発見が主題である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Трамп заявил, что дроны и оружие Кубы угрожают США. Согласны ли с ним эксперты?",
+    "link": "https://www.bbc.com/russian/articles/c6z99n5zl7llo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国とキューバ間の軍事的緊張に関する記事で、トランプ大統領の主張と専門家の見解を並置し、事実ベースの分析を試みている。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Папский двор взял на попечение щенка породы чау-чау по кличке Макс",
+    "link": "https://www.bbc.com/russian/articles/c5399vdl9ywmo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "バチカン関連の軽微な話題で、ロシアとの関わりがなく、事実報道中心だが教材価値は限定的。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Нетаниягу отказался освободить официальную резиденцию премьер-министра Израиля",
+    "link": "https://meduza.io/news/2026/12/29/netaniyagu-otkazalsya-osvobodit-ofitsialnuyu-rezidentsiyu-premier-ministra-izrailya",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 1,
+      "reason": "イスラエル国内の政権交代に関する報道であり、ロシアとの関わりがなく、事務的な権力移行の問題を扱った速報である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В 2026-м воздушную тревогу объявляли даже в Западной Сибири и за Полярным кругом. Главные снимки года — о том, как война, начатая Россией, пришла в Россию. Выбор фоторедакторов «Медузы»",
+    "link": "https://meduza.io/feature/2026/12/29/v-2026-m-vozdushnuyu-trevogu-ob-yavlyali-dazhe-v-zapadnoy-sibiri-i-za-polyarnym-krugom-glavnye-snimki-goda-o-tom-kak-voyna-nachataya-rossiey-prishla-v-rossiyu",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 5,
+      "reason": "ウクライナの対ロシア軍事作戦を「戦争がロシアに来た」という評価的フレーミングで報道しており、中立性が低いが、戦争の現地写真による多角的な記録としての教材価値は高い"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Войска РФ ударили по Запорожью. В общежитии разрушены два этажа. Есть погибшие",
+    "link": "https://meduza.io/news/2026/12/29/voyska-rf-udarili-po-zaporozhyu-v-obschezhitii-razrusheny-dva-etazha-est-pogibshie",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "ウクライナ領土へのロシア軍の攻撃と被害状況を事実ベースで報道しており、評価的表現は少ないが、速報的で詳細な背景情報に乏しい"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Бангладеш в беспорядках погибли 17 человек. Они начались, когда бывшая премьер Шейх Хасина, приговоренная к казни, попыталась вернуться в страну из Индии",
+    "link": "https://meduza.io/news/2026/12/29/v-bangladesh-v-besporyadkah-pogibli-17-chelovek-oni-nachalis-kogda-byvshaya-premier-sheyh-hasina-prigovorennaya-k-kazni-popytalas-vernutsya-v-stranu-iz-indii",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "バングラデシュの政治的騒乱による死傷事件の報道で、事実中心に事件の経過を説明しており、ロシアとの関わりがない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Российскую нефть Urals продают с максимальной с 2022 года скидкой",
+    "link": "https://meduza.io/news/2026/12/29/rossiyskuyu-neft-urals-prodayut-s-maksimalnoy-s-2022-goda-skidkoy",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシア産原油の価格下落という経済的事実を、具体的な数値データと専門家の分析に基づいて報道しており、評価的表現がほぼなく、ロシア経済に直接関わる内容である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Глава Генштаба Валерий Герасимов женился на своей бывшей любовнице — через месяц после того, как СМИ узнали, что она получила работу в Минобороны",
+    "link": "https://meduza.io/news/2026/12/29/glava-genshtaba-valeriy-gerasimov-zhenilsya-na-svoey-byvshey-lyubovnitse-cherez-mesyats-posle-togo-kak-smi-uznali-chto-ona-poluchila-rabotu-v-minoborony",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア軍指導部の個人的スキャンダルを報じる記事であり、利益相反や不透明な人事に対する暗示的な批判が含まれているが、ロシア国内の政治・権力構造に関わる内容である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Магнуса Карлсена не оказалось в топ-3 по итогам первого дня ЧМ по блицу",
+    "link": "https://www.rbc.ru/sport/16/12/2026/6b225eff588e51425ed7c8a1",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 2,
+      "reason": "ブリッツチェス世界選手権の初日結果を事実的に報道した記事で、ロシア選手の言及は最小限であり、ロシアとの関わりは薄い。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Заседание Совбеза ООН по Кубе, беспорядки в Бангладеш. Главное за день",
+    "link": "https://www.rbc.ru/tv/29/12/2026/6b32bfe4b1a2c6eefa0f9d1b",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア国内の複数の地域問題（ドゥディンカの公共サービス問題と連邦予算）についての事実報道であり、感情的表現は少なく、当局者の発言を引用する形で客観的に報じている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Axios узнал о согласовании США планов удара по Кубе весной 2026 года",
+    "link": "https://www.rbc.ru/politics/29/12/2026/6b33d0352148a4ecfc3c041a",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国とキューバ間の軍事紛争計画が話題の中心であり、記事は疑わしい情報源に基づいた一方的な報道となっており、ロシアとの直接的な関連はない"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "SpaceX объявила о разработке сети Lunarlink для связи с Луной",
+    "link": "https://www.rbc.ru/rbcfreenews/6a1104f49a79476a7d5e03bb",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "SpaceXの月通信システム開発の発表を事実ベースで報道した記事であり、ロシアとの関わりがほぼない宇宙技術ニュースです。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Wylsacom оценил влияние техсбора и мировых цен на стоимость электроники",
+    "link": "https://www.rbc.ru/politics/16/10/2026/6ad15c544737bce99dc6f375",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアの電子機器価格に関する経済記事で、テクノブロガーの見解を中心に報道されており、やや意見寄りだが、2027年の市場予測として実用的な情報を含む"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Саратовского министра уволили после жалобы на прямой линии Путина",
+    "link": "https://www.rbc.ru/rbcfreenews/6b1a09a3b2f1661b96eb4fc2",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の地域行政における人事異動を事実ベースで報道しており、プーチン直談判番組での市民の訴えが契機となった官僚の更迭という政治的な展開を扱っている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Сингапурский оператор лотерей Singapore Pools стал жертвой крупной кибератаки",
+    "link": "https://www.interfax.ru/world/1139663",
+    "meta": {
+      "category": "incident",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 1,
+      "reason": "シンガポール企業のサイバー攻撃事件を客観的に報道した速報で、ロシアとの直接的な関係がなく、事実の列挙が中心である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Два предприятия и объект инфраструктуры атакованы БПЛА в Белгородской области",
+    "link": "https://www.interfax.ru/russia/1139666",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア領内へのウクライナドローン攻撃という軍事行動を事実的に報道した短い速報記事であり、感情的表現は少ないが詳細な背景や論点は限定的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Axios анонсировал переговоры Вэнса с советником по нацбезопасности Израиля по теме Ирана",
+    "link": "https://www.interfax.ru/world/1139669",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国とイスラエルの高官会談に関する事実報道であり、ロシアとの直接的な関わりはなく、ニュース速報として標準的な価値である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Британия и Франция в ООН призвали к мирному решению разногласий между США и Кубой",
+    "link": "https://www.interfax.ru/world/1139673",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国とキューバ間の紛争に関する国連安保理での欧州各国の外交的立場を事実に基づいて報道しており、ロシアとの関わりはほぼない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Сотрудница ЗАЭС погибла в результате атаки беспилотника ВСУ",
+    "link": "https://www.interfax.ru/russia/1139677",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 4,
+      "reason": "ウクライナ軍によるザポロジェ原発職員への無人機攻撃を報じた記事で、ロシア当局の一方的な発表を中心に構成されており、被害者の詳細列挙など事実報道としての価値は限定的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Два человека госпитализированы после ДТП с автобусом и молоковозом в Липецкой области",
+    "link": "https://www.interfax.ru/russia/1139681",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア（リペツク州）での交通事故を事実中心に報道する速報記事で、感情的表現はなく客観的だが、情報量は限定的である。"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Ускользающее золото // Андрей Плахов к годовщине смерти Андрея Тарковского",
+    "link": "https://www.kommersant.ru/doc/9226286",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 5,
+      "russia": 5,
+      "reason": "ロシアの著名な映画監督アンドレイ・タルコフスキーの人生と家族背景を追悼記事として紹介しており、ロシア文化史における重要な人物の伝記的情報を提供する内容である。"
+    }
+  }
+]

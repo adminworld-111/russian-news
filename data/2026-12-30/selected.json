@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Kommersant_Culture",
+    "title": "Ускользающее золото // Андрей Плахов к годовщине смерти Андрея Тарковского",
+    "link": "https://www.kommersant.ru/doc/9226286",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 5,
+      "russia": 5,
+      "reason": "ロシアの著名な映画監督アンドレイ・タルコフスキーの人生と家族背景を追悼記事として紹介しており、ロシア文化史における重要な人物の伝記的情報を提供する内容である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Саратовского министра уволили после жалобы на прямой линии Путина",
+    "link": "https://www.rbc.ru/rbcfreenews/6b1a09a3b2f1661b96eb4fc2",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の地域行政における人事異動を事実ベースで報道しており、プーチン直談判番組での市民の訴えが契機となった官僚の更迭という政治的な展開を扱っている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Российскую нефть Urals продают с максимальной с 2022 года скидкой",
+    "link": "https://meduza.io/news/2026/12/29/rossiyskuyu-neft-urals-prodayut-s-maksimalnoy-s-2022-goda-skidkoy",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 4,
+      "reason": "ロシア産原油の価格下落という経済的事実を、具体的な数値データと専門家の分析に基づいて報道しており、評価的表現がほぼなく、ロシア経済に直接関わる内容である。"
+    }
+  }
+]
