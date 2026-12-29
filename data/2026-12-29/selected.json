@@ -1,0 +1,26 @@
+[
+  {
+    "source": "RBK",
+    "title": "Путин подписал закон о бесплатных прививках от ВПЧ",
+    "link": "https://www.rbc.ru/rbcfreenews/69537bb79a794750e6e42484",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の医療政策・予防接種制度に関する政府決定を事実中心に報道しており、ウイルス情報も客観的に記述されている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин подписал закон о повышении штрафов за неприменение контрольно-кассовой техники",
+    "link": "https://www.interfax.ru/russia/1139477",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の税務規制強化に関する政府施策の事実報道で、評価的表現が最小限であり、ロシア経済政策が中心である。"
+    }
+  }
+]

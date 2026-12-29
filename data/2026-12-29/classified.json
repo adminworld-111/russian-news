@@ -1,0 +1,266 @@
+[
+  {
+    "source": "BBC",
+    "title": "На выборах президента Сербии победил кандидат «Студенческого списка» Радомир Саичич",
+    "link": "https://www.bbc.com/russian/articles/c6wyy13d91w2o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "セルビアの大統領選挙結果を事実中心で報道しており、ロシアとの関わりはほぼない。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "США нанесли удар по Кубе. Трамп объявил об этом в соцсети Truth Social",
+    "link": "https://www.bbc.com/russian/articles/cq2eeg2dj9vmo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 1,
+      "reason": "米国大統領の一方的な発表に基づいた記事であり、キューバ側の見解や検証がなく、トランプ大統領の主張がそのまま報じられているため中立性が低い。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Экс-премьера Бангладеш Шейх Хасину не пустили на родину. Она намерена попытаться пересечь границу еще раз",
+    "link": "https://www.bbc.com/russian/articles/c9lyy5kglre3o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "バングラデシュの政治的危機に関する事実報道であり、ロシアとの関わりがない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Зачем США нанесли удар по Кубе? Текстовая версия подкаста «Что это было»",
+    "link": "https://www.bbc.com/russian/articles/cmkggn6dp99eo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国とキューバ間の武力衝突が話題の中心であり、背景や論点を討論する価値ある内容だが、一部表現が推測的で中立性がやや低い"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Потому что это была угроза для Америки». Трамп и Рубио объяснили причины удара по Кубе",
+    "link": "https://www.bbc.com/russian/articles/cqpvvmg111r1o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国とキューバ間の軍事紛争が主題であり、ロシアとの関係性がないが、米政府指導部の一方的な正当化の発言を中心に報道されており中立性が低い。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Ростовской области и Ставропольском крае повреждены жилые дома после удара ВСУ, есть пострадавшие. Телеграм-каналы сообщают, что в Смоленской области атакован авиазавод",
+    "link": "https://meduza.io/news/2026/12/28/v-rostovskoy-oblasti-i-stavropolskom-krae-povrezhdeny-zhilye-doma-posle-udara-vsu-est-postradavshie-telegram-kanaly-soobschayut-chto-v-smolenskoy-oblasti-atakovan-aviazavod",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ウクライナのドローン攻撃によるロシア複数地域への被害報告で、地方知事の公式発表に基づく事実中心の報道であり、ロシア領土内での戦闘被害が直接的な話題である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Трамп предупредил о риске Третьей мировой войны из-за закона, ограничивающего поставки чипов в Китай. Он не подпишет документ, но позволит ему вступить в силу",
+    "link": "https://meduza.io/news/2026/12/28/tramp-predupredil-o-riske-tretiey-mirovoy-voyny-iz-za-zakona-ogranichivayuschego-postavki-chipov-v-kitay-on-ne-podpishet-dokument-no-pozvolit-emu-vstupit-v-silu",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国の対中チップ規制法を巡るトランプの警告が中心で、ロシア関連性は低いが、地政学的な緊張と米国政策の矛盾を示唆する国際政治として報道価値がある"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Россиян на Кубе призвали запастись едой и водой — и не подходить к военным объектам",
+    "link": "https://meduza.io/news/2026/12/28/rossiyan-na-kube-prizvali-zapastit-edoy-i-vodoy-i-ne-podhodit-k-voennym-ob-ektam",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 4,
+      "reason": "キューバの不安定な状況下でロシア大使館が自国民に対して発出した注意勧告についての事実報道であり、感情的表現は少なくロシアと直接関わる内容だが、速報的で詳細が限定的である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Президент Кубы обвинил США в «неоправданной атаке» под «клеветническим предлогом»",
+    "link": "https://meduza.io/news/2026/12/28/prezident-kuby-obvinil-ssha-v-neopravdannoy-atake-pod-klevetnicheskim-predlogom",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国とキューバの軍事紛争を報じた記事だが、キューバ大統領の発言を中心に「不当な攻撃」「中傷的な口実」といった評価的表現が強調されており、中立性が低い。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Появились фотографии разрушений в порту Гаваны после удара США",
+    "link": "https://meduza.io/news/2026/12/28/poyavilis-fotografii-razrusheniy-v-portu-gavany-posle-udara-ssha",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国によるキューバへの軍事攻撃が話題の中心で、トランプ大統領の一方的な主張とキューバ当局の反論が併記されており、やや評価的な表現があるが標準的な事実報道である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Трамп объяснил, зачем США атаковали Кубу. Он использовал излюбленный прием, которым оправдывают агрессию: якобы Куба могла атаковать Штаты. Максимально коротко. «Это была прямая угроза нашей стране. У них были торпеды!»",
+    "link": "https://meduza.io/feature/2026/12/28/tramp-popytalsya-ob-yasnit-zachem-ssha-napali-na-kubu-pereskazyvaem-maksimalno-korotko",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国によるキューバ攻撃を扱った記事だが、見出しで«якобы»（いわば）と防衛正当化を疑問視し、本文では一方的な米国の主張を引用するのみで、批判的な論調が明らかであり中立性に欠ける。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Роналду призвал «больших парней» собраться и остановить войны",
+    "link": "https://www.rbc.ru/sport/23/12/2026/6b2bf22599565effad7fe1f0",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 1,
+      "russia": 1,
+      "reason": "スポーツ選手の公開イベントでの平和訴求発言の報道であり、戦争終結に関する一般的な呼びかけを事実ベースで伝えているが、ロシアとの関連性がなく、短い速報的な内容"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Трамп напомнил Макрону о скором уходе после критики удара по Кубе",
+    "link": "https://www.rbc.ru/photoreport/28/12/2026/6b326de2770cab3dad113284",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国とフランスの政治指導者間の外交的対立を報道しているが、トランプの発言に含まれる皮肉的・挑発的な表現が記事の基調となっており、事実報道としての中立性が損なわれている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Эксперты оценили шансы США на смену власти на Кубе",
+    "link": "https://www.rbc.ru/rbcfreenews/6b32af3e66cc72786d2535a1",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 3,
+      "reason": "米国とキューバの関係について専門家の分析を報道しているが、米国政府の動機を批判的に解釈する表現が含まれており、やや一方的な見解が示されている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Путин подписал закон о бесплатных прививках от ВПЧ",
+    "link": "https://www.rbc.ru/rbcfreenews/69537bb79a794750e6e42484",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の医療政策・予防接種制度に関する政府決定を事実中心に報道しており、ウイルス情報も客観的に記述されている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Совбез ООН соберется 29 декабря по просьбе России из-за удара по Кубе",
+    "link": "https://www.rbc.ru/politics/28/12/2026/6b320fde7a75a2558769515c",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "米国によるキューバ攻撃を巡る国連安全保障理事会の召集について報道しており、ロシアと中国が«違法な武力行使»と評価しながらも、事実ベースの国際外交記事である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "В Армии обороны Израиля появились войска беспилотных систем",
+    "link": "https://www.interfax.ru/world/1139476",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イスラエル国防軍の新しい無人システム部隊の編成についての事実報道であり、ロシアとの直接的な関わりはない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин подписал закон о повышении штрафов за неприменение контрольно-кассовой техники",
+    "link": "https://www.interfax.ru/russia/1139477",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア国内の税務規制強化に関する政府施策の事実報道で、評価的表現が最小限であり、ロシア経済政策が中心である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин подписал закон о штрафах за уклонение от оформления трудового договора с работником",
+    "link": "https://www.interfax.ru/russia/1139482",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア大統領が労働契約の未登録に対する罰金制度に関する法律に署名した国内政治的なニュースで、事実中心の報道であるが制度の背景や意図についての説明が限定的である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин подписал закон о внесудебной блокировке продающих закись азота сайтов",
+    "link": "https://www.interfax.ru/russia/1139485",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア大統領が亜酸化窒素販売サイトの司法外ブロッキング法に署名した政治的法制度の変更に関する事実報道であり、感情的表現は少なく中立的だが、速報性が高く内容は比較的単純である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "СБ ООН по запросу РФ и КНР проведет экстренное заседание по Кубе во вторник",
+    "link": "https://www.interfax.ru/world/1139491",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアと中国が要請した国連安保理緊急会合の開催を報道する記事だが、ロシア外務省の声明に「違法な武力行使」「恐喝と挑発」といった評価的表現が含まれており、中立性がやや低い"
+    }
+  },
+  {
+    "source": "Kommersant_Culture",
+    "title": "Неназванные гости // Возвращение России на Венецианскую биеннале вызвало скандал",
+    "link": "https://www.kommersant.ru/doc/9207400",
+    "meta": {
+      "category": "culture",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシアのヴェネツィア・ビエンナーレ参加復帰を報道した文化記事であり、EUの批判や国際審査委員会の辞任といった一方的な見解が含まれているが、事実ベースの報道である。"
+    }
+  }
+]
