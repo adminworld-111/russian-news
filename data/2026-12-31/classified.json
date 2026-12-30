@@ -1,0 +1,290 @@
+[
+  {
+    "source": "BBC",
+    "title": "КНДР за год похитила $7 млрд в криптовалюте у зарубежных компаний, утверждают в Сеуле",
+    "link": "https://www.bbc.com/russian/articles/cwx22xdlye8do?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "北朝鮮によるサイバー攻撃事件を報道していますが、韓国情報機関の発表を主要情報源としており、北朝鮮の否定声明も記載されているため中立性は中程度です。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Чак Норрис, Клинт Иствуд, Татьяна Тарасова… Вспоминаем тех, кто ушел от нас в 2026 году",
+    "link": "https://www.bbc.com/russian/articles/c80447p7yzeko?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 2,
+      "reason": "2026年に亡くなった世界的著名人（映画俳優、音楽家、政治家など）を追悼する年末恒例の企画記事であり、事実中心で評価的表現は少ないが、ロシアの話題は一部（タタルスキーなど）に限定される"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "11-летний мальчик стал высшим духовным иерархом буддистов Монголии. Почему Китай недоволен?",
+    "link": "https://www.bbc.com/russian/articles/cj2004q71w9po?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "モンゴルの宗教指導者選出に関する政治的背景を報道した記事であり、ロシアとの関わりがない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Второй пилот авиакомпании Flydubai предстанет перед судом в ОАЭ по обвинениям в угоне самолета и терроризме",
+    "link": "https://www.bbc.com/russian/articles/c620094npyj1o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "アラブ首長国連邦の航空機乗っ取り未遂事件に関する報道で、公式声明に基づいた事実報道が中心だが、ロシアとの関わりはほぼない"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Доим как коров»: руководство Gucci оказалось в центре скандала из-за слов о богатых клиентах",
+    "link": "https://www.bbc.com/russian/articles/cm5yy63n64d7o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "高級ブランドの経営陣のスキャンダルについて、事実を報道しつつも«sумасшедшими»«доить как коров»といった刺激的な表現を見出しと本文冒頭に配置しており、やや感情的な報じ方がなされている。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Новогодний подарок». Российская активистка Юлия Емельянова, арестованная в Казахстане, смогла уехать во Францию",
+    "link": "https://www.bbc.com/russian/articles/cmp33y3ej8gdo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアの反体制活動家がカザフスタンから解放されてフランスに脱出した事件に関する政治的な記事で、基本的に事実報道だが引用された活動家の肯定的評価が含まれている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Яндекс» стал на 53% чаще передавать властям данные пользователей в 2026 году",
+    "link": "https://meduza.io/news/2026/12/30/yandeks-stal-na-53-chasche-peredavat-vlastyam-dannye-polzovateley-v-2026-godu",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの大手IT企業ヤンデックスのユーザーデータ開示に関する事実報告で、統計数字と比較分析が中心だが、見出しの「53%増加」という表現には若干の強調がある"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Трамп пообещал «освободить Кубу» и заявил, что Рубио ведет переговоры с властями острова от имени Вашингтона. Власти Кубы это отрицают",
+    "link": "https://meduza.io/news/2026/12/30/tramp-poobeschal-osvobodit-kubu-i-zayavil-chto-rubio-vedet-peregovory-s-vlastyami-ostrova-ot-imeni-vashingtona",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国とキューバ間の外交・政治紛争を報じており、トランプ大統領の発言と政策意図、キューバ当局の否定が事実ベースで記述されているが、「自由なキューバ」などの評価的表現が含まれ、ロシアとの関わりはほぼない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "На сайте «М.Видео» появились айфоны за 700-900 тысяч рублей. В магазине объяснили, что продавцы временно повысили цены, поскольку у них закончился товар",
+    "link": "https://meduza.io/news/2026/12/30/na-sayte-m-video-poyavilis-ayfony-za-700-900-tysyach-rubley-v-magazine-ob-yasnili-chto-prodavtsy-vremenno-povysili-tseny-poskolku-u-nih-zakonchilsya-tovar",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの大手家電量販店М.ВидеoにおけるiPhone価格高騰を報じた速報で、店舗の公式説明も記載されており、事実を客観的に伝える記事だが、情報量は限定的である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Австралийского писателя, который за 2026 год получил восемь литературных наград, обвинили в использовании ИИ",
+    "link": "https://meduza.io/news/2026/12/30/avstraliyskogo-pisatelya-kotoryy-za-2026-god-poluchil-vosem-literaturnyh-nagrad-obvinili-v-ispolzovanii-ii",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "オーストラリアの作家のAI使用疑惑に関する事件報道で、ロシアとの関連性がほぼなく、文学界のスキャンダルについて事実ベースで報じている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Французские военные не исключили, что будут перехватывать российские ракеты над Украиной. В Кремле это назвали «достаточно эскалирующим» заявлением",
+    "link": "https://meduza.io/news/2026/12/30/frantsuzskie-voennye-ne-isklyuchili-chto-budut-perehvatyvat-rossiyskie-rakety-nad-ukrainoy-v-kremle-eto-nazvali-dostatochno-eskaliruyuschim-zayavleniem",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 3,
+      "reason": "ロシアのウクライナ向けミサイル迎撃についてのフランスとNATOの検討が中心で、ロシア側の懸念を引用していますが、クレムリンの評価的表現「エスカレーション的」が含まれており、やや一方的な構成になっています"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Кремлевское «Движение первых» требовало от подрядчиков приглашать на встречи со школьниками спикеров со «славянской внешностью»",
+    "link": "https://meduza.io/news/2026/12/30/kremlevskoe-dvizhenie-pervyh-trebovalo-ot-podryadchikov-priglashat-na-vstrechi-so-shkolnikami-spikerov-so-slavyanskoy-vneshnostyu",
+    "meta": {
+      "category": "society",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシアの国家青年組織による差別的な採用基準が報道されており、事実報道だが批判的な文脈が含まれており、ロシア国内の社会問題が中心"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Что можно купить на фондовом рынке в качестве новогоднего подарка?",
+    "link": "https://www.rbc.ru/tv/30/12/2026/6b353f3339b1331c367d292d",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア株式市場への投資助言が中心で、市場の困難さを強調しつつも専門的な分析を提供しており、一部励ましの評価的表現が含まれている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Магнус Карлсен в десятый раз выиграл чемпионат мира по блицу",
+    "link": "https://www.rbc.ru/sport/22/11/2026/6b016530d20f5e42334e64ce",
+    "meta": {
+      "category": "sports",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 1,
+      "reason": "チェスの世界ブリッツ選手権の優勝者を報じた速報で、事実の列挙が中心であり、ロシアとの関わりは参加者の成績記載に限定される。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Fox узнал, что фото дронов Кубы добыла не разведка США, а люди в Гаване",
+    "link": "https://www.rbc.ru/tv/30/12/2026/6b34e621b31f1938bdb7a221",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "キューバの内部権力闘争とアメリカの対キューバ政策に関する情報であり、ロシアとの直接的な関係はなく、アメリカの高官の見方が中心となっているため。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Число погибших при атаке на Льгов выросло до 18",
+    "link": "https://www.rbc.ru/rbcfreenews/6a5e18f89a794768ae370550",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア領土内のウクライナ軍による攻撃による民間人被害を報告する記事であり、被害者の詳細を並列列挙することで悲劇性を強調する一方的な表現が目立つ"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Spiegel узнал о решении Писториуса скрыть от АдГ секретный военный план",
+    "link": "https://www.rbc.ru/politics/30/12/2026/6b351ca90f219ad692a7bfe0",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 3,
+      "reason": "ドイツの政治的分裂と機密文書管理の問題を扱った記事だが、特定政党に対する懸念を前提とした書き方がやや一方的であり、ロシアへの情報流出の可能性を含めて緊張感を持たせた表現になっている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Вернувшиеся из плена российские военные прибыли в Подмосковье",
+    "link": "https://www.rbc.ru/politics/30/12/2026/6b34f18cdbe450b05587c1df",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア兵捕虜の交換・帰還という戦争関連の事実報道であり、事実中心で評価的表現は少ないが、速報的で詳細な背景情報が不足している"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Хуситы заявили об ударе по электростанции в Эр-Рияде, портам Джидды и Джизана",
+    "link": "https://www.interfax.ru/world/1139875",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "フーシ派による攻撃の報告を中心とした戦闘関連の記事であり、フーシ派の発表に基づく説明が中心となっているため、一定の一方的性質がある。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Сотрудница ЗАЭС погибла и семеро ранены при ударе беспилотником по автобусу",
+    "link": "https://www.interfax.ru/world/1139877",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 4,
+      "reason": "ウクライナ軍によるザポロージャ原発職員への無人機攻撃という武力紛争が中心だが、ロシア側の被害報告が一方的に述べられている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Разведка США считает стабильным положение властей Кубы",
+    "link": "https://www.interfax.ru/world/1139880",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の情報機関がキューバ政権の安定性について評価しているという事実報道であり、ロシアはほぼ関係なく、米国とキューバの関係が主題である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Президент Грузии помиловал 296 человек",
+    "link": "https://www.interfax.ru/world/1139883",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "グルジア大統領による恩赦という国内政治の行為についての事務的報道であり、ロシアとの関わりはほぼない"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Два человека погибли при атаке дрона на машину в Белгородской области",
+    "link": "https://www.interfax.ru/russia/1139886",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ウクライナからとみられるドローン攻撃によるロシア・ベルゴロド州での民間人被害を、事実中心に報道した速報記事である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "ВСУ атаковали многоквартирный дом в Антраците в ЛНР",
+    "link": "https://www.interfax.ru/russia/1139889",
+    "meta": {
+      "category": "war",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 4,
+      "reason": "ウクライナ軍による攻撃を報道した記事だが、ロシア側の一方的な主張を伝え、ウクライナ軍を「ネオナチ」と表現するなど評価的言語を含んでおり、中立性が低い。"
+    }
+  }
+]

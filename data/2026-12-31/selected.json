@@ -1,0 +1,38 @@
+[
+  {
+    "source": "Meduza",
+    "title": "«Яндекс» стал на 53% чаще передавать властям данные пользователей в 2026 году",
+    "link": "https://meduza.io/news/2026/12/30/yandeks-stal-na-53-chasche-peredavat-vlastyam-dannye-polzovateley-v-2026-godu",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの大手IT企業ヤンデックスのユーザーデータ開示に関する事実報告で、統計数字と比較分析が中心だが、見出しの「53%増加」という表現には若干の強調がある"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Новогодний подарок». Российская активистка Юлия Емельянова, арестованная в Казахстане, смогла уехать во Францию",
+    "link": "https://www.bbc.com/russian/articles/cmp33y3ej8gdo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシアの反体制活動家がカザフスタンから解放されてフランスに脱出した事件に関する政治的な記事で、基本的に事実報道だが引用された活動家の肯定的評価が含まれている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Австралийского писателя, который за 2026 год получил восемь литературных наград, обвинили в использовании ИИ",
+    "link": "https://meduza.io/news/2026/12/30/avstraliyskogo-pisatelya-kotoryy-za-2026-god-poluchil-vosem-literaturnyh-nagrad-obvinili-v-ispolzovanii-ii",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "オーストラリアの作家のAI使用疑惑に関する事件報道で、ロシアとの関連性がほぼなく、文学界のスキャンダルについて事実ベースで報じている"
+    }
+  }
+]
