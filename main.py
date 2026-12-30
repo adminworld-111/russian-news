@@ -3,6 +3,7 @@
 # 作成：2026-11-01（Colab版 2026-10-31 時点のコードをもとに移植）
 # 更新：2026-11-27　文法問題に分野タグ（topic）を追加
 # 更新：2026-12-18    　前日（モスクワ時間）の記事から散らして選ぶ
+# 更新：2026-12-30　教材が1本もできなかった日は selected.json を保存しない（再実行で作り直せるように）
 #
 # 実行環境：GitHub Actions（毎朝自動で実行）
 # 実行方法：python main.py
@@ -523,17 +524,19 @@ def main():
         except Exception as e:
             print(f"→ エラーのため飛ばします（{type(e).__name__}：{e}）")
 
-    # selected.json は最後に保存する（これがあれば「今日の分は完成」という印になる）
-    save_json([public_info(a) for a in selected], "selected.json", date)
-
+# 2026/12/30更新
     print(f"\n{'=' * 60}\n■ まとめ（{date}）")
     for i, title, f_count, g_count in results:
         print(f"[{i}] 形式の問題 {f_count}件 / 正解が複数の可能性 {g_count}問 - {title[:40]}")
 
-    # 教材が1本もできなかったら、失敗として終わる（GitHub Actionsの画面に赤い印が付く）
+    # 教材が1本もできなかったら、selected.json を保存せずに失敗として終わる（GitHub Actionsの画面に赤い印が付く）
+    # selected.json がなければ「今日の分は未完成」と判断されるので、再実行すれば作り直せる
     if not results:
-        print("⚠ 教材が1本もできませんでした")
+        print("⚠ 教材が1本もできませんでした（selected.json は保存していないので、再実行すれば作り直せます）")
         sys.exit(1)
+
+    # selected.json は最後に保存する（これがあれば「今日の分は完成」という印になる）
+    save_json([public_info(a) for a in selected], "selected.json", date)
 
 # このファイルを直接実行したときだけ main() を動かす
 if __name__ == "__main__":
