@@ -1,0 +1,218 @@
+[
+  {
+    "source": "BBC",
+    "title": "Научная связь питания и настроения: может ли еда сделать нас счастливее?",
+    "link": "https://www.bbc.com/russian/articles/c6evvddzgyn1o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "食事と気分の科学的関連性についての教育的な記事で、ロシア国内の話題ではなくBBCの翻訳記事である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Кто такой Марко Рубио — сын кубинских иммигрантов, оказавшийся в центре внимания после ударов США по Гаване",
+    "link": "https://www.bbc.com/russian/articles/ckgee1ey3574o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 2,
+      "reason": "米国務長官マルコ・ルビオの経歴と政治的転変を中心に報じた記事で、ロシアは言及されているが主要な話題ではなく、事実ベースの記述が主体である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "В Турции автобус, следовавший в Грузию, упал с обрыва: более 20 погибших",
+    "link": "https://www.bbc.com/russian/articles/cq999pmmxje0o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "トルコでの観光バス転落事故についての速報であり、ロシアとの関わりがなく、事実中心だが情報量が限定的"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Доллар снова в моде, и даже Трампу это нравится. Почему закат американской валюты снова откладывается?",
+    "link": "https://www.bbc.com/russian/articles/ckjrr7d50zweo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "economy",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 1,
+      "reason": "米ドルの為替動向と経済的背景を分析する国際経済記事であり、ロシアとの直接的な関わりがなく、見出しのトーンが幾分評価的である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "По 1702 человека с каждой стороны. Россия и Украина завершили самый масштабный обмен пленными с начала войны",
+    "link": "https://www.bbc.com/russian/articles/cmn88v1732q2o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ウクライナとロシア間の大規模な捕虜交換という戦争関連事実を、主に数字と公式声明に基づいて報道している事実中心の記事である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Трамп обдумывает новые удары по Ирану, сообщают СМИ. Иран заявляет, что готов к бою",
+    "link": "https://www.bbc.com/russian/articles/ck5yygd28rr4o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国とイランの軍事紛争に関する記事であり、事実中心の報道だがロシアとの関わりがほぼない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Началось новогоднее перемирие между Россией и Украиной",
+    "link": "https://meduza.io/news/2026/12/31/nachalos-novogodnee-peremirie-mezhdu-rossiey-i-ukrainoy",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシア・ウクライナ間の停戦交渉という武力紛争が中心の記事だが、前回の違反事例の記述など一部の評価的表現があり、中立性が完全ではない"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Anthropic заявили, что предотвратили попытку взлома. В результате похожей атаки у Google похитили код ИИ-моделей",
+    "link": "https://meduza.io/news/2026/12/31/v-anthropic-zayavili-chto-predotvratili-popytku-vzloma-ranee-haker-pohitil-u-google-kod-ii-modeley",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国のAI企業への サイバー攻撃未遂の報道で、事実中心だが業界指導者の見解を含み、ロシアとの関わりがない。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В США запретили делать на рынках прогнозов ставки на войну и смерть людей",
+    "link": "https://meduza.io/news/2026/12/31/v-ssha-zapretili-delat-na-rynkah-prognozov-stavki-na-voynu-i-smert-lyudey",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国の新法案に関する事実報道であり、ロシアとの関わりがほぼなく、国際的な話題の中でも米国内政が中心"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Россия и Украина провели последний в 2026 году обмен пленными. Стороны передали друг другу по 350 человек",
+    "link": "https://meduza.io/news/2026/12/31/rossiya-i-ukraina-proveli-posledniy-v-2026-godu-obmen-plennymi-storony-peredali-drug-drugu-po-350-chelovek",
+    "meta": {
+      "category": "war",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 4,
+      "reason": "ロシア・ウクライナ間の捕虜交換という戦争関連の事実報道で、評価的表現はほぼなく、ロシアが主要当事者として関わる記事である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Война. 1772-й день. Началось новогоднее перемирие. Накануне ВСУ ударили по Льгову — погибли более 20 человек. Это крупнейшая атака на российский город за три года",
+    "link": "https://meduza.io/feature/2026/12/31/voyna",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "ウクライナ軍によるロシア都市への攻撃とロシア・ウクライナ間の停戦について報道しており、戦争が中心だが、読者の感情や意見の投稿を求めるなど編集的な要素が含まれている"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Телеканалы Украины и стран Балтии отказались от показа новогоднего концерта Венской филармонии из-за участия российского дирижера",
+    "link": "https://meduza.io/news/2026/12/31/telekanaly-ukrainy-i-stran-baltii-otkazalis-ot-pokaza-novogodnego-kontserta-venskoy-filarmonii-iz-za-uchastiya-rossiyskogo-dirizhera",
+    "meta": {
+      "category": "culture",
+      "neutrality": 2,
+      "value": 2,
+      "russia": 3,
+      "reason": "ウクライナとバルト三国の放送局がロシア人指揮者の参加に抗議してコンサート放映をボイコットした事実の報道だが、«инструментом влияния государства-агрессора»(侵略国家の影響力の道具)といった一方的な表現や政治的文脈が強調されており、中立性が低い"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Две жительницы Белгородской области пострадали из-за ударов ВСУ",
+    "link": "https://www.interfax.ru/russia/1139978",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ウクライナ軍の攻撃によるロシア領内の被害報告であり、戦争が話題の中心だが、事実報道的でありつつもロシア側の発表に基づく一方的な情報提示となっている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "\"Централизованная система сбора информации системы-112\" создается в РФ",
+    "link": "https://www.interfax.ru/russia/1139982",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア政府が緊急通報システム112の中央情報収集システム構築を決定したという事実報道であり、感情的表現がほぼなく、実装スケジュールなどの具体的情報を含むが、速報的な性質が強い。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Полиция нашла пропавшую в Екатеринбурге в канун Нового года девочку",
+    "link": "https://www.interfax.ru/russia/1139986",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシア（エカテリンブルク）での児童失踪事件の解決を事実的に報道した速報記事であり、感情的表現は少ないが、詳細な背景情報に乏しい"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Гутерриш заявил об усугублении геополитических проблем",
+    "link": "https://www.interfax.ru/world/1139990",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 2,
+      "reason": "国連事務総長の退任時の発言を報道した短い速報記事であり、ロシアとは直接的な関係が薄く、事務的な告知が中心である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Что произошло за день: четверг, 31 декабря",
+    "link": "https://www.interfax.ru/russia/1139922",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 5,
+      "reason": "ウクライナとの捕虜交換、ロシア領内への攻撃被害、武器輸出など戦争関連の複数の事象を並列報道しており、事実の羅列だが評価的表現を含む見出しと複数話題の取り混ぜで中立性がやや低い"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "США работают над эвакуацией застрявших на Кубе американцев - Трамп",
+    "link": "https://www.interfax.ru/world/1139997",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国とキューバ間の外交問題を事実中心に報道した記事で、ロシアとの関連性はほぼなく、ニュース速報的な内容である。"
+    }
+  }
+]

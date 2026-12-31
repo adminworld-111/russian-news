@@ -1,0 +1,38 @@
+[
+  {
+    "source": "BBC",
+    "title": "Кто такой Марко Рубио — сын кубинских иммигрантов, оказавшийся в центре внимания после ударов США по Гаване",
+    "link": "https://www.bbc.com/russian/articles/ckgee1ey3574o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 2,
+      "reason": "米国務長官マルコ・ルビオの経歴と政治的転変を中心に報じた記事で、ロシアは言及されているが主要な話題ではなく、事実ベースの記述が主体である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Научная связь питания и настроения: может ли еда сделать нас счастливее?",
+    "link": "https://www.bbc.com/russian/articles/c6evvddzgyn1o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "食事と気分の科学的関連性についての教育的な記事で、ロシア国内の話題ではなくBBCの翻訳記事である"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Anthropic заявили, что предотвратили попытку взлома. В результате похожей атаки у Google похитили код ИИ-моделей",
+    "link": "https://meduza.io/news/2026/12/31/v-anthropic-zayavili-chto-predotvratili-popytku-vzloma-ranee-haker-pohitil-u-google-kod-ii-modeley",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国のAI企業への サイバー攻撃未遂の報道で、事実中心だが業界指導者の見解を含み、ロシアとの関わりがない。"
+    }
+  }
+]
