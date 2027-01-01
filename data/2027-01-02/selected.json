@@ -1,0 +1,38 @@
+[
+  {
+    "source": "BBC",
+    "title": "В Арктике не нашли баржу с радиоактивными отходами, которую СССР затопил 67 лет назад",
+    "link": "https://www.bbc.com/russian/articles/cr899gzp5d9eo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア科学アカデミーの海洋調査による、ソビエト時代の原子力廃棄物処分に関する歴史的な実態調査報道で、事実中心に書かれている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин разрешил сделки с акциями Россетей \"Центр\" и \"Центр и Приволжье\" фонда New Russian Generation",
+    "link": "https://www.interfax.ru/business/1140068",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア大統領の株式取引許可令という国内経済・法務の事実報道で、評価的表現はほぼなく、背景となる訴訟も客観的に記述されている"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В 2027 году бесплатную медпомощь окажут более чем по 20 видам болезней",
+    "link": "https://www.rbc.ru/rbcfreenews/6ac0b231ff9b79db36419496",
+    "meta": {
+      "category": "society",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの医療保障制度に関する政府決定の事実報道であり、評価的表現がなく、ロシア国内の社会政策が話題の中心である"
+    }
+  }
+]

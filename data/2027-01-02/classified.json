@@ -1,0 +1,278 @@
+[
+  {
+    "source": "BBC",
+    "title": "Европа еще немного отказалась от российского газа. До полного эмбарго осталось меньше года",
+    "link": "https://www.bbc.com/russian/articles/cwz001pelk93o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "economy",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 5,
+      "reason": "EUのロシア産ガス禁輸措置を中心とした経済関係の転換を報道しており、ロシアの経済的損失を強調する表現が多く含まれている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "В Арктике не нашли баржу с радиоактивными отходами, которую СССР затопил 67 лет назад",
+    "link": "https://www.bbc.com/russian/articles/cr899gzp5d9eo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "science",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 5,
+      "reason": "ロシア科学アカデミーの海洋調査による、ソビエト時代の原子力廃棄物処分に関する歴史的な実態調査報道で、事実中心に書かれている"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Мир встречает 2027 год: фото",
+    "link": "https://www.bbc.com/russian/articles/crd99lepv42eo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "society",
+      "neutrality": 5,
+      "value": 2,
+      "russia": 1,
+      "reason": "世界中の新年の祝い方を紹介する写真ニュースで、事実的な記述のみで感情的表現がなく、ロシアとの関連性がほぼない短い速報である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "В Бразилии из амазонских джунглей вышли люди из изолированного до этого племени. Что с ними будет дальше?",
+    "link": "https://www.bbc.com/russian/articles/cvwyy9zp7jjeo?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 4,
+      "russia": 1,
+      "reason": "ブラジルのアマゾンの先住民族の接触に関する人類学的な話題で、ロシアとの関連性がなく、客観的な事実報道が中心である。"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "Курение как «катастрофа для здоровья». В Британии запретили продавать сигареты новым  поколениям молодых взрослых",
+    "link": "https://www.bbc.com/russian/articles/c6ewwd51zn4ro?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イギリスの喫煙禁止法に関する政策報道で、ロシアとは無関係であり、事実中心の記事である"
+    }
+  },
+  {
+    "source": "BBC",
+    "title": "«Не в ближайшее время»: Трамп прокомментировал сообщения о возможных новых ударах США по Ирану",
+    "link": "https://www.bbc.com/russian/articles/cwj009qe1e06o?at_medium=RSS&at_campaign=rss",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "米国とイランの軍事関係に関するトランプ大統領の発言を報道した記事であり、ロシアとの直接的な関連性がなく、米国の政治・外交が主題である。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "«Мечтаю, что побегу на улицу, а там куча других счастливых людей — и мы будем обниматься и плакать вместе». Когда-нибудь война закончится. Вот что в этот день будут делать читатели «Медузы»",
+    "link": "https://meduza.io/feature/2027/01/01/mechtayu-chto-pobegu-na-ulitsu-a-tam-kucha-drugih-schastlivyh-lyudey-i-my-budem-obnimatsya-i-plakat-vmeste",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 4,
+      "russia": 4,
+      "reason": "ウクライナ戦争の終結を前提として読者の心理や希望を集約した記事であり、戦争が中心話題だが、編集部の中立性への配慮が示されつつも、戦争終結への強い希望という評価的フレームが全体を貫いている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Война. 1773-й день. Генштаб ВСУ заявил, что от ударов России во время новогоднего перемирия погибли шесть мирных жителей",
+    "link": "https://meduza.io/feature/2027/01/01/voyna",
+    "meta": {
+      "category": "war",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 5,
+      "reason": "戦争の日々の進展を報道する記事で、ウクライナ側の発表を中心に伝えているが、相互の非難という均衡した構成により中立性は一定程度保たれている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "На «Кинопоиске» произошел сбой за несколько минут до Нового года. Из-за него пользователи сервиса не увидели бой курантов",
+    "link": "https://meduza.io/news/2027/01/01/na-kinopoiske-proizoshel-sboy-za-neskolko-minut-do-novogo-goda-iz-za-nego-polzovateli-servisa-ne-uvideli-boy-kurantov",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ロシアの動画配信サービスの大晦日の技術的障害を報じた短い記事で、事実中心だが速報的な内容"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "Дональд Трамп не исключил наземное вторжение на Кубу",
+    "link": "https://meduza.io/news/2027/01/01/donald-tramp-ne-isklyuchil-nazemnoe-vtorzhenie-na-kubu",
+    "meta": {
+      "category": "politics",
+      "neutrality": 2,
+      "value": 4,
+      "russia": 1,
+      "reason": "米国とキューバの関係に関する政治的発言の報道であり、ロシアとの直接的な関係はないが、トランプ大統領の軍事行動の可能性について「圧力を強化する意図」と推測を挟むなど、やや解釈的な表現が含まれている。"
+    }
+  },
+  {
+    "source": "Meduza",
+    "title": "В Великобритании людям, родившимся после 2008 года, пожизненно запретили покупать сигареты",
+    "link": "https://meduza.io/news/2027/01/01/v-velikobritanii-lyudyam-rodivshimsya-posle-2008-goda-pozhiznenno-zapretili-pokupat-sigarety",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "イギリスの喫煙規制政策に関する社会的ニュースであり、ロシアとの関わりはなく、事実報道が中心で中立的である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Путин наградил вице-премьера Казахстана Мадиева орденом Дружбы",
+    "link": "https://www.rbc.ru/rbcfreenews/6b2a52cc7ad2d5f164936fd4",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 3,
+      "reason": "ロシア大統領がカザフスタン副首相に勲章を授与した事実を事務的に報道した記事で、ロシア・カザフスタン間の協力関係を示すが、速報的な内容である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Одного из богатейших людей Британии обвинили в «феодальном подходе»",
+    "link": "https://www.rbc.ru/business/01/01/2027/6b37982d65002089aae41040",
+    "meta": {
+      "category": "society",
+      "neutrality": 3,
+      "value": 2,
+      "russia": 1,
+      "reason": "イギリスの富豪による領地管理計画に対する地元住民の批判を報じた記事で、ロシアとの関わりはほぼなく、「封建的アプローチ」という評価的表現が見出しと本文に含まれている。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Шторм «Эрик» обрушился на европейские страны. Видео",
+    "link": "https://www.rbc.ru/rbcfreenews/6ab8a5b54ddd0b4ef15046fd",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ヨーロッパの自然災害（ストーム）に関する事実報道であり、ロシアとほぼ関係がなく、速報的な内容である。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Некогда закрытая страна стала новым пляжным хитом Европы",
+    "link": "https://www.rbc.ru/rbcfreenews/6a9ade0f0c73c78f2ee83878",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 1,
+      "reason": "アルバニアの観光ブームを事実ベースで報道する記事で、ロシアとの関連はなく、ヨーロッパの観光トレンドに関する一般的な社会ニュースである。"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "В 2027 году бесплатную медпомощь окажут более чем по 20 видам болезней",
+    "link": "https://www.rbc.ru/rbcfreenews/6ac0b231ff9b79db36419496",
+    "meta": {
+      "category": "society",
+      "neutrality": 5,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシアの医療保障制度に関する政府決定の事実報道であり、評価的表現がなく、ロシア国内の社会政策が話題の中心である"
+    }
+  },
+  {
+    "source": "RBK",
+    "title": "Дирижер из России провел Венский новогодний концерт. Видео",
+    "link": "https://www.rbc.ru/politics/27/12/2026/6b309d3217513ee7f00e02c2",
+    "meta": {
+      "category": "culture",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 3,
+      "reason": "ロシア人指揮者がウィーン・フィルハーモニー管弦楽団の新年コンサートを指揮した文化的事象を事実中心に報道しているが、ウクライナ・ラトビアの放映中止という政治的背景が付加されている。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "МИД Ирана опровергает заявления о поставках дронов Кубе",
+    "link": "https://www.interfax.ru/world/1140052",
+    "meta": {
+      "category": "politics",
+      "neutrality": 3,
+      "value": 3,
+      "russia": 1,
+      "reason": "イランの否定声明と米国の軍事行動に関する報道で、イランの公式見解を中心に報じているが、米国の主張とのバランスがやや一方的であり、ロシアとの直接的な関係は薄い。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Котельную запустили в якутском поселке после сбоя из-за некачественного угля",
+    "link": "https://www.interfax.ru/russia/1140055",
+    "meta": {
+      "category": "society",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "ヤクーチアの地域インフラの技術的トラブルに関する速報で、事実報道が中心だが、情報量が限定的である"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин подписал указ о праздновании 80-летия Российского общества \"Знание\"",
+    "link": "https://www.interfax.ru/russia/1140059",
+    "meta": {
+      "category": "politics",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 5,
+      "reason": "プーチン大統領が公式令に署名した事実を事務的に報道した記事で、ロシア国内の公式行為を扱っており、評価的表現はほぼないが、速報的な内容で教材価値は限定的である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Глава МОК заявила о праве атлетов всех стран выступать на Олимпиадах",
+    "link": "https://www.sport-interfax.ru/1140063",
+    "meta": {
+      "category": "sports",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 2,
+      "reason": "IOC会長の新年の声明を事実ベースで報道しており、オリンピックへの各国選手の参加権について原則的な立場を述べた記事だが、現在のロシア選手の参加制限という背景への直接的な言及がなく、やや表面的である。"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Путин разрешил сделки с акциями Россетей \"Центр\" и \"Центр и Приволжье\" фонда New Russian Generation",
+    "link": "https://www.interfax.ru/business/1140068",
+    "meta": {
+      "category": "economy",
+      "neutrality": 4,
+      "value": 3,
+      "russia": 5,
+      "reason": "ロシア大統領の株式取引許可令という国内経済・法務の事実報道で、評価的表現はほぼなく、背景となる訴訟も客観的に記述されている"
+    }
+  },
+  {
+    "source": "Interfax",
+    "title": "Бразильский футболист Артур Салес скончался после травмы на тренировке",
+    "link": "https://www.sport-interfax.ru/1140071",
+    "meta": {
+      "category": "incident",
+      "neutrality": 4,
+      "value": 2,
+      "russia": 1,
+      "reason": "ブラジル人サッカー選手の訓練中の事故による死亡という速報記事で、ロシアとの直接的な関わりはなく、モスクワのニュース配信という形式的な理由による掲載と思われる。"
+    }
+  }
+]
